@@ -398,7 +398,6 @@ def main():
             label = f"covered by {n} sites"
             it["trend_term"] = f"{it['trend_term']} · {label}" if it["trending"] else label
             it["trending"] = True
-        it.pop("_s", None)
     for it in items:
         if "mw" not in it:            # computed once, then remembered in news.json
             it["mw"] = most_work(f"{it['title']} {it.get('_s', '')}")
