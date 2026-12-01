@@ -1,15 +1,391 @@
 {
- "generated_at": "2026-12-01T03:55:07.961764+00:00",
- "date_us": "2026-11-30",
+ "generated_at": "2026-12-01T06:11:16.294880+00:00",
+ "date_us": "2026-12-01",
  "per_site": {
-  "usmagazine.com": 18,
-  "news.meaww.com": 2,
+  "usmagazine.com": 20,
+  "news.meaww.com": 5,
   "profiles.yahoo.com": 11,
   "yahoo.com": 29,
-  "jang.com.pk": 4,
-  "collider.com": 9
+  "jang.com.pk": 6,
+  "collider.com": 10
  },
  "items": [
+  {
+   "title": "Dirty Sanchez co-star 'overwhelmed' by support for Pancho ahead of funeral",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dirty-sanchez-co-star-overwhelmed-225139210.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/9158a4db985f21df5eae2f638f59158ef4fbdb02e51fe5f0c98342e91a3350af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fc8e7cf34cd18bb1cc9c1e2164977cbaf.jpg_up.jpg",
+   "published": "2026-12-01T06:05:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "For Its Encore to ‘Louvre Couture,’ the Museum Is Tackling Objects and Contemporary Art",
+   "url": "https://www.yahoo.com/entertainment/articles/encore-louvre-couture-museum-tackling-060000613.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/61189bcfeba2ad6f64c1f8a650555bacc7c366c805a2a1820e3baa074d6cf471/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2Ffbf50ad6bfecf11595939d881892e25d.jpg",
+   "published": "2026-12-01T06:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "KATSEYE Cancels Jingle Ball Performance, Citing Doctor’s Recommendation for Megan to ‘Rest and Focus’ on Recovery",
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/katseye-cancels-jingle-ball-performance-055545725.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/40000bd1389aaf7d92377a9db9a75c88b7972f503a2bb8832e09d03560fd179b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fdf695ef873d50563ecbd0d96946b3246.jpg",
+   "published": "2026-12-01T05:55:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "2 Years Later, Netflix's 'Reacher' Replacement Is Already Considered a Classic",
+   "url": "https://collider.com/netflix-rebel-ridge-perfect-reacher-replacement/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/rebel-ridge.jpg",
+   "published": "2026-12-01T05:42:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kevin McHale suffers broken ribs after falling during Broadway show",
+   "url": "https://www.yahoo.com/entertainment/articles/kevin-mchale-suffers-broken-ribs-053832776.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/92e891fc310a3d889f5b03d7b7904d131fbf6a7b34277ef08f41d8ef7f1ce737/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2Fdc96e0838e6a54c2318cdbd0ae1a4547.jpg_up.jpg",
+   "published": "2026-12-01T05:38:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Heart singer Ann Wilson, 76, cancels Australia concerts after suffering horrific injury",
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/heart-singer-ann-wilson-76-133559560.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/68bdda995ed3a8cc487d6169ee53289cef61800105bef769cb6649c1e9032a30/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F5dc0305eacc04c5adff3397fc5517714.jpg",
+   "published": "2026-12-01T05:32:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "Taylor Swift hit with hefty expense after reaching surprise career milestone",
+   "url": "https://jang.com.pk/en/77140-taylor-swift-hit-with-hefty-expense-after-reaching-surprise-career-milestone-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-01/77140_103011_eng.jpg",
+   "published": "2026-12-01T10:30:07+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Netflix’s The Hunting Wives Season 4 Gets Promising Update Amid Wait for Season 3",
+   "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/netflix-hunting-wives-season-4-052752488.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/3af5a36598e3b11db1e2f661dca6949aaff364debffd7e22ecadd8bf54f8a064/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F94e2462bbbc6b58f3830ae74fa2490bf.jpg",
+   "published": "2026-12-01T05:27:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Go West guitarist Richard Drummie dies",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/west-guitarist-richard-drummie-dies-052717476.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/819a83354e252d8fc76a180dc35a2ef3571820ad7b8f73dedd0c6ce53012ffc4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F6a6588fe7eb16fd6fab9cf15fd762bef.jpg_up.jpg",
+   "published": "2026-12-01T05:27:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Inde Navarrette Adds Dazzling David Yurman Bling to Plain High-Slit Dress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/inde-navarrette-adds-dazzling-david-052706198.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/a12c82ddf6d40ac2a1b671867f0b88c11a0fe1a4d1f46bab6dc1f2865afeefb5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F21befb24c105d4a9182a5db53b2a798f.jpg",
+   "published": "2026-12-01T05:27:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Daniel Radcliffe reveals the only show he has ever watched in full after Harry Potter confession",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/daniel-radcliffe-reveals-only-show-195058954.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/7128caaf25c193c9afe1ceecd46934c54ac90bfe4f63a209db63ee4a3ad5efbb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F389daf9f6fb7916275eca1a363326dc1.jpg",
+   "published": "2026-12-01T05:25:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Freddie Mercury’s Nephew Shares Rare Photo on 35th Anniversary of His Death",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/freddie-mercury-nephew-shares-rare-052345677.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d6153bc4ada471b117cf8f7c6aec26951148e047b1f0622b3d6da504ed455bc8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fdca871095396407a85f0e0e220b81a5d.jpg",
+   "published": "2026-12-01T05:23:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Naomi Watts’ Miu Miu Dress Goes Sheer up Top With a High Slit at Gothams",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/naomi-watts-miu-miu-dress-052339711.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/8641f23335813313e12987e9d58c6daec72bd98b06d4db998142f1400f3738d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F93ff2679ba64c5b8151204b0434ffee6.jpg",
+   "published": "2026-12-01T05:23:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Inde Navarrette Adds Dazzling David Yurman Bling to Plain High-Slit Dress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/inde-navarrette-adds-dazzling-david-052247170.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/a0dbe23de28328a17c335cc2b928ea06e30d6de53776a449df5eee665a409470/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F057c39b5e40af4d941ee9291cc7f85e2.jpg",
+   "published": "2026-12-01T05:22:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Naomi Watts’ Miu Miu Dress Goes Sheer up Top With a High Slit at Gothams",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/naomi-watts-miu-miu-dress-052244544.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/814c68e0046c21c038de0ba9de23f8437d5b51185ef77ec9667584b89645e52b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2Fafc2a656d6f7b9e350bd161aa52fab2d.jpg",
+   "published": "2026-12-01T05:22:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "This Batman Film is the Perfect Movie to Watch Around Christmas (Even Though It Isn't a \"Christmas Movie\")",
+   "url": "https://collider.com/batman-returns-christmas-hbo-max-streaming-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/batman-returns-christopher-walken.jpg",
+   "published": "2026-12-01T05:22:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Emmy-winning actor shares cruel insult from director",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emmy-winning-actor-shares-cruel-212543096.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/2325865a1dd5e86854a7ced9327977de3a77d13bcbba4cbc0ab0bff2d18bde3f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F1b7a906ec7b423d42902c067f64810d1.jpg",
+   "published": "2026-12-01T05:19:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "8 Greatest Mystery Shows Without Detectives, Ranked",
+   "url": "https://collider.com/best-mystery-shows-no-detectives-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/severanceseverance-gemma-dichen-lachman-2.jpg",
+   "published": "2026-12-01T05:18:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Smaug Meets Hannibal Lecter in the Greatest Book Dragon of the Last 50 Years",
+   "url": "https://collider.com/king-sorrow-joe-hill-fantasy-book-best-dragon/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/king-sorrow-book.jpg",
+   "published": "2026-12-01T05:14:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Christopher Nolan’s 116-Minute Crime Thriller Is the Perfect Watch Before It’s Cut From Netflix",
+   "url": "https://collider.com/christopher-nolan-memento-cut-from-netflix/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/mcdmeme_ec022.jpg",
+   "published": "2026-12-01T05:06:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Adam Driver says he's 'perpetually' overthinking. He's found a way to make it useful at work.",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/adam-driver-says-hes-perpetually-050150481.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/ecaf54a8954dc8e3fe537ad885cba6d0e2710aefcc5bdd35d449ac8dcafb4cf7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbusiness_insider_consolidated_articles_886%2Fedcf28c12aaf671f1dce5ff78afa70a7.jpg",
+   "published": "2026-12-01T05:01:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "John Wayne’s son hits back as California county considers dropping actor’s name from airport",
+   "url": "https://news.meaww.com/john-waynes-son-hits-back-as-california-county-considers-dropping-actors-name-from-airport",
+   "source": "news.meaww.com",
+   "category": "Celebrity",
+   "image": "https://media.pubninja.com/articles/brand-6/covers/1796099391172_2adb3c5d7088.jpg",
+   "published": "2026-12-01T04:58:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "We Officially Ranked Every Star Trek Show",
+   "url": "https://collider.com/star-trek-shows-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/star-trek-first-contact2.jpg",
+   "published": "2026-12-01T04:56:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "10 Modern Fantasy Books To Read Before Kicking the Bucket",
+   "url": "https://collider.com/modern-fantasy-books-to-read-bucket-list/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/the-way-of-kings-2010-book-cover.jpg",
+   "published": "2026-12-01T04:55:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ethan Hawke’s Masterpiece Neo-Noir Officially Shares a Universe With a Near-Perfect Series",
+   "url": "https://collider.com/the-lowdown-fx-reservation-dogs-same-universe/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-lowdown-season-2-ethan-hawke-03.jpg",
+   "published": "2026-12-01T04:16:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "The 6 Most Overlooked YA Books That Deserve Far More Credit",
+   "url": "https://collider.com/ya-books-overlooked/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/a-song-of-wraiths-and-ruin.jpg",
+   "published": "2026-12-01T04:12:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Inde Navarrette catches attention in stunning dress on Gotham Awards red carpet",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/inde-navarrette-catches-attention-stunning-041011982.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/d179159591ca9393a29e15f4ff19fa441523b92554c33ea61161670faded4d5d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F16a0a34f961f92e224675e98e1734457.jpg",
+   "published": "2026-12-01T04:10:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Taylor Swift faces $133K annual NYC property tax bill under new luxury home surcharge",
+   "url": "https://news.meaww.com/taylor-swift-faces-133k-annual-nyc-property-tax-bill-under-new-luxury-home-surcharge",
+   "source": "news.meaww.com",
+   "category": "Celebrity",
+   "image": "https://media.pubninja.com/articles/brand-5/covers/1796093895062_78c4b84145a0.jpg",
+   "published": "2026-12-01T04:01:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "HBO Max’s Dark 8-Episode Detective Mystery Is a Masterclass for ‘Sherlock’ Fans",
    "url": "https://collider.com/benedict-cumberbatch-sherlock-series-replacement-sherlock-and-daughter/",
@@ -95,10 +471,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/8e248890c9a55b017880cb0ad2842e3dadddc636862fb4bed6eee71305f94b4c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2F86995317e9f3798926cb21f59a88f335.png",
    "published": "2026-12-01T03:21:25+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "nme",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 5000,
    "mw": [
     "Death"
    ]
@@ -394,6 +770,19 @@
    ]
   },
   {
+   "title": "Molly Ringwald Stuns in Black Dress and Red Leather Gloves at Gotham Film Awards 2026",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/molly-ringwald-stuns-black-dress-005651937.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/2a3362afbbe95f22e9851e49da5a3a9d71010a6c6ac2696bbc74f50e9016558b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparade_250%2Ff4fd42c0ad83c53ce5988d45da75ce99.jpg",
+   "published": "2026-12-01T00:56:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Gotham Awards results 2026: Full list of winners",
    "url": "https://www.yahoo.com/entertainment/movies/articles/gotham-awards-results-2026-full-005431025.html",
    "source": "yahoo.com",
@@ -630,6 +1019,32 @@
    "mw": []
   },
   {
+   "title": "Mom Accused of Killing 4-Year-Old Found Face Down in Bathtub on Thanksgiving",
+   "url": "https://www.usmagazine.com/crime-news/news/mom-charged-with-murder-after-boy-found-dead-in-bathtub/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/Mom-Charged-With-Murder-in-Death-of-Son-on-Thanksgiving.jpg?crop=0px%2C407px%2C8021px%2C4536px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-11-30T23:31:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "New York Knicks React to Claim Team Won't Visit Donald Trump's White House",
+   "url": "https://www.usmagazine.com/sports/news/new-york-knicks-react-to-claim-team-wont-visit-white-house/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/GettyImages-2280583508-donald-trump.jpg?crop=0px%2C35px%2C1800px%2C1018px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-11-30T23:30:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Carolyne Roehm, Fashion Designer, Author and Businesswoman, Dies at 75",
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/carolyne-roehm-fashion-designer-author-231151260.html",
    "source": "yahoo.com",
@@ -642,6 +1057,23 @@
    "trend_score": 0,
    "mw": [
     "Death"
+   ]
+  },
+  {
+   "title": "Rylee Arnold's Breakup, Kyle Richards' Daughter Defends BF, More Top Stories",
+   "url": "https://www.usmagazine.com/celebrity-news/news/dwts-pro-rylee-arnold-confirms-breakup-more-top-us-stories/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/DWTS-Pro-Rylee-Arnold-Confirms-Breakup-Kyle-Richards-Daughter-Defends-BF-and-More-Top-Us-Stories_e6e4ea.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-11-30T23:04:42+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Split"
    ]
   },
   {
@@ -726,21 +1158,6 @@
    "mw": []
   },
   {
-   "title": "Dirty Sanchez co-star 'overwhelmed' by support for Pancho ahead of funeral",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dirty-sanchez-co-star-overwhelmed-225139210.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/9158a4db985f21df5eae2f638f59158ef4fbdb02e51fe5f0c98342e91a3350af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fc8e7cf34cd18bb1cc9c1e2164977cbaf.jpg_up.jpg",
-   "published": "2026-11-30T22:51:39+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
    "title": "Katseye pulls out of Jingle Ball performance amid Megan Skiendiel's illness",
    "url": "https://www.yahoo.com/entertainment/music/concerts/articles/katseye-pulls-jingle-ball-performance-225059798.html",
    "source": "yahoo.com",
@@ -771,6 +1188,23 @@
    ]
   },
   {
+   "title": "What Did Alexee Trevizo Do? Former Cheerleader Accused of Killing Her Newborn",
+   "url": "https://www.usmagazine.com/crime-news/news/what-did-former-high-school-cheerleader-alexee-trevizo-do/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/what-did-alexee-trevizo-do.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-11-30T22:48:06+00:00",
+   "trending": true,
+   "trend_term": "supreme court assault weapons ban · covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 3000,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
    "title": "Quentin Tarantino Reconsiders Retiring After Directing 10th Film: Making ‘Old Man Movies’ ‘Doesn’t Sound Like Such a Bad Idea’ Anymore",
    "url": "https://www.yahoo.com/entertainment/movies/articles/quentin-tarantino-reconsiders-retiring-directing-224630187.html",
    "source": "yahoo.com",
@@ -796,6 +1230,21 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Darius Rucker Calls Out Tom Hanks for Exclusion From 2017 'Nineties' Doc",
+   "url": "https://www.usmagazine.com/celebrity-news/news/darius-rucker-slams-tom-hanks-for-nineties-doc-exclusion/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/darius-rucker-tom-hanks.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-11-30T22:45:36+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -857,10 +1306,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/2afcefaa447c37c214854d8bb7ecd3ab151101db722fdf2130cb2f6a8a4b3d94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64f68d93b7ec1b82597074ef63dcf9ba.png_up.jpg",
    "published": "2026-11-30T22:33:23+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "nme",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 5000,
    "mw": [
     "Death"
    ]
@@ -963,6 +1412,21 @@
    ]
   },
   {
+   "title": "Rylee Arnold’s Dating History: From Harry Jowsey Rumors to Walker Lyons Split",
+   "url": "https://www.usmagazine.com/celebrity-news/news/rylee-arnolds-dating-history-walker-lyons-and-more/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/GettyImages-2300878154-rylee-arnold.jpg?crop=0px%2C104px%2C1333px%2C752px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-11-30T22:02:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
    "title": "‘NCIS: New York’ Officially Returns This Week With a Missing Marine Mystery",
    "url": "https://collider.com/ncis-new-york-episode-7-sneak-peek-ll-cool-j-scott-caan/",
    "source": "collider.com",
@@ -974,6 +1438,41 @@
    "also": [],
    "trend_score": 0,
    "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Police Chief Arrested After Fleeing Traffic Stop, Crashing Into Construction",
+   "url": "https://www.usmagazine.com/crime-news/news/police-chief-arrested-for-dui-after-fleeing-traffic-stop/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/Melbourne-Beach-Police-Chief-Timothy-Paul-Zander.jpg?crop=0px%2C121px%2C2000px%2C1131px&resize=1000%2C563&quality=62&strip=all",
+   "published": "2026-11-30T21:56:29+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Accident",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "John Stamos’ Wife Recalls The Beach Boys’ Mike Love Officiating Their Wedding in Touching Tribute",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/john-stamos-wife-recalls-beach-215037103.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e9556179ca2fc8d2ce724de13239f5a22ab9f261c40d3a1a4e100c78428d8003/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fbbcd6f63ab31c52a9468964d9ea3a279.jpg",
+   "published": "2026-11-30T21:50:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Wedding",
     "Sudden"
    ]
   },
@@ -997,6 +1496,19 @@
    "category": "Celebrity",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/a-deadly-education-book.jpg",
    "published": "2026-11-30T21:48:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jenelle Evans Claps Back at Ex Andrew Lewis’ Criticism of Son’s New Tattoo",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/jenelle-evans-reacts-to-andrew-lewis-dislike-of-sons-tattoo/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/Jenelle-Evans-Jace-Update.jpg?crop=0px%2C252px%2C1200px%2C678px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2026-11-30T21:48:03+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1176,25 +1688,27 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/3a8cd4e10f4fdd25e1586858fde6b66683f4b3ddc62a4b5e7320c67823a97075/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F35c8c179c71e26e6047d4f53b03089f5.jpg",
    "published": "2026-11-30T21:33:53+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "nme",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 5000,
    "mw": [
     "Death"
    ]
   },
   {
-   "title": "Missing Coach Travis Turner Received Love Letter From Female Student Before Disappearance: Report",
-   "url": "https://www.yahoo.com/news/us/articles/missing-coach-travis-turner-received-213343678.html",
-   "source": "profiles.yahoo.com",
+   "title": "Coach Travis Turner Received Student's Love Letter Before Vanishing: Report",
+   "url": "https://www.usmagazine.com/sports/news/travis-turner-received-love-letter-from-female-student/",
+   "source": "usmagazine.com",
    "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/65d15b657e7b06a954638a319e705e190886c9dea4941b8bcdc10d38bab40fcb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F4a12ac0233fe1caac6363f626bfd5e34.jpg",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/03/District-of-Missing-Football-Coach-Has-History-of-Staff-Charged-With-Sex-Crimes.jpeg?crop=0px%2C108px%2C1365px%2C772px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-11-30T21:33:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Sudden"
    ]
@@ -1215,16 +1729,18 @@
    ]
   },
   {
-   "title": "New Jersey Mom of 3 Stabbed to Death by Husband During Thanksgiving Altercation: Prosecutors",
-   "url": "https://www.yahoo.com/news/us/articles/jersey-mom-3-stabbed-death-213145657.html",
-   "source": "profiles.yahoo.com",
+   "title": "Mom of 3 Stabbed to Death on Thanksgiving, Husband Charged With Murder",
+   "url": "https://www.usmagazine.com/crime-news/news/husband-allegedly-killed-new-jersey-mom-on-thanksgiving/",
+   "source": "usmagazine.com",
    "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/93a1346bf847a521b24260df1855fea1e9059786d50d44b78d0800ad6af4ab09/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fa32ef09690d1e02860ac610aa2e91622.jpg_up.jpg",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/Mom-of-3-Stabbed-to-Death-By-Husband-on-Thanksgiving-Diana-Ferrell-and-David-Ferrell.jpg?crop=0px%2C0px%2C1200px%2C679px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-11-30T21:31:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Accident"
@@ -1265,19 +1781,6 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/harry-potter-1.jpg",
    "published": "2026-11-30T21:27:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Emmy-winning actor shares cruel insult from director",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emmy-winning-actor-shares-cruel-212543096.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/2325865a1dd5e86854a7ced9327977de3a77d13bcbba4cbc0ab0bff2d18bde3f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F1b7a906ec7b423d42902c067f64810d1.jpg",
-   "published": "2026-11-30T21:25:43+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1373,12 +1876,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/high-school-cheerleader-file-dismiss-murder-baby.jpg?crop=0px%2C0px%2C1200px%2C679px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-11-30T21:07:07+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden",
     "Big move"
@@ -1598,12 +2099,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/Luke-Wilson-Reveals-the-Wellness-Craze-Thats-His-Biggest-Secret-to-Staying-Fit-at-55-GettyImages-2286398811.jpg?crop=316px%2C111px%2C1409px%2C795px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-11-30T20:24:24+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1644,12 +2143,10 @@
    "category": "TV",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/08/Daisha-Wilks-and-Dalton-Hamby-The-Amazing-Race-Season-39.jpg?crop=0px%2C121px%2C1334px%2C754px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-11-30T20:19:29+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1732,12 +2229,10 @@
    "category": "Fashion",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/Rihanna-Hints-Victoria-Secret-Turned-Her-Down-Before-Launching-Savage-X-Fenty.jpg",
    "published": "2026-11-30T20:06:17+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1990,16 +2485,16 @@
    ]
   },
   {
-   "title": "Kristen Doute Shares Diagnosis After Hospitalization for 'Wild Stomach Pains'",
-   "url": "https://www.usmagazine.com/celebrity-news/news/kristen-doute-shares-diagnosis-after-recent-hospitalization/",
-   "source": "usmagazine.com",
+   "title": "The Valley’s Kristen Doute Shares Diagnosis After Being Hospitalized With ‘Wild Stomach Pains’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/valley-kristen-doute-shares-diagnosis-191009568.html",
+   "source": "profiles.yahoo.com",
    "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/kristen-doute-podcast.jpg?crop=314px%2C53px%2C1593px%2C901px&resize=1000%2C563&quality=86&strip=all",
+   "image": "https://s.yimg.com/lo/mysterio/api/e1a7c3ddc3a92927816a665c3112563a8436dc0ce75917949a4310a70c39d32f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F114eb972484bcc0a4d3aa7ae535d288b.jpg",
    "published": "2026-11-30T19:10:09+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "yahoo.com"
+    "usmagazine.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -2173,10 +2668,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/866f30f9ec0b7572cfac39f78b1904ed374b620fedacae5ab51169b99dcfdb55/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fwp.clutchpoints.com%2Fwp-content%2Fuploads%2F2026%2F11%2F%3Ca%20href%3D",
    "published": "2026-11-30T18:53:10+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "nme",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 5000,
    "mw": [
     "Death"
    ]
@@ -2788,10 +3283,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/francia-raisa-podcast.jpg?crop=95px%2C165px%2C1349px%2C762px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-11-30T17:13:41+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2911,9 +3408,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/375ef6312d3c8d669275e47d2c63afd6cc213f0bde515da7af6009f59062372b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_huffington_post_584%2F6073b472d82441d43970390b2e717758.png_up.jpg",
    "published": "2026-11-30T16:46:27+00:00",
    "trending": true,
-   "trend_term": "kate middleton",
-   "also": [],
-   "trend_score": 0,
+   "trend_term": "kate middleton · covered by 2 sites",
+   "also": [
+    "jang.com.pk"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Illness"
    ]
@@ -3534,11 +4033,12 @@
    "image": "https://s.yimg.com/lo/mysterio/api/d965cda9ecde5258f9ce853df69f57a7862ed1f327887149ba22937e525f788e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F4df63ae94b07bb06fddcccd2816f4a23.jpg",
    "published": "2026-11-30T14:53:41+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "news.meaww.com",
     "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "Split"
    ]
@@ -5606,7 +6106,7 @@
    "trending": true,
    "trend_term": "hbo max black friday deal",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -6708,10 +7208,10 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2021/06/damages-rose-byrne.jpg",
    "published": "2026-11-29T21:46:12+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "phony hulu",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -8443,10 +8943,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/11/Jenelle-Evans-and-Son-Jace.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-11-29T16:15:39+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -9150,9 +9652,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/5e52f2a77417a36dd7928952ca067922e87bcb818ec4e9401f2082f38085a085/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Ffaa7e2408e562ceab649f350e0c2c676.jpg",
    "published": "2026-11-29T13:46:47+00:00",
    "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
+   "trend_term": "mike love net worth · covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death"
    ]
@@ -10226,9 +10730,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/7e28e9d52df968b6f7947af92a88ff44ffd5dcfc1dce5e40ebc9749e42370681/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2Fd2fa3945c1680e7cfca30b2853313cc6.jpg_up.jpg",
    "published": "2026-11-29T08:41:10+00:00",
    "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
+   "trend_term": "mike love net worth · covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -10518,601 +11024,6 @@
    "trend_score": 2000,
    "mw": [
     "Big move"
-   ]
-  },
-  {
-   "title": "Israel enters Miss Universe top 30 for first time since 2005 amid audience jeers",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/israel-enters-miss-universe-top-060634856.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/5c08f4b6431c240524a9a02a653c02909aa4bc68defd7042fa5074723c8e1ea9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjerusalem_post_articles_818%2F671be00f84f65d63f09623045b88ba34.jpg_up.jpg",
-   "published": "2026-11-29T06:06:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Bond girl Britt Ekland, 84, ‘grateful’ as she shares photo from family Thanksgiving",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/bond-girl-britt-ekland-84-042735804.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/2a88eef143d7d18458c66f4b92be66922b0d263e1209957254b8f7851ffa8a58/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F2b82e0eb6687bebc65431004bc518d36.jpg",
-   "published": "2026-11-29T06:05:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "James Turrell Turns Light Into Architecture",
-   "url": "https://www.yahoo.com/entertainment/articles/james-turrell-turns-light-architecture-060351882.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/14232c71a4bf8dc6e87896911b9caebcf463197ee12d9389664c8276e7fa9aa8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fae024655baf4a74caff914a9baf158f3.jpg_up.jpg",
-   "published": "2026-11-29T06:03:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "James Bond stars at the beginning and end of playing 007 – see their stark transformations",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/james-bond-stars-beginning-end-060000844.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/4a78ae41f950481b347b9fabf908237bf5c716409b18b06ddddb38fa3ca09e2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F257febf4acb97215e5773a5987921d14.jpg",
-   "published": "2026-11-29T06:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Today’ Star Dylan Dreyer Admits She Doesn’t ‘Know How to Function’ After Devastating Family Loss",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/today-star-dylan-dreyer-admits-055817563.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/b84d48b272a7bdc07f5f335ab65ad2797882a23a29a5afd488967321f5a06978/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fin_touch_weekly_articles_766%2F8ed65f1350409685a17af27470990dbc.png_up.jpg",
-   "published": "2026-11-29T05:58:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mike Love’s Net Worth: Beach Boys Legend’s Fortune Revealed",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-net-worth-beach-055600675.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/f344faf13ffacc066797c03a39a89025fe9cdb4b8196ae71c6aa6d9752c4b08b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcloser_weekly_articles_556%2Ff36337fdccac7e0bf5baeba1b51eb7b8.png",
-   "published": "2026-11-29T05:56:00+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "John Stamos, Carnie Wilson Mourn Beach Boys’ Mike Love",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/john-stamos-mourns-beach-boys-054457123.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/6f113ede60d6cd35d0fe018b5653bcbbf0642ad9322c7138109bbd5219ebec2f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2Ffdc199a757400949bbd0e41ab9af1f97.jpg",
-   "published": "2026-11-29T05:44:57+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "John Stamos Pays Tribute to Mike Love Following Beach Boys Star’s Death: ‘Crying Myself to Sleep’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/john-stamos-pays-tribute-mike-054151612.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/25f097839b1563521c78641df34b39ff0fe1272dc989df32c14873276e0064dd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fa735c25aa150d1bea0b551ca40cadcf8.jpg",
-   "published": "2026-11-29T05:41:51+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth · covered by 2 sites",
-   "also": [
-    "news.meaww.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "each Boys founding member Mike Love dies aged 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/boys-founding-member-mike-love-053824509.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/cfb3b57b8bc7f34513648aad880c57f12307bf3187c37ba51e5496482ba8c2e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2Fc74841e0c8db251566b622e5e79db592.jpg",
-   "published": "2026-11-29T05:38:24+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Mike Love, founding member of The Beach Boys, dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-founding-member-beach-045113154.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/ec2ba976e259328e23cecb4757a40f5702005b054e66daeb1a81a69a219306c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus.abcnews.go.com%2F45b623f53acde2d50be96e6b272b6d0b.jpg",
-   "published": "2026-11-29T05:34:37+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Katie Holmes and Jason Bard Yarmosky's Couple's Shoe Style [PHOTOS]",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/katie-holmes-jason-bard-yarmoskys-053002761.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/41dc0375e695d7b4ae75392c07c77535e875c45851e70133c2014e697c3b79ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2F8bc899e2a56169b96cca7c14890a4235.jpg",
-   "published": "2026-11-29T05:30:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "John Stamos Mourns Bandmate Mike Love: ‘Tonight, I’ll Cry Myself to Sleep’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/john-stamos-mourns-bandmate-mike-052406044.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/b9957ef46777df07a454b78f302cf14e03a147235acf89457328568078d6cbc0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2F9d77fdf3860e76bc0a9b8351716ef1d0.jpg",
-   "published": "2026-11-29T05:24:06+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "28 Brutal TV Shows That Thankfully Didn't Last Long",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/28-brutal-tv-shows-thankfully-050500385.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/25a763ad64053aa92731dde07fea68ccc4560553f1f3e72cd917907b6335363a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcracked_901%2F99eea01ef92d6c5607d5f441443514b1.jpg",
-   "published": "2026-11-29T05:05:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The Beach Boys icon Mike Love dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/beach-boys-icon-mike-love-050411573.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/5355d197ea401c8237232e298c59135b0591e69b4e7c544f434e04b27924dc36/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flist_wire_usa_today_articles_325%2Fddc520ae2f9e8292c3aa540700e441d3.jpg",
-   "published": "2026-11-29T05:04:11+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "How Macy’s Thanksgiving Day Parade Paid Tribute To Fiona the Hippo",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/macy-thanksgiving-day-parade-paid-050000491.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/44e74d7ec339877052f81017c0de9a81f9431e70d56c30315434933a5270b4f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fb063eeb00db5e50741be1ea5a2786b20.jpg",
-   "published": "2026-11-29T05:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Hugh Jackman’s Best Crime Thriller Movie Is a Masterpiece From Start to Finish",
-   "url": "https://collider.com/zodiac-replacement-prisoners-hugh-jackman-crime-thriller-masterpiece/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/07/prisoners-hugh-jackman.jpg",
-   "published": "2026-11-29T04:59:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "10 Greatest Action Movies Worth Watching Over and Over, Ranked",
-   "url": "https://collider.com/best-action-movies-to-watch-over-and-over/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/09/mad-max-fury-road-nux.jpg",
-   "published": "2026-11-29T04:58:46+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The Beach Boys’ Mike Love Dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/beach-boys-mike-love-dies-044823922.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/2beea246951763f7dd656848d5e1fe662c4edd9efdd4811ecce953e517055dae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpitchfork_606%2F5e5c58764426154c5aa544028dc81a65.jpg",
-   "published": "2026-11-29T04:48:23+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Mike Love, co-founder of Beach Boys and lead singer of ‘California Girls,’ has died at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-co-founder-beach-044818521.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/0bb0bd91ea4ee29924efe51d73fd99f3cde24c808b2e88f7eb90b14e9a8a41de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F426b10342034ca240fc8fc86a4962cd0.jpg",
-   "published": "2026-11-29T04:48:18+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Mike Love, Beach Boys Cofounder and Frontman, Dead at 85 After Battling Health Issues",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-cofounder-044344687.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/dd07b0d80cd928c4d49d18129fc803e32a43613e129d2a5e91562c03c6bdec3f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F52472a39629639a9a5c53af82316cc6c.jpg",
-   "published": "2026-11-29T04:43:44+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Illness"
-   ]
-  },
-  {
-   "title": "Stephen King’s Near Perfect Thriller Is Leaving HBO Max",
-   "url": "https://collider.com/stephen-king-carrie-hbo-max/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/08/Margaret-White_1200x600.jpg",
-   "published": "2026-11-29T04:42:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Beach Boys Lead Singer Mike Love Dead At 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/beach-boys-lead-singer-mike-044156190.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/d829e89d0052791aff9ab74d1f64d4a28c710fbf1b829b1713d8772f94a29fdf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_huffington_post_584%2F0866fae0fcee9e0f4fccaf5a7ab799d1.jpg",
-   "published": "2026-11-29T04:41:56+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Prime Video’s Biggest Sci-Fi Mistake Could Be Apple TV’s Next Big Win With ‘Neuromancer’",
-   "url": "https://collider.com/prime-video-the-peripheral-neuromancer-william-gibson-connection/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/neuromancer-1.jpg",
-   "published": "2026-11-29T04:41:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "The 10 Most Unwatchable Epic Movies, Ranked",
-   "url": "https://collider.com/unwatchable-epic-movies/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/06/bradpitt-1.jpg",
-   "published": "2026-11-29T04:40:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Jumbo’ Studio Visinema Unveils New Look at Sci-Fi Folklore Animation ‘Kancil’ (EXCLUSIVE)",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/jumbo-studio-visinema-unveils-look-044000629.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/a72fe05622e6f597124fad11ca24f10d0d8f50b030336657743dfd3150944dff/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Ff2597e738a8754dda6743dcf944af88f.jpg_up.jpg",
-   "published": "2026-11-29T04:40:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Vivica A. Fox Credits Michelle Obama For Joining 'Later Daters'",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vivica-fox-credits-michelle-obama-043857321.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/9d21b145dd0f7f2e6d6d604a6f9faa95c950defc7733e5708cb87d6c0d64501b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fd67b23f4198f9b49ab6394ee3bf03ab2.jpg_up.jpg",
-   "published": "2026-11-29T04:38:57+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mike Love, Beach Boys Singer & ‘Good Vibrations’ Co-Writer, Dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-singer-043626651.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/18663d3600d91ee1a554710d8294c52f57f271bc6360f00dafacedf81d178ade/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F5c0ecda3d88be6de0d0ce16c8f58e626.jpg",
-   "published": "2026-11-29T04:36:26+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Mike Love, Beach Boys Co-Founder And Singer, Dies At 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-co-043110133.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/09710c541600068597e29cc9d6597e132cab4eae99430b3945cc5aec3dabafc9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fd72d26b25c95ed12214979f5d7c543ff.jpg_up.jpg",
-   "published": "2026-11-29T04:31:10+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Mike Love, Beach Boys co-founder, dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-co-043051227.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/bd78beae8b4683a7d8053667e9f6cae315cf0ccada89c72dddbe2f7f2f137af8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F8ef03c5b7768f7196637bbda74d68473.jpg",
-   "published": "2026-11-29T04:30:51+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "The R-Rated Sci-Fi Sequel That Took A Violent Franchise To New Heights",
-   "url": "https://www.yahoo.com/entertainment/articles/r-rated-sci-fi-sequel-174511919.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/e8c8e232a1f9ef1ce8a4fa6b447372579d21d9c137e8ab4c5af91da6cf98297d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgiant_freakin_robot_articles_628%2F80bad4291c01efb82d02423eab0b963b.jpg_up.jpg",
-   "published": "2026-11-29T04:27:22+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mike Love, Beach Boys Co-Founder Who Kept Band Alive for 65 Years, Dead at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-co-210758617.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/3ab4fd709f653e8b6d64a156daa2c788878879207c66d26b3dda40ab0f6c917a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2F40dbcdc42bd82f9dc93aeec53eaaca82.jpg",
-   "published": "2026-11-29T04:20:04+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Ashanti Shares Update on Debut Album Re-Recording",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/ashanti-shares-debut-album-recording-041911776.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/bc83ceb5496b70f028bedd0ca0191a7deefa64c3b922ef6fd1d88d06693e6f77/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F594d333407008f73d09daaac4489d272.jpg",
-   "published": "2026-11-29T04:19:11+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mike Love Dies: Beach Boys Co-Founder Who Sang & Wrote Era-Defining Hits Was 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-dies-beach-boys-041908110.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/6d99d6eafe3c5141e6bd82f476fba27a7e9c55bdfb437fabf06468cad1020464/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fab8db5acfe734ac3fa36169b5a7dec2d.jpg_up.jpg",
-   "published": "2026-11-29T04:19:08+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Valerie Bertinelli Spots Eddie Van Halen in Son Wolfgang’s Reaction to a Surprise From the Crowd",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/valerie-bertinelli-spots-eddie-van-041447487.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/346456b034d9921ff6c7a1411fdfe3c83d6c7a6dc3f879fec264b60cf668bfb8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcloser_weekly_articles_556%2F6838835febd18328ef54ab62bf3691f2.png",
-   "published": "2026-11-29T04:14:47+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "What happened to Mike Love? What we know on Beach Boys legend's death",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/happened-mike-love-know-beach-041339417.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/72527230868b2a6eb8f68ef48f9efdf684e143d1f3f03c0dd5bdb6f33d648ada/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2F507f9cedc4a59d7003a69f1eaa637d9b.jpg",
-   "published": "2026-11-29T04:13:39+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Mike Love, Beach Boys Co-Founder, Dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-co-041222262.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/693bcdfb5ac10ef3dae2139b8802fe5a671f976f2b4ae071dac881e4bca7a67e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2F19c4dbe7ddd59d214c734e72328b7166.jpg",
-   "published": "2026-11-29T04:12:22+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Mike Love, The Beach Boys Singer and Lyricist, Dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-singer-040709787.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/595271f8deaddfb58c1c3412ef010d4f6879b197284d31a20e974f217dfd98ad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fd350869ca69948015139cf8c3637ad01.jpg",
-   "published": "2026-11-29T04:07:09+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth · covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Henry Cavill’s ‘300’ Meets ‘The Odyssey’ Action Fantasy Is Officially a Prime Video Hit",
-   "url": "https://collider.com/henry-cavill-immortals-300-streaming-prime-video-november-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/immortals-henry-cavill-2.jpg",
-   "published": "2026-11-29T04:03:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "6 Prime Video Sci-Fi Series With No Bad Seasons, Ranked",
-   "url": "https://collider.com/prime-video-sci-fi-shows-no-bad-seasons-ranked/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/drummer.jpg",
-   "published": "2026-11-29T04:02:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Forget ‘Landman,’ Billy Bob Thornton’s Best Performance Is in Hulu’s 5-Part Masterpiece",
-   "url": "https://collider.com/fargo-billy-bob-thornton-best-tv-performance-hulu/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/fargo.jpg",
-   "published": "2026-11-29T04:01:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Dwayne Johnson Recalls Thanksgiving When His Family Had No Food: 'We Were Homeless'",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/dwayne-johnson-recalls-thanksgiving-family-040021550.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/acef48902c5804612fe36cf63221f4d3187ab794d1f39d55eda79fddbf1656a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fb101e19357abb4dbb0c87aaa714e1f5f.jpg",
-   "published": "2026-11-29T04:00:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mike Love, Beach Boys Co-Founder and Mainstay for More Than Six Decades, Dies at 85",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mike-love-beach-boys-co-035749583.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/659f1715d894b153d4b473b36d81f48b2f02511e11772dc0e8da6ad00dc4b4e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F1f89f2c427e0d141a0e5ec8f794de596.jpg",
-   "published": "2026-11-29T03:57:49+00:00",
-   "trending": true,
-   "trend_term": "mike love net worth · covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
    ]
   }
  ]
