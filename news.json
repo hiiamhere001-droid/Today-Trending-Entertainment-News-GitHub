@@ -1,15 +1,329 @@
 {
- "generated_at": "2026-12-04T02:07:43.688835+00:00",
+ "generated_at": "2026-12-04T04:14:39.998118+00:00",
  "date_us": "2026-12-03",
  "per_site": {
-  "usmagazine.com": 18,
-  "news.meaww.com": 3,
+  "usmagazine.com": 17,
+  "news.meaww.com": 5,
   "profiles.yahoo.com": 11,
   "yahoo.com": 30,
   "jang.com.pk": 12,
-  "collider.com": 9
+  "collider.com": 7
  },
  "items": [
+  {
+   "title": "Pink knew about Carey Hart's dating profile, has 'absolutely moved on': Report",
+   "url": "https://news.meaww.com/pink-knew-about-carey-harts-dating-profile-has-absolutely-moved-on-report",
+   "source": "news.meaww.com",
+   "category": "Celebrity",
+   "image": "https://media.pubninja.com/articles/brand-5/covers/1796355493071_fef447c7be9f.jpg",
+   "published": "2026-12-04T04:08:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Netflix’s 2-Part Mindbending Series Gives a Masterclass in Sci-Fi Worldbuilding",
+   "url": "https://collider.com/sense8-netflix-sci-fi-masterclass/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/sense8-netflix-sci-fi.jpg",
+   "published": "2026-12-04T04:04:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ryan Gosling's Prime Video Sci-Fi Masterpiece Is a Must-Watch Before 'Star Wars: Starfighter'",
+   "url": "https://collider.com/star-wars-ryan-gosling-project-hail-mary-prime-video-streaming-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/star-wars-starfighter-ryan-gosling-flynn-gray-ocean.jpg",
+   "published": "2026-12-04T04:03:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Dallas Roberts Breaks Down His ‘Father of the Year’ ‘Law & Order’ Character",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/dallas-roberts-breaks-down-father-040051822.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/db8fe0817545324ecc114c22f37eae6306ed3a57292f895331ea719ad1fbe06e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F33f949e63337fe5d93963ef11ce3af65.jpg",
+   "published": "2026-12-04T04:00:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Cupertino’ Finally Reveals the Truth About Michael & Nichole’s Past",
+   "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/cupertino-finally-reveals-truth-michael-040003380.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/4310a19cde6d8ca16513097fb305888b2ffb474bf6a4f51276b55be476dc7107/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fee47d054e34dab528eb5fcf249d91289.jpg",
+   "published": "2026-12-04T04:00:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Cupertino’ midseason finale: The Kings talk Bo and Luke, Michael, and Nichole, and our rising paranoia",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/cupertino-midseason-finale-kings-talk-040000274.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/f0e4ec967027ac90b4bac183f68ee06b449c34481909563917bc65f65f2debb5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgold_derby_993%2F5f0adf41683d7674f13873a6254ee6dd.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Dallas Roberts Shares How the “Law & Order” Set Is Different Than Any Other: ‘Everyone’s Happy to Be There’ (Exclusive)",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/dallas-roberts-shares-law-order-040000532.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/29f94d9f08ed7f3e62086fc0c2631877328cae4ac3d37c5b7df9f3a0baf3a72f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F84a066979d0a2961ef5d05f7aa83ce7d.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Cupertino’ Turned the Threat of AI Into Broadcast’s Boldest New Legal Drama — and Made It Fun in the Process",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/cupertino-turned-threat-ai-broadcast-040000652.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/1b8c03e97c46065cff0f3efa3e53292c633b89d47e2855d6d18b8506a04f6f49/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2Fc2f081615317f6126477548d8c504108.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Cupertino’ Creators on the ‘Shocking’ Things They’ve Learned About AI and Having Creative Freedom Under Skydance: ‘Not One Minute of Pushback’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/cupertino-creators-shocking-things-ve-040000427.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/c4b80f105fdcd693e478cc3105103684da49dd317130e35ce2e18735706c5829/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Ff06ed2dd62c1bdf086a8d9926fb2a2c0.jpg",
+   "published": "2026-12-04T04:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Jax Taylor Celebrates ‘Great News’ About His Kidney Cancer Weeks After Undergoing Surgery to Remove Tumor",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jax-taylor-celebrates-great-news-034230144.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/01777842727a5962e4189aeefd37e301ad70fac1b7306af18b58c5695136c539/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F05e771e94fcbc9cc899d8ccf3279d1e6.jpg",
+   "published": "2026-12-04T03:42:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
+   ]
+  },
+  {
+   "title": "Willie Geist Calls ‘Morning Joe’ Exit ‘Bittersweet’ After 20 Years: ‘They Put Me on Air’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/willie-geist-calls-morning-joe-033629449.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/af50c1f3c8b6de65d309fa08be60cba5ac89eb2da9073718ea01a745942c3bdd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F4c3ca6596d6c8450928f7b3ade8754cc.jpg",
+   "published": "2026-12-04T03:36:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Zendaya Weighs in on Possibility of Joining Robert Pattinson in James Bond Franchise",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/zendaya-weighs-possibility-joining-robert-033411096.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/dc237d4b1b4187a48c28689a4ebcf847013fdc61b3ed86f26fba597ffdb2305d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F56debd48fb8ffa4666add10a42c6647d.jpg",
+   "published": "2026-12-04T03:34:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Taylor Swift rocks $200 vintage Chiefs sweater in first away game in 2 years",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-rocks-200-vintage-033348186.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/07b042bfc3c21b0b9a7d618ad8cd89a8b5d5560f539f46f6cb405646ba8eb0c4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_sporting_news_articles_584%2Fba8f508a66d207c46c88f699a0659d33",
+   "published": "2026-12-04T03:33:48+00:00",
+   "trending": true,
+   "trend_term": "kelce",
+   "also": [],
+   "trend_score": 200,
+   "mw": []
+  },
+  {
+   "title": "Princess Diana’s “Revenge Dress” Heading to Auction, With $150K Starting Bid",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/princess-diana-revenge-dress-heading-033117165.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/a32b94ca84666acf2d435ab9468edd453990d4b854e72d0d514ab7cd1599ed3e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2F9f60704f8926376f8633ae7900a0203e.png",
+   "published": "2026-12-04T03:31:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 15 most devastating deaths in “Law & Order” history",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/15-most-devastating-deaths-law-030000607.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/0fdb28ff0779ef887a0c1dcb1af9b65fe0b908b1287956094019c65c13e4cc00/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F8f0a9e92191c7eabb88a75bfae485cd9.jpg",
+   "published": "2026-12-04T03:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Fact Check: Did rapper Lil Wayne really collapse at a Miami restaurant?",
+   "url": "https://news.meaww.com/fact-check-did-rapper-lil-wayne-really-collapse-at-a-miami-restaurant",
+   "source": "news.meaww.com",
+   "category": "Music",
+   "image": "https://media.pubninja.com/articles/brand-6/covers/1796349027185_876cb624f8e7.jpg",
+   "published": "2026-12-04T02:54:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Charlie Sheen makes surprising confession about his love life after getting sober",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/charlie-sheen-makes-surprising-confession-025051203.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/b71b31866269b5ca43e1bc6b57e69113a067749b99dc5a642791cb053e1bd156/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F7233b2094c73066d1b1880c83800ec9e.jpg",
+   "published": "2026-12-04T02:50:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Justin Herbert’s fiancée Madison Beer gets vulnerable about her antidepressant use",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-herbert-fianc-e-madison-023840338.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/93803420fc38da41b5de6634f2bfe6083d6580193977e241b1ca67af79e73179/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F40e0207253f28dc95a9c380b7f204b11.jpg_up.jpg",
+   "published": "2026-12-04T02:38:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 15 Biggest Revelations From Angie Martinez’s Full ‘Tupac Tapes’ Interview",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/15-biggest-revelations-angie-martinez-023828266.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d7bc08a19e104b0642e1d0c78972c658616de292535f11c2436630693c1fbdfd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F9941cbd18c4a1e4892e792e907d676d8.jpg",
+   "published": "2026-12-04T02:38:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Taylor Swift Has Front Row Seat to Dakota Johnson, MGK’s Chiefs Date",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-front-row-seat-023323793.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/b4009841eb9b93d82701f520aec269d2c0f85ff709d1d81b4677b1ada15b68b1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fe__181%2Fb45e0e647cd1d64b7a5830423ace3c58.jpg",
+   "published": "2026-12-04T02:33:23+00:00",
+   "trending": true,
+   "trend_term": "kelce · covered by 2 sites",
+   "also": [
+    "jang.com.pk"
+   ],
+   "trend_score": 2200,
+   "mw": []
+  },
+  {
+   "title": "Prince Harry And Meghan Ready To ‘Fight With Everything’ For Their Kids’ Royal Future Amid William’s Rumored Title Move",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-furious-fight-023000721.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/76eea69c1f448a96bec1371acd7d6f1c8f63b158775a94a3ba3bdac7c7eba6d8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fbae601b1aceafe77d6ae404f8e99af30.png_up.jpg",
+   "published": "2026-12-04T02:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "7 Greatest Movie Endings of the 21st Century, Ranked",
+   "url": "https://collider.com/best-movie-endings-21st-century-ranked/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/project-hail-mary-1.jpg",
+   "published": "2026-12-04T02:24:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Netflix’s Newest True-Crime Series Officially Hits No. 1 on Streaming",
+   "url": "https://collider.com/netflix-trials-of-karen-read-streaming-success-november-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/netflix-logo.jpg",
+   "published": "2026-12-04T02:15:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘Harry Potter’ director Chris Columbus says JK Rowling’s views on trans ‘tainted’ series legacy",
    "url": "https://news.meaww.com/harry-potter-director-chris-columbus-says-jk-rowlings-views-on-trans-tainted-series-legacy",
@@ -86,6 +400,19 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/f4254ef4360079d8db3d3d24fe0f8aa1ee45d5756bf49e35aa43e8dc00224ae1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findiewire_268%2F43ddf42ff6839fbf55bf47ab4604caea.jpg_up.jpg",
    "published": "2026-12-04T01:39:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Here's the Story Behind the Viral Jean Paul Gaultier Knit Dress at the Debutante Ball in Paris",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heres-story-behind-viral-jean-013334238.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/54f8358f5bd794071a99aab7e2e6e363e1c678463ea01a398d8404c9bab36d27/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwho_what_wear_561%2F8695b26692ed231f74a3af7b362faa6a.jpg",
+   "published": "2026-12-04T01:33:34+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -281,6 +608,19 @@
    "mw": []
   },
   {
+   "title": "Taylor Swift Turns Heads in $5,000 Pink Minidress With a Surprising New Hairstyle",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-turns-heads-5-002609109.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/8a99515371c8921bc4b391ae14b1175858c46c5d408468f7b86e0aeb5e73c13b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparade_250%2F6a3e13da210852d83ce205ee307da5c1.jpg",
+   "published": "2026-12-04T00:26:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "The 8 Best Horror Sequels of the 2020s So Far, Ranked",
    "url": "https://collider.com/best-horror-sequels-2020s-ranked/",
    "source": "collider.com",
@@ -306,6 +646,19 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kim Kardashian Considers Bidding on Princess Diana's Iconic 'Revenge Dress' at Auction",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kim-kardashian-considers-bidding-princess-001300615.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/b26441ded076435d3b814d3e631308b907207635b672e737af3128df0559213a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparade_250%2F324a0dd82c7ae63992d21c65c80daf40.jpg",
+   "published": "2026-12-04T00:13:00+00:00",
+   "trending": true,
+   "trend_term": "kim kardashian",
+   "also": [],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -544,10 +897,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/02c40fc1d13595d9771dc1e10ff27e7c3246d6ddabfa4515b542cd791b5d70ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fda5cd3d9aa9a73c28d7aa45e1d975ba3.jpg",
    "published": "2026-12-03T23:00:20+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -557,10 +910,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/a36272e151860f1dd2f92674190989167ce7af53753602a88f4aab67622a2357/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F3c98bbf4a016400c96ac2d89ba899a82.jpg",
    "published": "2026-12-03T22:56:42+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kelce",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -657,6 +1010,19 @@
    "mw": []
   },
   {
+   "title": "Why Charlie Sheen Has Been Single 9 Years: 'Spent Most of My 50s Apologizing'",
+   "url": "https://www.usmagazine.com/celebrity-news/news/charlie-sheen-explains-why-he-has-been-single-for-9-years/",
+   "source": "usmagazine.com",
+   "category": "Music",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2233075372-Charlie-Sheen-Talks-Being-Single-for-9-Years-.jpg?crop=0px%2C4px%2C1509px%2C853px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2026-12-03T21:51:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "“What Nonsense Statement Is This?” – Fans Stunned By Elina Svitolina’s Latest Comments On Separation From Gael Monfils",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/nonsense-statement-fans-stunned-elina-214055644.html",
    "source": "yahoo.com",
@@ -725,6 +1091,51 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Bodycam Footage From Gymnast Kara Welsh's Fatal Shooting, Crime Scene Emerges",
+   "url": "https://www.usmagazine.com/celebrity-news/news/gymnast-kara-welshs-trial-begins-after-fatal-shooting/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Disturbing-Details-Emerge-From-the-Grisly-Death-of-College-All-American-Gymnast-Kara-Welsh-.jpg?crop=0px%2C20px%2C2000px%2C1130px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-03T21:33:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "Disturbing Details Emerge From the Grisly Death of College All-American Gymnast Kara Welsh",
+   "url": "https://www.yahoo.com/news/us/articles/disturbing-details-emerge-grisly-death-213323006.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/5e276efa883a3f77cc6ecb7a8763badd67421bb478e4a6a4b0e6e4b52eed4732/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fa1441ac3c6f66bc112a82c716356196e.jpg",
+   "published": "2026-12-03T21:33:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Kylie Jenner Wows in Cutout Dress While Supporting Timothee at 'Dune' Party",
+   "url": "https://www.usmagazine.com/stylish/news/kylie-jenner-goes-vintage-for-timothee-chalamets-dune-party/",
+   "source": "usmagazine.com",
+   "category": "Fashion",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kylie-Jenner-Dune-Premiere-Outfit.png?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-03T21:31:38+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -824,6 +1235,23 @@
    "mw": []
   },
   {
+   "title": "Candace Cameron Bure's Daughter Reveals Postpartum Preeclampsia Diagnosis",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/natasha-bure-reveals-postpartum-preeclampsia-diagnosis/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/natasha-bure.jpg?crop=0px%2C324px%2C1598px%2C903px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-12-03T21:12:39+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Illness"
+   ]
+  },
+  {
    "title": "CBS’ ‘Tracker’ Officially Breaks Its Biggest Rule in Season 4",
    "url": "https://collider.com/tracker-season-4-colter-shaw-first-failed-reunion-john-death/",
    "source": "collider.com",
@@ -840,6 +1268,39 @@
    ]
   },
   {
+   "title": "Cops Seek Man in Mario Hat for Allegedly Harassing Children's Hospital Patient",
+   "url": "https://www.usmagazine.com/crime-news/news/man-in-mario-hat-harassed-boston-hospital-patient-police/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Police-Search-for-Man-in-Mario-Hat-After-He-Allegedly-Harassed-Childrens-Hospital-Patient.jpg?w=927&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-03T21:03:02+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "Why Is Nidal Hasan Being Executed? Fort Hood Mass Shooting Explained",
+   "url": "https://www.usmagazine.com/crime-news/news/why-is-nidal-hasan-being-executed-fort-hood-shooting-explained/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-98350519-why-is-nidal-hasan-being-executed.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-03T20:58:17+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death",
+    "Accident"
+   ]
+  },
+  {
    "title": "10 Stephen King Movies With the Highest Rotten Tomatoes Scores, Ranked",
    "url": "https://collider.com/stephen-king-movies-highest-rotten-tomatoes-scores-ranked/",
    "source": "collider.com",
@@ -850,6 +1311,21 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kim Kardashian's Skims Brings Back Advent Calendar After Backlash",
+   "url": "https://www.usmagazine.com/stylish/news/skims-holiday-advent-calendar-returns-after-backlash/",
+   "source": "usmagazine.com",
+   "category": "Fashion",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kim-Kardashian-GettyImages-2304056819.jpg?crop=0px%2C41px%2C1333px%2C753px&resize=1000%2C563&quality=55&strip=all",
+   "published": "2026-12-03T20:51:55+00:00",
+   "trending": true,
+   "trend_term": "kim kardashian · covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -872,6 +1348,32 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/9ee5250d6df910ce85e399cc10e51f8f41fdb677239dec957f4ec0ce0a26c731/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2F904f12135eb7086044f3e309b910b37f.jpg",
    "published": "2026-12-03T20:40:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jaguars’ Arik Armstead Provides Emotional Update After Spending 1 Week in NICU With Newborn",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jaguars-arik-armstead-provides-emotional-204034215.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e84f941a69bab0dcd3551e810c26252caad984313aea588657ad39239fb0a460/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fec6464ee881ff5782efbc1c33c863b71.jpg",
+   "published": "2026-12-03T20:40:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kelsea Ballerini Defends Ex-Husband Morgan Evans’ Girlfriend Laci Kaye Booth Amid Online Hate",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/kelsea-ballerini-defends-ex-husband-203929015.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d4e5566289aa482bdbd8db33bc3adfaa2eef729fe2f09871e49af326f7593d4e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F0fbee106ac3c03da0e1664a680b6188b.jpg",
+   "published": "2026-12-03T20:39:29+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -944,16 +1446,33 @@
    "mw": []
   },
   {
+   "title": "Elle Fanning and Fiance Gus Wenner’s Relationship Timeline: From 1st Date to Engagement",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/elle-fanning-fiance-gus-wenner-200725856.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4f96670e379c087f1df86b80f14edf384f5f2d17dc8a8a5acdea88b6a619e531/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fe8eae8805cf6df54ac73218b910a2529.jpg",
+   "published": "2026-12-03T20:07:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
    "title": "The Amazing Race's Anuar Addresses Fan Theory He's Secretly a Spy",
    "url": "https://www.usmagazine.com/celebrity-news/news/the-amazing-races-anuar-addresses-theory-hes-a-spy/",
    "source": "usmagazine.com",
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/08/Anuar-Tager-and-Andrea-Tager-The-Amazing-Race-Season-39.jpg?crop=0px%2C104px%2C1334px%2C753px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-12-03T20:02:44+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1391,10 +1910,10 @@
    "category": "Celebrity",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-03/77270_112752_eng.jpg",
    "published": "2026-12-03T23:55:10+05:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kelce",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Wedding"
    ]
@@ -2103,10 +2622,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/628953705bd3277ad19d434e6c0cd3325362af7559563579a0007a3159703498/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F9b1faa37378b1288573ee6179cdb129f.jpg",
    "published": "2026-12-03T16:48:41+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2700,10 +3219,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/5410419f59689f33118f970c5c103b4ac0201f74633d26bf54a2aaf9b74a66c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F1c3649f77a77a1286523b500812ce973.jpg",
    "published": "2026-12-03T14:09:26+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2713,10 +3232,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/982ef85b81b6ebd73df37fdc0f20d0cf7b3692631b9743d548910ace1e09b620/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcosmopolitan_438%2F68d4fab5bc281a9e1175b5ece8e7bc02.jpg_up.jpg",
    "published": "2026-12-03T14:04:46+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "Big move"
    ]
@@ -2767,10 +3286,12 @@
    "category": "Celebrity",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-03/77261_064441_eng.jpg",
    "published": "2026-12-03T18:46:04+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "kim kardashian · covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -3204,10 +3725,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1244598956.jpg?crop=0px%2C44px%2C2896px%2C1635px&resize=1000%2C563&quality=74&strip=all",
    "published": "2026-12-03T11:16:51+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3325,10 +3846,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/c867cd7521d4759453de781267509cc229347dec2596a4e98124b90b2e34d8ba/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Ff696c936b955a3a30b1a8fc225d5ac0d.jpg",
    "published": "2026-12-03T09:29:09+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3557,10 +4078,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/08aa2fed870ca03bc963644ce90dbdce51f5da59685dc90c1be8bdf15382b3eb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2F5b93be450ad92af3e3ee965508441dbb.jpg",
    "published": "2026-12-03T07:48:54+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3652,10 +4173,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/39ebf251b02a8647bbcf76647ec5c2496c2a155e5d5c2e74e5419a929284f867/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F073754ed132e7b117b2bb820e8a88582.jpg",
    "published": "2026-12-03T06:03:52+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -4475,11 +4996,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/d475d15fcaa32feb2f0db90b7aa61a5dabbc55478518fd987bc6a91e09355c33/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Ffffe244beb2510adebdb96edea149a04.jpg",
    "published": "2026-12-03T00:30:00+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "kelce · covered by 2 sites",
    "also": [
     "jang.com.pk"
    ],
-   "trend_score": 2000,
+   "trend_score": 2200,
    "mw": []
   },
   {
@@ -4489,10 +5010,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/968e1913635d1031ccb8c11fe3f161b71a3f029835d34542ef49933c5bca2020/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fa34c38b0fd2a3c98298a04f0d464ba5c.jpg",
    "published": "2026-12-03T00:25:25+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Split",
     "Wedding"
@@ -4848,10 +5371,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/bb10ddaa78bd2bf2b4bad4e76e171a87a193323438fac2de9b7aea3e47583085/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Faa469f135a7bad2a27c3e0499ccb39e9.jpg",
    "published": "2026-12-02T22:40:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5165,10 +5688,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/7c7a84fafa40065942397450c59461ad5c5074ac8d8ef9c542b9ba91cac11aca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2F6f48b88fe6a8dfa8b43a025f70969231.jpg",
    "published": "2026-12-02T21:34:56+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5230,10 +5753,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/10c2fe8545b0131efc4118b448b2430f29b17f5fe36d20d948b501f695d60844/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstar_860%2F81956558ebd7ed69c10135b03407ee07.jpg",
    "published": "2026-12-02T21:16:20+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5256,10 +5779,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/b824f4546431b27b1bdcf270be6bb4678738e222909b0f75d639a4bcba317239/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Ffa4e2fa909d256dfc2651e4ae64a2ad7.png",
    "published": "2026-12-02T21:02:51+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5851,10 +6374,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/0f518654eeaea279edbb13f289b1bce7627dff166cde8eb7d296acbbe6e830ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F7eda2affae38c81dfd9c1ab56c9a1fb3.jpg",
    "published": "2026-12-02T18:53:40+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -6547,10 +7070,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2277909758-taylor-swift-travis-kelce.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=78&strip=all",
    "published": "2026-12-02T16:09:33+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kelce",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -6830,10 +7353,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/d35817b30773cde4ba023308318f56044a3a2011f9805508ea4ed441edd3e06e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fharper_s_bazaar_391%2F51636615e8296322b07414eabf66f653.jpg",
    "published": "2026-12-02T15:35:16+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -6890,10 +7413,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/74807783faf85237680950b44cc6cd77160c574bd3b5c5ca24a96849cdee876c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fharper_s_bazaar_391%2F69477a095f91eb3a10e9b231dda412a1.jpg",
    "published": "2026-12-02T15:02:49+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -7667,10 +8190,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/dd9e7e6893953310730fa79ca4e20ef65f3f68bb06347c8bc71c6978f619e85d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F93dd283b391fabf98fd2450363874541.jpg",
    "published": "2026-12-02T10:12:23+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kim kardashian",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -8214,297 +8737,6 @@
    "category": "Movies",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/lord-of-the-rings-the-return-of-the-king-john-noble.jpg",
    "published": "2026-12-02T04:19:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Ireland Baldwin and Boyfriend RAC Welcome Second Baby Together and Reveal Unique Name",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/ireland-baldwin-boyfriend-rac-welcome-040830458.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e96b11bf70fa151bd1c77b5e1e5867e9a53af19b44f559357b769fd10b6e716f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F9db71f942253efce7cc3ba8e917acd81.jpg",
-   "published": "2026-12-02T04:08:30+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Chris Hughes addresses JoJo Siwa breakup rumors, calls claims 'complete nonsense'",
-   "url": "https://news.meaww.com/chris-hughes-addresses-jojo-siwa-breakup-rumors-calls-claims-complete-nonsense",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-5/covers/1796178741586_cd411e8e12a0.jpg",
-   "published": "2026-12-02T03:53:56+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "Elizabeth Holmes' Partner Billy Evans Trolls Amanda Seyfried After Her Divorce",
-   "url": "https://www.usmagazine.com/celebrity-news/news/elizabeth-holmes-partner-billy-evans-trolls-amanda-seyfried/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2304178481-Elizabeth-Holmes-Partner-Billy-Evans-Trolls-Amanda-Seyfried.jpg",
-   "published": "2026-12-02T03:16:39+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "5 LitRPG Books That Will Keep You Hooked Until the Very Last Page",
-   "url": "https://collider.com/best-litrpg-books-hooked-last-page-dungeon-crawler-carl/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/game-at-carousel-book-1.jpg",
-   "published": "2026-12-02T03:13:36+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "CBS' Big 'Yellowstone' Reunion Could Ruin What Makes 'Marshals' Work",
-   "url": "https://collider.com/cbs-mashals-yellowstone-reunion-cal-cancer-story/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/copy-of-collider-template-2026-10-27t144226-948.jpg",
-   "published": "2026-12-02T03:07:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Singapore Minister Bets on Human Touch in ‘Attention Economy,’ Unveils Push for International VFX and Post Work",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/singapore-minister-bets-human-touch-030205856.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/317580f89c64cb30e7f4a4a5c5dd998dc03479f34d191df3bb1215fb66b47eee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F20f13d20cc331592ad6c6f71409ae590.jpg_up.jpg",
-   "published": "2026-12-02T03:02:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "RAYE Says ‘All the Brides Are Ignoring the Lyrics’ to ‘Where Is My Husband!’: ‘It’s Really a Single Person’s Perspective’",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/raye-says-brides-ignoring-lyrics-030101324.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/b57cf19afc60e4826e7ef2475c84570501a0e381708e3103a075b1e07317300e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F819edf215b00e9b6c388170389e4cbf4.jpg",
-   "published": "2026-12-02T03:01:01+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "The Leading Ladies Of Bridgerton Are So Gorgeous Without Makeup In Real Life",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/leading-ladies-bridgerton-gorgeous-without-030000267.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/5e1005751dd8f4eb503dc5a331f8b3c866a6e93a309d7f77439fefa577543dac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fglam_992%2F8cd705d6ae8066102208eb81b8fed1f9.jpg",
-   "published": "2026-12-02T03:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kyle Busch’s widow Samantha shares emotional post about holiday season amid NASCAR star’s death",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/kyle-busch-widow-samantha-shares-025520479.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/928e7f6f6a5d40a8cfbe1513d611390c60416501ea41554e1da4109540f389ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2F59e5db4a424f8857c646f7a392a5cd4a.jpg_up.jpg",
-   "published": "2026-12-02T02:55:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Paul McCartney woke up with a melody in his head. He spent weeks asking if it belonged to someone.",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/paul-mccartney-woke-melody-head-025012198.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/d08d59ce335840b603d871ff349dfe448edc496018907a08394d36a13d3cfa44/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2Fa8af142a96e4a68fb991fe22ee9a524d.jpg_up.jpg",
-   "published": "2026-12-02T02:50:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "A lost Johnny Cash recording gave his son one more chance to play music with his dad",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/lost-johnny-cash-recording-gave-024949575.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/3a1348a69facd2bf769ecdd2bbd0d2f032182f1d7d4898aa697018d79dae4631/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2F1854f42e31aa9967c46490789de05ab6.jpg_up.jpg",
-   "published": "2026-12-02T02:49:49+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Sir Michael Caine 'blew the doors off life': Royal Family leads tributes to acting legend",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/acting-legend-sir-michael-caine-172317882.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/cb4243bf907276c335fb859828d4cadba659c0721233208ca733843bb2403505/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Ff696fc94abf9b2050a660885424613b8.jpg",
-   "published": "2026-12-02T02:49:39+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Pirates of the Caribbean’ Writer Stuart Beattie and the Filmmakers Behind Skydance-Selected Singapore Projects on Taking Local Stories Global",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/pirates-caribbean-writer-stuart-beattie-024500254.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/0ab8390d76dca5bff9a20687520dfde353a04253b072753e041055378f64c0a7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F4ea7f9e8f01eedfd624ef6c2ad4857ee.jpg_up.jpg",
-   "published": "2026-12-02T02:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘I Couldn’t Look Him in the Face,’ ‘It Took Me 20 Minutes’ — Knicks Superfan Timothée Chalamet Opens Up About Being Starstruck by LeBron James",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/couldn-t-look-him-face-024222935.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/0d4d7e588f49169e4c24a3a255e274dc84de0322a48c67a275ba0bf5af250371/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpro_football_network_512%2Fdd1db9d74b4395ac05c361342405dc6e.jpg",
-   "published": "2026-12-02T02:42:22+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "FX, Hulu renew ‘The Drop: A Snowfall Saga’ for season two",
-   "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/fx-hulu-renew-drop-snowfall-023637335.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "image": "https://s.yimg.com/lo/mysterio/api/2f8aa423ba9838887e8f09aca9692f4043f24960675197e48db7e5f873188cb8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthegrio_yahoo_articles_946%2Fbbab1a1d354d1fb8131870a5e92a61d5.jpg",
-   "published": "2026-12-02T02:36:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Penélope Cruz’s Director Thought She Was Joking About Her Brain Aneurysm Scare",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/pen-lope-cruz-director-thought-023030210.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/790d985d5215ca7a55797c9ed47944dd32a7f3bb4024b07856509bae037a3f6a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Ff0442350c028a844c3cb45378d36c05a.jpg",
-   "published": "2026-12-02T02:30:30+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jack Antonoff shuts down rumors he cheated on ex Margaret Qualley a month after filing for divorce",
-   "url": "https://news.meaww.com/jack-antonoff-shuts-down-rumors-he-cheated-on-ex-margaret-qualley-a-month-after-filing-for-divorce",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-5/covers/1796174691785_29b7e92cd953.jpg",
-   "published": "2026-12-02T02:22:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "There Were So Many Versions of Michael Caine to Love",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/were-many-versions-michael-caine-022147232.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/d2767d98cd80c998106c894873aaa40f5412b37a51501a9d49375f21bab6707f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftime_72%2F012f7790411bddbc80e215f6c730019a.jpg_up.jpg",
-   "published": "2026-12-02T02:21:47+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Warren Buffett dies at 96: A look at his pop culture legacy, from “Entourage” to “Wall Street 2”",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/warren-buffett-dies-96-look-021329224.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/4168845827af924c108bb6eeba1167b7400660f2e01eb737c8067fb610532681/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2Fb7d2ea87b79c92932d57d50e6ccfcf91.jpg",
-   "published": "2026-12-02T02:13:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "‘Hunting Wives’ Star’s 96-Minute Thriller Officially Gets Netflix Release",
-   "url": "https://collider.com/hunting-wives-malin-akerman-aviary-thriller-netflix-december-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the_hunting_wives_n_s2_e2_00_33_15_11rc_c.jpg",
-   "published": "2026-12-02T02:12:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Brittany Snow recalls bedroom scene with 'challenging' actor",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/brittany-snow-recalls-bedroom-scene-021100933.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/eb13187809923e632c7766c0447badd580ea359206fd4c3526a9ca03d4b9dba0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2Faa7e1615fc9a1065e4fc7b605dae8039.jpg_up.jpg",
-   "published": "2026-12-02T02:11:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
