@@ -1,15 +1,106 @@
 {
- "generated_at": "2026-12-05T05:56:53.758818+00:00",
+ "generated_at": "2026-12-05T07:03:29.843771+00:00",
  "date_us": "2026-12-05",
  "per_site": {
   "usmagazine.com": 19,
-  "news.meaww.com": 4,
-  "profiles.yahoo.com": 10,
+  "news.meaww.com": 3,
+  "profiles.yahoo.com": 7,
   "yahoo.com": 30,
   "jang.com.pk": 7,
   "collider.com": 10
  },
  "items": [
+  {
+   "title": "Prince Harry pal makes big revelation on Archie, Lilibet’s UK life after security blow",
+   "url": "https://jang.com.pk/en/77326-prince-harry-pal-makes-big-revelation-on-archie-lilibets-uk-life-after-security-blow-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-05/77326_114119_eng.jpg",
+   "published": "2026-12-05T11:40:29+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Gracie Abrams Credits Taylor Swift for ‘Surprise Song’ Idea",
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/gracie-abrams-credits-taylor-swift-063114871.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/fe56626f8ca872108460109ce437d764e5c43d1d04d0e91efc4b5d0207dc329b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2Fd2e99f750e6a0322ab149a79fa4f64c1.jpg",
+   "published": "2026-12-05T06:31:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'I drove 4,000 miles to every club that signed me in football game'",
+   "url": "https://www.yahoo.com/entertainment/music/articles/drove-4-000-miles-every-063103496.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/2afcefaa447c37c214854d8bb7ecd3ab151101db722fdf2130cb2f6a8a4b3d94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64f68d93b7ec1b82597074ef63dcf9ba.png_up.jpg",
+   "published": "2026-12-05T06:31:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Batman's bike from The Dark Knight sells for £450k",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/batmans-bike-dark-knight-sells-062438665.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/849d043bb937db7d8c27da29badfbfa4be641e7ee20f73efb9aff5456b56a98c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fa007c4b9fa7d4cce7097b53542024411.jpg",
+   "published": "2026-12-05T06:24:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Emma Watson caught kissing mystery man after rare Hollywood appearance",
+   "url": "https://jang.com.pk/en/77325-emma-watson-caught-kissing-mystery-man-after-rare-hollywood-appearance-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-05/77325_111658_eng.jpg",
+   "published": "2026-12-05T11:15:21+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Denis Villeneuve responds to Florence Pugh's pitch for villain role in his 'James Bond' film",
+   "url": "https://news.meaww.com/denis-villeneuve-responds-to-florence-pughs-pitch-for-villain-role-in-his-james-bond-film",
+   "source": "news.meaww.com",
+   "category": "Movies",
+   "image": "https://media.pubninja.com/articles/brand-5/covers/1796447914992_ba4fdd460242.jpg",
+   "published": "2026-12-05T06:06:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Brooks Nader on Christie Brinkley Discovering Her, Her Sisters’ Fashion Influence and the Importance of Shoes: ‘I Feel So Carrie Bradshaw’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/brooks-nader-christie-brinkley-discovering-060000169.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/08642e3e0ef21849123d58adb5273271a801746a6ecc0c15ccdfcdb17af07240/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2F36989c30d8d1f196d2123573a33f2bad.jpg",
+   "published": "2026-12-05T06:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "James Taylor Hilariously Suits Up for Ticks and Deer Hunters While Taking His Dogs for a Walk in the Massachusetts Woods",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/james-taylor-hilariously-suits-ticks-055142954.html",
@@ -17,6 +108,45 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/efd7ca9c4b61ff1cd4c73447d3f5aa71bf578b14f11fc443c33d6df4a4ec78bb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fd1b90faa8a5dcf734fbf55484e4b6974.jpg",
    "published": "2026-12-05T05:51:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Heidi Klum and daughter Leni share behind-the-scenes video from joint photoshoot",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-daughter-leni-share-054907751.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/5e2fbdb939130dc9a8d9f3092c961f445f470fdae17eca42b5a11afb7961b6fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F0b85bde19fd7392b50b5ce8e34c3c455.jpg",
+   "published": "2026-12-05T05:49:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "IDA Documentary Award Winners Led by ‘Concrete Land’",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/ida-documentary-award-winners-led-054738785.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/537cb39c7535d350de64b7f376ca989a1aa228a65db73a92613729302a7c65c2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findiewire_268%2Fb1faa5c3f32ad21ea049340ca168faf3.jpg_up.jpg",
+   "published": "2026-12-05T05:47:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "IDA Documentary Awards: ‘Concrete Land’ Takes Top Award; ‘A Fox Under A Pink Moon,’ ‘American Doctor,’ ‘Rehearsals For A Revolution’ Claim Prizes",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/ida-documentary-awards-concrete-land-054600931.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/ed614004bdb8bb5aaf368434b4a9d31813ec9f9e718c746a555db608cf0d0edd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F25dddf0f4eaac69ce61cfb70b8533af6.png",
+   "published": "2026-12-05T05:46:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -156,6 +286,19 @@
    "mw": []
   },
   {
+   "title": "Alan Ritchson Revisits His Awkward 2004 ‘American Idol’ Audition, Reveals Why He’s Never Sung That Song Again",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/alan-ritchson-revisits-awkward-2004-043034478.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/2eeca8e507da5b30d0f08b3e244efc3157b18bcee88ce216a7526bbaf0b9b3bb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2F9bcc8186a4da1605c494475adb4897f0.jpg_up.jpg",
+   "published": "2026-12-05T04:30:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Gwyneth Paltrow Still Keeps A Personal Memento From Madonna Despite Their Alleged Rift",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/gwyneth-paltrow-still-keeps-personal-043000277.html",
    "source": "yahoo.com",
@@ -175,10 +318,10 @@
    "category": "Movies",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/09/Brendan-Fraser-Blast-From-The-Past.jpg",
    "published": "2026-12-05T04:29:12+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "christopher walken",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -311,12 +454,10 @@
    "category": "Movies",
    "image": "https://media.pubninja.com/articles/brand-5/covers/1796440358279_6e23704382ec.jpg",
    "published": "2026-12-05T03:54:25+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -890,7 +1031,7 @@
    "trending": true,
    "trend_term": "the hunger games: sunrise on the reaping",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -972,12 +1113,42 @@
    "mw": []
   },
   {
+   "title": "Jaime Pressly's DUI Arrest, Troy Aikman to Leave ESPN and More Top Us Stories",
+   "url": "https://www.usmagazine.com/celebrity-news/news/jaime-presslys-dui-troy-aikman-leaving-espn-top-us-stories/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jaime-Presslys-DUI-Arrest-Troy-Aikman-to-Leave-ESPN-and-More-Top-Us-Stories.jpg?crop=0px%2C27px%2C2000px%2C1131px&resize=1000%2C563&quality=78&strip=all",
+   "published": "2026-12-05T00:08:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident",
+    "Sudden",
+    "Big move"
+   ]
+  },
+  {
    "title": "The 10 Greatest TV Characters of 2026, Ranked",
    "url": "https://collider.com/best-tv-characters-2026-ranked/",
    "source": "collider.com",
    "category": "TV",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/fallout-season-3-walton-goggins.jpg",
    "published": "2026-12-05T00:05:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Marcia Gay Harden on Playing Her 'Worst' Villain, Memories of Diane Keaton",
+   "url": "https://www.usmagazine.com/celebrity-news/news/marcia-gay-harden-on-trinity-conspiracies-and-diane-keaton/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Marcia-Gay-Harden-On-Playing-Her-Worst-Villain-Political-Conspiracies-and-Learning-From-Diane-Keaton.jpg",
+   "published": "2026-12-05T00:00:58+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1108,10 +1279,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/What-Happened-to-Evan-Sands-New-Jersey-Police-Officer-Killed-in-Shooting-Was-Dad-of-2-Young-Kids.jpg?crop=0px%2C95px%2C999px%2C564px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-04T23:22:18+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Split",
@@ -1164,10 +1337,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2023/10/Who-Is-Jessy-Schram-6-Things-to-Know-About-Hallmarks-Mystic-Christmas-Star-feature.jpg",
    "published": "2026-12-04T23:15:16+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1184,16 +1359,16 @@
    "mw": []
   },
   {
-   "title": "Marie Osmond Celebrates Daughter Jessica's Wedding to Wife With Rare Photos",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/marie-osmond-celebrates-daughter-jessicas-wedding-to-wife/",
-   "source": "usmagazine.com",
+   "title": "Marie Osmond Celebrates Daughter Jessica’s Wedding to Wife Bailey With Rare Family Photos",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/marie-osmond-celebrates-daughter-jessica-231136185.html",
+   "source": "profiles.yahoo.com",
    "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1130391012-Marie-Osmond-e1796424729854.jpg?crop=0px%2C92px%2C1333px%2C752px&resize=1000%2C563&quality=62&strip=all",
-   "published": "2026-12-04T23:14:36+00:00",
+   "image": "https://s.yimg.com/lo/mysterio/api/97cae6435fded32313cef3e98b96647f310a313e7c50641f97595d1d854659f8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F98c2651efd0e3e1313c419680510c085.jpg",
+   "published": "2026-12-04T23:11:36+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "yahoo.com"
+    "usmagazine.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -1280,10 +1455,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/2Up-Images-142.jpg?crop=0px%2C24px%2C2000px%2C1131px&resize=1000%2C563&quality=47&strip=all",
    "published": "2026-12-04T23:00:44+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Split",
     "Wedding"
@@ -1565,12 +1742,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Lisa-Maxwells-Daughter-Cause-of-Death-Revealed.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-04T22:21:46+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -1582,12 +1757,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Man-Sentenced-for-Killing-Estranged-Wife-as-Her-Child-Slept-Next-to-Her.jpg?crop=4px%2C199px%2C1996px%2C1127px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-04T22:20:29+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Split"
    ]
@@ -1599,12 +1772,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Serial-Killer-Suspects-Ex-Stepdaughter-Recalls-His-Horrific-Abuse-Feared-Shed-Die-in-His-Home.jpg?w=1000&h=500&crop=1&quality=86&strip=all",
    "published": "2026-12-04T22:18:45+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1614,12 +1785,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jim-Curtis-Sounds-Off-on-Being-Called-a-Hypnotist-Amid-Jennifer-Aniston-Romance.jpg?crop=0px%2C23px%2C1581px%2C894px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-12-04T22:15:55+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1694,12 +1863,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/2-1000-Lb.-Sisters-Star-Amy-Slatons-Ex-Husband-Michael-Halterman-Pleads-Not-Guilty-to-Child-Abuse.jpg",
    "published": "2026-12-04T22:02:48+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -1728,12 +1895,10 @@
    "category": "Fashion",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Iris-Kendall-IG.jpg",
    "published": "2026-12-04T21:47:55+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Illness"
    ]
@@ -8647,11 +8812,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2224028375.jpg?crop=0px%2C113px%2C1333px%2C753px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-12-03T17:59:56+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "jang.com.pk"
+    "jang.com.pk",
+    "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -10620,133 +10786,6 @@
    "also": [],
    "trend_score": 0,
    "mw": []
-  },
-  {
-   "title": "Matt Damon picks Zendaya and Tom Holland’s private nuptials as ‘the wedding of the year’",
-   "url": "https://news.meaww.com/matt-damon-picks-zendaya-and-tom-hollands-private-nuptials-as-the-wedding-of-the-year",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-5/covers/1796276887998_ff920e86d6a1.jpg",
-   "published": "2026-12-03T06:41:28+00:00",
-   "trending": true,
-   "trend_term": "tom holland · covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Amanda Batula and West Wilson Make Red Carpet Debut After Scandal",
-   "url": "https://www.usmagazine.com/celebrity-news/news/amanda-batula-and-west-wilson-make-red-carpet-debut/",
-   "source": "usmagazine.com",
-   "category": "Fashion",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2307965757-Amanda-Batula-and-West-Wilson-Make-Red-Carpet-Debut-After-Scandal-e1796276772818.jpg",
-   "published": "2026-12-03T06:31:47+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Lisa Bonet Makes Rare Appearance With Kids at ‘Dune 3’ Premiere",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/lisa-bonet-makes-rare-appearance-060632919.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/8fdfe12cb97a4f8cac6c938bdc765e2389f31e275b2bc01a7a12d0092735b250/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fd62d4c292d7fb0bb18113a4eadae8bea.jpg",
-   "published": "2026-12-03T06:06:32+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Taylor Swift is ‘definitely pregnant’, flaunts ‘little baby bump’ at THR event",
-   "url": "https://jang.com.pk/en/77240-taylor-swift-is-definitely-pregnant-flaunts-little-baby-bump-at-thr-event-news",
-   "source": "jang.com.pk",
-   "category": "Celebrity",
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-03/77240_110707_eng.jpg",
-   "published": "2026-12-03T11:06:21+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kim Kardashian Teases Whether or Not She’s Trying to Buy Princess Diana’s ‘Revenge Dress’ at Auction",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kim-kardashian-teases-whether-not-060352372.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/39ebf251b02a8647bbcf76647ec5c2496c2a155e5d5c2e74e5419a929284f867/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F073754ed132e7b117b2bb820e8a88582.jpg",
-   "published": "2026-12-03T06:03:52+00:00",
-   "trending": true,
-   "trend_term": "kim kardashian",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Dune 3’ First Reactions: Denis Villeneuve Delivers ‘Show-Stopping Spectacle’; Timothée Chalamet and Zendaya are ‘Oscar-Worthy’ While Robert Pattinson ‘Steals the Show’",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/dune-3-first-reactions-denis-060313745.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/f841be4f18a037119b4eac03b71dad33012bdaea389dad76a9cb9cb9896aded8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F049acc9b75588b3087c9c57d2fcb0e6c.png",
-   "published": "2026-12-03T06:03:13+00:00",
-   "trending": true,
-   "trend_term": "dune 2",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Taylor Swift Slams ‘Suspicious’ Double Standard Facing Successful Women",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/taylor-swift-slams-suspicious-double-060000417.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/7cc492ea72619a85a0bf402f334feb169bc2ef069dbdbd1f4781e1db7e78da90/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fe9d5db95f53e98af9166f1c8c20313ac.jpg",
-   "published": "2026-12-03T06:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lanvin Pre-Fall 2027: All in the Family",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/lanvin-pre-fall-2027-family-060000845.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/437c5308d7eec2c71717360cdde13c86a4b34f0ef3247f1a1984fa6e707b0a4a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F18bf27a717eab5af5a07e01c074bff86.jpg",
-   "published": "2026-12-03T06:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Vin Diesel Pays Tribute to ‘the Man Who Called Me Son,’ His Late Friend and Costar Michael Caine",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/vin-diesel-pays-tribute-man-055701990.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/1cb8d87512ce4928928a45334434c75d7ee43f62deb63e754d8645c4d322ae73/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F58d535bde07c325e12898d7360623eae.jpg",
-   "published": "2026-12-03T05:57:01+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
-   ]
   }
  ]
 }
