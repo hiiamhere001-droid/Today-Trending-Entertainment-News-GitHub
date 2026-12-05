@@ -1,15 +1,158 @@
 {
- "generated_at": "2026-12-05T08:20:48.079851+00:00",
+ "generated_at": "2026-12-05T09:52:51.025819+00:00",
  "date_us": "2026-12-05",
  "per_site": {
   "usmagazine.com": 19,
-  "news.meaww.com": 4,
-  "profiles.yahoo.com": 8,
+  "news.meaww.com": 3,
+  "profiles.yahoo.com": 9,
   "yahoo.com": 30,
-  "jang.com.pk": 7,
+  "jang.com.pk": 4,
   "collider.com": 10
  },
  "items": [
+  {
+   "title": "‘Andor’ Creator Tony Gilroy Reveals the Movie He Still Regrets Not Making 15 Years Later",
+   "url": "https://collider.com/behemoth-tony-gilroy-eva-victor-interview/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/behemoth-tony-gilroy-eva-victor-interview.jpg",
+   "published": "2026-12-05T09:50:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jon Bernthal’s 100-Minute Taylor Sheridan Western Officially Says Goodbye to Netflix",
+   "url": "https://collider.com/jon-bernthal-taylor-sheridan-those-who-wish-me-dead-leaving-netflix-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/those-who-wish-me-dead-jon-bernthal.jpg",
+   "published": "2026-12-05T09:40:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'I drove 4,000 miles to every club that signed me in football game'",
+   "url": "https://www.yahoo.com/entertainment/music/articles/drove-4-000-miles-every-063103496.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/2afcefaa447c37c214854d8bb7ecd3ab151101db722fdf2130cb2f6a8a4b3d94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64f68d93b7ec1b82597074ef63dcf9ba.png_up.jpg",
+   "published": "2026-12-05T09:35:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Prime Video’s First ‘Fallout’ Spin-Off Officially Premieres in 2027",
+   "url": "https://collider.com/fallout-shelter-the-experiment-release-date-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/fallout-season-2-walton-goggins-as-the-ghoul.jpg",
+   "published": "2026-12-05T09:20:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jason Statham’s 2026 Action Thriller Officially Scores a New Streaming Home",
+   "url": "https://collider.com/jason-statham-mutiny-streaming-starz-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/jason-statham.jpg",
+   "published": "2026-12-05T09:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Princess Amalia of the Netherlands is the epitome of ladylike in £480 Self-Portrait dress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/princess-amalia-netherlands-epitome-ladylike-090000628.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/bdaa3e7fceb55b5622551e729ca9ac6a293a8d67faa1894ba1dc6353f813f712/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F4e13fe346117d64c8892c75a6225bcf8.jpg",
+   "published": "2026-12-05T09:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meghan Markle’s Friend Casts Doubt On Sussexes’ Future In Britain As Duchess Is Said To Be ‘Not Good At Tolerating Misery Or Embarrassment’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-friend-casts-doubt-090000937.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/05c1532a577b08172f5ec8c85fe103f926a7a60ddc6f8e3f435fff9129d5f830/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fd7bc640b33444c62636350870ccacdab.jpg",
+   "published": "2026-12-05T09:00:00+00:00",
+   "trending": true,
+   "trend_term": "meghan markle",
+   "also": [],
+   "trend_score": 200,
+   "mw": []
+  },
+  {
+   "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
+   "url": "https://www.yahoo.com/entertainment/articles/15-pop-culture-moments-defined-010020253.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/299591adf50208ef747d751b8567255a7ab0ff9910a14178a37ec5b54e541818/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fab927de75268eea39527277b80260254.jpg",
+   "published": "2026-12-05T08:55:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The name is not Bond, it's Mr Darcy - Lowden revels in latest role",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/name-not-bond-mr-darcy-224518706.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/013415b2e186f4697d8e70ed0c61c6fbbdd2c85de86a5607913f3a1cf9ce470e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F3d1c98e2c715ed936d396f9aa3e59e02.jpg",
+   "published": "2026-12-05T08:41:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Josh Allen’s Wife Hailee Steinfeld Shares Personal News Before Bills-Patriots Game",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/josh-allen-wife-hailee-steinfeld-084011742.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/5024948e7cb2dd6831249a2bf1fa78bf2e69173dde732b35517f521cccd67547/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2Ff34143d029b047047a23400e78883c8f.jpg",
+   "published": "2026-12-05T08:40:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Star Wars director defends new movie trailer after fan criticism",
+   "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/director-star-wars-movie-defends-152654996.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/145af05206c393b70306e0fc4bd2cfb3839001594056054ae52dfb28dfa6213a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fbb4b5e50d1b637bef638184da1248476.jpg",
+   "published": "2026-12-05T08:37:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Famous birthdays for Dec. 5: John Rzeznik, Conan Gray",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/famous-birthdays-dec-5-john-080007566.html",
@@ -17,6 +160,19 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/34179dc73f64742ac31425dca24e7820c26465b03f82b6211519d2021502ee7a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2F7fa52207b75ec27aa2bc25d7c2accb6e.jpg",
    "published": "2026-12-05T08:00:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "What To Watch Saturday: Amanda Seyfried Hosts SNL, A Grand Biltmore Christmas On Hallmark, And More",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/watch-saturday-amanda-seyfried-hosts-080000413.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/aab7134c85b49731dca45d108b97bf159a92798582404ceb799648bda06bacf7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftvline.com%2F99056bef6ae3a4817c7ca3eed1b44887.jpg",
+   "published": "2026-12-05T08:00:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -166,10 +322,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/23463aceeee62613152eb04d23e2786511525cad7fc196ddde21c912bd34374e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F9ff94238e3314768726d6654865a86d4.jpg",
    "published": "2026-12-05T06:42:39+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "jaden smith",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -192,19 +348,6 @@
    "category": "Music",
    "image": "https://s.yimg.com/lo/mysterio/api/fe56626f8ca872108460109ce437d764e5c43d1d04d0e91efc4b5d0207dc329b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2Fd2e99f750e6a0322ab149a79fa4f64c1.jpg",
    "published": "2026-12-05T06:31:14+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'I drove 4,000 miles to every club that signed me in football game'",
-   "url": "https://www.yahoo.com/entertainment/music/articles/drove-4-000-miles-every-063103496.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/2afcefaa447c37c214854d8bb7ecd3ab151101db722fdf2130cb2f6a8a4b3d94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64f68d93b7ec1b82597074ef63dcf9ba.png_up.jpg",
-   "published": "2026-12-05T06:31:03+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -236,6 +379,21 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Jenna Elfman Looks Stunning on the Red Carpet After Chuck Lorre Revealed Why She Refused To Work With Him",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/jenna-elfman-looks-stunning-red-061300569.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/04a5a4062444378a173b2a029ac8ed88da6b3c6e2bb6f153e40a6c83b7d58d8b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparade_250%2F4339b884545617e5d28865fec0c9c595.jpg",
+   "published": "2026-12-05T06:13:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
   },
   {
    "title": "Denis Villeneuve responds to Florence Pugh's pitch for villain role in his 'James Bond' film",
@@ -457,10 +615,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/205c9239bc92c3ac53fed274dfff7fe588ece9901a6498f62be1fb48cebd638f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F0c03e62071a25d08c47c567b7198a290.jpg",
    "published": "2026-12-05T04:40:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -888,6 +1046,21 @@
    "mw": []
   },
   {
+   "title": "Dustin Rhodes Provides Update Amid Investigation Into Grandson's Death",
+   "url": "https://www.usmagazine.com/sports/news/dustin-rhodes-provides-update-amid-grandsons-death/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/dustin-rhodes-and-grandson.jpg",
+   "published": "2026-12-05T02:27:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
    "title": "Michael Caine’s incredible mutiny against communism, the taxman and his nation’s rigid class system",
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/michael-caine-incredible-mutiny-against-022740844.html",
    "source": "yahoo.com",
@@ -1018,6 +1191,21 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/7df9ff0cd4f90a49ea67f9966115c2bb4c9113c0dc7c3e69acaa40e6cb791821/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F980314e397ce6f0dd91daa1068a2c296.jpg",
    "published": "2026-12-05T01:58:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "’16 and Pregnant’ Alum Whitney Purvis Sentenced to 20 Years for Involuntary Manslaughter",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/16-pregnant-alum-whitney-purvis-012209183.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/02c30ac045b506aa7e1cbd98148b80a9f9899cfb54d5eeed3c425cd2a39cfff5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fe4f32b90d7024a1e70c0bb984fabfe3c.jpg_up.jpg",
+   "published": "2026-12-05T01:22:09+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1167,19 +1355,6 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/01a8fad7606ab53727253c1f88195498853bbf06e1358a1c5515b6c66236fbe3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F97160bf7e20dd2a3d4df6b5192d71bc5.jpg",
    "published": "2026-12-05T01:00:44+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "15 pop culture moments that defined 2026 - from Bad Bunny to Brooklyn Beckham",
-   "url": "https://www.yahoo.com/entertainment/articles/15-pop-culture-moments-defined-010020253.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/299591adf50208ef747d751b8567255a7ab0ff9910a14178a37ec5b54e541818/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fab927de75268eea39527277b80260254.jpg",
-   "published": "2026-12-05T01:00:20+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1681,10 +1856,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/59889fc834809ec111959ef66832f496be0efada72653474f7e813eb5a6a7458/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F89c6ab3e1b8cdfefdce0cffc2bb58fdb.jpg",
    "published": "2026-12-04T23:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -1764,10 +1939,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/d25033f7bc9914d0a96fbcaeade257fdee630dab1d02f13c61450fb9a013383e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F845bd6020ba4f86ce203f51cc562c172.jpg",
    "published": "2026-12-04T22:43:44+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "jaden smith",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -1803,12 +1978,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/couple-arrested-email-revealed-child-abuse.jpg?crop=0px%2C309px%2C2000px%2C1130px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-04T22:35:43+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -4126,10 +4299,10 @@
    "category": "Awards",
    "image": "https://s.yimg.com/lo/mysterio/api/68548cb4fcb917503b204f7c060aee46734b27ebdb9dc78d0f73120e98a5dd29/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F37fdffd3dd7bd12af565c5280e32b7fc.jpg",
    "published": "2026-12-04T16:28:27+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "jaden smith",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -4347,10 +4520,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/846e8ba5fd32bd8b3f0d4ce2bba56a7e14201cb6fd8306e93abfff0687124d54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fc32c1d0b89150ca59adaf7e5ae6d2032.jpg",
    "published": "2026-12-04T15:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Sudden"
    ]
@@ -4770,10 +4943,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/024f87c90ba56059c98e3e3a33ed763259f907aecd4bd0009f2031bc09f28897/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2Fcf4c18c12b33442308ab1a0609ee4c45.jpg",
    "published": "2026-12-04T14:30:27+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Big move"
    ]
@@ -4949,10 +5122,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/e0d417792c904c1b06056b099c1972a4fde9553bcb3263327ffee3a0814b2a35/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnational_examiner_239%2F378c080a89c5f8f1a8e5d000ef27ad38.jpg",
    "published": "2026-12-04T13:00:43+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -5130,10 +5303,10 @@
    "category": "Celebrity",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-04/77300_051038_eng.jpg",
    "published": "2026-12-04T17:51:45+05:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Sudden"
    ]
@@ -5482,10 +5655,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/90dd15d31e3bc1c3be5a819259cd0e2772b514922bc018db8a3d54c42790a42b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F5fa0907b86771ade00003e0e8058df4f.jpg",
    "published": "2026-12-04T11:15:09+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -5521,10 +5694,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/759aefdfe76b0f78d70ddf292bde51e3134b47737382dc0e085a913864cf5870/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F5d7b570d5873a48afbfdb09ed0c03058.jpg",
    "published": "2026-12-04T11:02:30+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "meghan markle",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -6534,10 +6707,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/7d2faef3fd8e2b0cb2db8d12f2df9be7c6aea4c66dc1f751e5383d6b29a09633/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F88347bf76f3657ab433763acacd76934.jpg",
    "published": "2026-12-04T04:45:56+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "jaden smith",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -6999,10 +7172,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/17ae9e811dc9868daaa3d0ee82b81667700ed58930cc5e4446b5bdea60f2973d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_huffington_post_584%2Fa3a520ec39c3f7892f7a6681b225ae52.jpg",
    "published": "2026-12-04T01:49:27+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "jaden smith",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -7367,11 +7540,11 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/How-Prince-Harry-and-Meghan-Markle-Are-Spending-Christmas-New-Nancy-Guthrie-Letter.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-04T00:05:04+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "meghan markle · covered by 2 sites",
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 2200,
    "mw": []
   },
   {
@@ -8781,10 +8954,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/4904e789590597aaac0d23560c2a5f929c3e3c735284e0b26ec5462bd128c8c5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2F9e65ced553f2b2559d59736b9d22e02d.jpg",
    "published": "2026-12-03T18:56:51+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "jaden smith",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -9735,10 +9908,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/dustin-rhodes-grandson-rowan-2.jpg",
    "published": "2026-12-03T15:25:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Sudden"
@@ -10720,211 +10895,6 @@
    "trend_term": null,
    "also": [],
    "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kim Kardashian Teases Fans Will ‘Destroy’ Her Over Princess Diana Dress Bid",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kim-kardashian-teases-fans-destroy-092909145.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/c867cd7521d4759453de781267509cc229347dec2596a4e98124b90b2e34d8ba/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Ff696c936b955a3a30b1a8fc225d5ac0d.jpg",
-   "published": "2026-12-03T09:29:09+00:00",
-   "trending": true,
-   "trend_term": "kim kardashian",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Drew Barrymore 'grateful' for psychiatric ward stay as a teenager",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/drew-barrymore-grateful-psychiatric-ward-163358464.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/fe536722174b563e905c26bf1709897bd1fe7526e4be3b8afa2915784cf828d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F58a42f34079ca211241b2742e21f81b3.jpg_up.jpg",
-   "published": "2026-12-03T09:27:32+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Amelia Dimoldenberg Revealed The Two HUGE Names She Turned Down For Her Show",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/amelia-dimoldenberg-revealed-two-huge-091818540.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/fabafa1fe8bc018b595ae7536b7aab20fb073056c3860cc09f033d65c8bff97e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F4dfd6748a0c8940ff613562ae361b223.jpg",
-   "published": "2026-12-03T09:18:18+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "I can't believe John Wayne is a victim of cancel culture | Opinion",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/cant-believe-john-wayne-victim-090319931.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/184a0aa5e4092913b569636d6eb4d6f4d1edd0384c2d721a4589e18be5cb6384/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_opinion_532%2F9377996410e16c2aca676f05d3c58e92.jpg",
-   "published": "2026-12-03T09:03:19+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Gwyneth Paltrow admits Goop 'almost' went broke",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gwyneth-paltrow-admits-goop-almost-010404667.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/2b32e3ebd704be6507203ade494131fcf0e91cfa880e0f63f6b6577a60441d12/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F2fe1d0aabc191b4642324c884e5e374b.jpg_up.jpg",
-   "published": "2026-12-03T09:00:25+00:00",
-   "trending": true,
-   "trend_term": "gwyneth paltrow",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Buccellati Sponsors ‘Magnifico 1492′ Exhibition Honoring Lorenzo de’ Medici",
-   "url": "https://www.yahoo.com/entertainment/articles/buccellati-sponsors-magnifico-1492-exhibition-090000286.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/7440211036ff266afca66a09e614e8ada86d2b4e93da8c148282bee703fd33dc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F37ef286d6c0da8ca1b1f8895f322212a.png",
-   "published": "2026-12-03T09:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Prince Harry And Meghan Markle’s Allies Suspect UK Authorities Want Them Back In America By Creating ‘The Most Uncomfortable And Harshest Conditions’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-markle-allies-090000272.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/8af4865e7293a117ab4a554cc57091177be03a42aa1180a553a876e1d06eb946/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fe1ca4d592cbba4a2434225d9092149e2.jpg",
-   "published": "2026-12-03T09:00:00+00:00",
-   "trending": true,
-   "trend_term": "prince harry meghan markle · covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Prince Harry & William in Battle Over Who Is More ‘Likeable’ to Brits — Source",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-william-battle-over-085420830.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/ffd2203bf707254770786167e7b7af80df5230c1d2d1721106c68c27e818cf7c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F6f2baddbc744d8ab013dba506911eb94.jpg",
-   "published": "2026-12-03T08:54:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "Jerry Hall takes to the Chanel catwalk at 70 and proves style is ageless",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/jerry-hall-takes-chanel-catwalk-085321886.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/8d8dbc26290cc0bb438f1c1419eec7dc31d8420c74be915252a7eeeb6510d0f8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2Ff9f0c1c477194e8336a35c5368b58200.jpg",
-   "published": "2026-12-03T08:53:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Another Longtime MS NOW Anchor Announces Major Career Change",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/another-longtime-ms-now-anchor-085108104.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/5e06fb98eb7780587c33ecf576479519b39b6b39c9791b64dde4b46b42a30beb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_huffington_post_584%2Ff8c6b99f8952a0c9b2f422396c3ae109.jpg_up.jpg",
-   "published": "2026-12-03T08:51:08+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Greta Gerwig Gives Insight Into Friendship With 'Fastest' Texter Taylor Swift",
-   "url": "https://www.usmagazine.com/celebrity-news/news/greta-gerwig-gives-rare-insight-into-taylor-swift-friendship/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Greta-Gerwig-Gives-Rare-Insight-Into-Taylor-Swift-Friendship-at-The-Hollywood-Reporter-Gala.jpg?crop=0px%2C39px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-03T08:51:07+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Prince Harry’s Royal Return Call Has More Support Than Expected — Poll",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-royal-return-call-085022756.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/88cc217996440cbc5641da8be26243fb723bc37b63d84a77627f1e190f594c6d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F408bc62764038dfd2d069366a0db5fa8.jpg",
-   "published": "2026-12-03T08:50:22+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Prince Harry & William in Battle Over Who Is More ‘Likeable’ to Brits — Source",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-william-battle-over-085017348.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/05342c251e628554fdac091638cdde99a91081e8075dd2a6fd468f5c6f229a2c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Fc1a93734ea373325e305b4ac35bcb6bc.jpg",
-   "published": "2026-12-03T08:50:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "Prince William’s Private Meeting Comes After Harry’s Meet-up With King Charles — Report",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-private-meeting-comes-084634915.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/f0cd0c0466be3ff215a87e98844f24106f6ca1c15a81ba39088978e56fc1e39d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F7e2dbaac99f664880d189617d2668205.jpg",
-   "published": "2026-12-03T08:46:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Anya Taylor-Joy Nails Sheer Dressing in Maison Margiela Dress at Premiere",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anya-taylor-joy-nails-sheer-084159695.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/d1682504d57173e0116a4a1c409ba27f707727190970aa486101c7f3b6e5978a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F1e7a77670b52f970b95c47eb923a0e86.jpg",
-   "published": "2026-12-03T08:41:59+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
    "mw": []
   }
  ]
