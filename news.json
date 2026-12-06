@@ -1,15 +1,337 @@
 {
- "generated_at": "2026-12-06T12:53:58.645669+00:00",
+ "generated_at": "2026-12-06T13:59:33.369312+00:00",
  "date_us": "2026-12-06",
  "per_site": {
   "usmagazine.com": 19,
   "news.meaww.com": 5,
-  "profiles.yahoo.com": 8,
-  "yahoo.com": 26,
-  "jang.com.pk": 7,
-  "collider.com": 9
+  "profiles.yahoo.com": 10,
+  "yahoo.com": 28,
+  "jang.com.pk": 8,
+  "collider.com": 10
  },
  "items": [
+  {
+   "title": "Kate McKinnon Made A Surprise Return To SNL And Set A Historic Record In The Process",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/kate-mckinnon-made-surprise-return-134811760.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/07679614f53f24b056f55e879c276cd10ae9fd7ee80aa7b5091e0947095d9c22/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2F935dd201755ac6c1fe039d593fa1e0b3.jpg",
+   "published": "2026-12-06T13:48:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "‘Mayfair Witches’ Star’s Willy Wonka Replacement Officially Hits Major Box Office Milestone",
+   "url": "https://collider.com/finn-witrock-alexandra-daddario-hershey-biopic-removed-from-500-theaters-box-office/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/hershey-alexandra-daddario-finn-wittrock-2.jpg",
+   "published": "2026-12-06T13:45:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Fans Are Spouting A Bunch Of Plutarch Hunger Games Theories That Have Me In My Feelings",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/fans-spouting-bunch-plutarch-hunger-133307401.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/ce832c6973ac7f31a1db069de6a393bb43a655c4b80920f0bee7906bea77ae51/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2F7c097a444f90ec1a8eabc7e7a535b088.png",
+   "published": "2026-12-06T13:33:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "HBO Max Officially Brings Back Batman Ahead of New R-Rated Movie",
+   "url": "https://collider.com/batman-knightfall-hbo-max-streaming-release-knightquest/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/batman-logo.jpg",
+   "published": "2026-12-06T13:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "’90s Nickelodeon Star Natanya Ross Says a Nose Job Was Suggested at 14 for ‘Pretty Girl Roles’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/90s-nickelodeon-star-natanya-ross-133010915.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/96cbaef1806964270552189f95f2cacedd0323ed5bf65009ce22ae90dfc9f554/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fa0c82173f357924bd30a02d7d16e2c26.jpg",
+   "published": "2026-12-06T13:30:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Prince Harry And Meghan Markle Sitting On Estimated $60 Million Fortune Despite Fighting For Taxpayer-Funded Security",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-markle-sitting-133000247.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/196d7aae8a5328fe956bef4ec5f10bb1ba2d551ded78704b9fd0090f3d833983/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F4003f3625de0a622de3cc753708de2f9.jpg",
+   "published": "2026-12-06T13:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘SNL’ Cold Open: Kate McKinnon as Elizabeth Warren Grills Jensen Huang",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-cold-open-kate-mckinnon-132839087.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/12b170814cb8565151220a8a744d2c9c0e87b0055b05184ead2b84a0fd75daf5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fd030b2814b8cec071eada8efb211dcdc.png",
+   "published": "2026-12-06T13:28:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Inde Navarrette Shouts Out Rihanna as One of Her Favorite Artists",
+   "url": "https://www.yahoo.com/entertainment/music/articles/inde-navarrette-shouts-rihanna-one-132555996.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/f81c745332e1515b4618cf1063f52c9ee15520a4a0fe92b252285f7a00810489/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F1645c0931b1575a7d96854b6dc648747.jpg",
+   "published": "2026-12-06T13:25:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "10 Best Sci-Fi Shows That Never Needed a Second Season",
+   "url": "https://collider.com/best-sci-fi-shows-didnt-need-second-season/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/natasha-lyonne-in-russian-doll-1.jpg",
+   "published": "2026-12-06T13:21:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jake Gyllenhaal's 'Road House 2' to premiere on Prime Video March 31",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/jake-gyllenhaals-road-house-2-131941900.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/f37cfb8641a8408d4510b67dfdd93541c98ea65b8ac49897a426cab8dcf8d310/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2F178dc4dfda75b1b6c2ac18a32bdd47b6.jpg_up.jpg",
+   "published": "2026-12-06T13:19:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "6 Must-Read Books for Fans of David Fincher",
+   "url": "https://collider.com/books-for-david-fincher-fans/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/rosamund-pike-and-ben-affleck-in-gone-girl-1.jpg",
+   "published": "2026-12-06T13:19:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Zendaya Looks So Different Pairing Edgy Long Mullet With Other-Worldly Sculptural Sideless Dress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-looks-different-pairing-edgy-131705339.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/31ff0a287a1e9b239312e896caae0f88c9bc1532130c21382c5a0a572776f626/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F7fc2738478d37a390d7f8ba9f3720129.jpg",
+   "published": "2026-12-06T13:17:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kim Kardashian cheers on boyfriend Lewis Hamilton in flattering halter dress during family F1 outing",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kim-kardashian-cheers-boyfriend-lewis-131619540.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/cd46da33ac5f65adddc649a56d82476c8e3f26c8ac1a838ab69230fb18ea26cd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2Fa9938425565dc39b1e381104933e0c56.jpg",
+   "published": "2026-12-06T13:16:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The truth behind the iconic leg lamp in A Christmas Story",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/truth-behind-iconic-leg-lamp-131611213.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/1b4bd8e5d6c4346507694cd5ff7d9ecd16a0a7edd693a356a813725d1261e8a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F90d13e1390951f9b6c5572352b27fab5.jpg",
+   "published": "2026-12-06T13:16:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "2027 Golden Globe nomination predictions for all film categories",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/2027-golden-globe-nomination-predictions-131526491.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/3bc71579563f23baf5b545dc1153ddfe99dd4d820bf4b07fa5f1525a04fd8655/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2Ff9d569fa95f16213d12df826f2a6c461.jpg",
+   "published": "2026-12-06T13:15:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Greatest Number One Songs of 1986, Ranked",
+   "url": "https://collider.com/the-10-greatest-number-one-songs-of-1986-ranked/",
+   "source": "collider.com",
+   "category": "Music",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bon-jovi.jpg",
+   "published": "2026-12-06T13:06:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Where is Home Alone child star Michael C. Maronna now - 36 years after iconic role?",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/where-home-alone-child-star-130500781.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/81544d7673f97306c3357010791dc50ab39d76c31db0d3f5dae1fb4fd7b047a5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F1824a48ef00440150a6a1b36cc860fb8.png",
+   "published": "2026-12-06T13:05:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Chicago Med’ and ‘The Wire’ Actress Marlyne Barrett Dies at 48 as NBC Pays Tribute",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chicago-med-wire-actress-marlyne-130043158.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/85d7495844bd98e7bc161712b038761841208f29cb4d8073d7219d9f68561165/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F7177ec51b18b4f8e42847daa00b08e54.jpg",
+   "published": "2026-12-06T13:00:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Illness",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "‘NCIS’ Officially Recruits a Beloved ’80s Sitcom Star for Its Fall Finale",
+   "url": "https://collider.com/ncis-season-24-fall-finale-mindy-cohn-facts-of-life/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/3257358_ncis_s24_0998b-1.jpg",
+   "published": "2026-12-06T13:00:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Hunger Games’ Biggest Rival Officially Surges on Prime Video’s Streaming Charts",
+   "url": "https://collider.com/divergent-streaming-success-prime-video-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/copy_of_collider_template__94_.jpg",
+   "published": "2026-12-06T13:00:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "King Carl Gustaf interrupts Christmas celebrations for Princess Sofia",
+   "url": "https://jang.com.pk/en/77377-king-carl-gustaf-interrupts-christmas-celebrations-for-princess-sofia-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-06/77377_060006_eng.jpg",
+   "published": "2026-12-06T18:00:04+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jennie Garth says she still has a ‘very hard time accepting’ Luke Perry’s death",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/jennie-garth-says-she-still-130000729.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/c97fb4acecca14c2143d11eb3fe5127942557f4dab9de4fdff53645c319a77b9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2Fcc254007456cf6cea954a6c0933c3420.jpg",
+   "published": "2026-12-06T13:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Kylie Kelce Addresses Rumors About Whether She Would Ever Join “Dancing with the Stars”",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/kylie-kelce-addresses-rumors-whether-125900821.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/9e5bc1b7fe003b5bc24eac534667e0db256ff8a7739aa3f8fdd8e34f615df13e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F15dcf5bef37a28b6d11ac47d3df866d4.jpg",
+   "published": "2026-12-06T12:59:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "This Forgotten 4-Season Sci-Fi Series Is a Masterclass in Space Operas",
+   "url": "https://collider.com/lexx-sci-fi-cult-classic-free-youtube/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/lexx-3.jpg",
+   "published": "2026-12-06T12:57:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Ridley Scott and Russell Crowe’s First Movie Together Is Officially Streaming Now",
    "url": "https://collider.com/ridley-scott-russell-crowe-gladiator-streaming-peacock-december-2026/",
@@ -891,6 +1213,22 @@
    "mw": []
   },
   {
+   "title": "Holly Robinson Peete, More ‘One Chicago’ Cast Pay Tribute After Costar Marlyne Barrett’s Death at 48",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/holly-robinson-peete-more-one-073732897.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/6773fd3a3b56a45ff3d3a2af2fa50f1be3a4180c0aaabf0198f926e259a0e12f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F6327077ca4440e0f214bb56affa6a918.jpg",
+   "published": "2026-12-06T07:37:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Illness"
+   ]
+  },
+  {
    "title": "Comedian Tim Vine brings new tour to South East",
    "url": "https://www.yahoo.com/entertainment/music/concerts/articles/comedian-tim-vine-brings-tour-072910275.html",
    "source": "yahoo.com",
@@ -1073,10 +1411,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2306549314-jesse-Eisenberg-Recalls-Being-Institutionalized-as-a-Child-for-Anxiety--e1796535314200.jpg?crop=363px%2C25px%2C1315px%2C743px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-06T05:52:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1086,10 +1426,10 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/4ef33dd7ef89edb912e6ad4e85d19088fafc377db04ad3c9a95e88446eacb5b4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2Fea738c90ef39695aae72dd0497432fe5.jpg",
    "published": "2026-12-06T05:38:55+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "cbs news sunday morning cbs news sunday morning",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -3328,10 +3668,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/ff3c259907b18600dbbbaae7cbf6ef83e952f0f98099a9f01f962a20c06b0a41/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F6c95d989f792ecbd75e9ff6ca90b53c4.jpg",
    "published": "2026-12-05T20:20:11+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Illness"
@@ -7054,7 +7396,7 @@
    "trending": true,
    "trend_term": "gta vi game",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -11250,10 +11592,10 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/35b2d1865082c97bd5ca4457061cf2ef19a0279cad6909f30abff91db3f49bd4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Ffbbd6967bb256400ce6115bd0fe7763f.jpg",
    "published": "2026-12-04T14:35:20+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "cbs news sunday morning cbs news sunday morning",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -11390,265 +11732,6 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/nocturne_photo_010207.jpg",
    "published": "2026-12-04T14:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "3 Elite Netflix Series to Binge This Weekend (Dec 5-6)",
-   "url": "https://collider.com/netflix-shows-binge-weekend-december-5-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/pride-and-prejudice-netflix-olivia-colman.jpeg",
-   "published": "2026-12-04T13:42:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Y2K Glam Is Everywhere Again. Here’s Why Fashion Can’t Quit the McBling Era",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/y2k-glam-everywhere-again-why-131311167.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/121f06aa401b29c69e1f1609a02241750c6e99d2a0e453884bf181227623f914/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Felle_570%2F6c89f2982cf0d7cea8731e7f84a866b9.jpg",
-   "published": "2026-12-04T13:13:11+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Gwyneth Paltrow Says She Couldn’t Find Humor in Her Viral Ski Trial Until It Was Over: ‘It Was Actually Very Difficult’ (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gwyneth-paltrow-says-she-couldn-130429108.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/f7d521f4b0b5e72e8919208d1f5776098a011f5ff252180df98b2df48d4ae68b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fcd3b96272cd10a243446c6836b795630.jpg",
-   "published": "2026-12-04T13:04:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Britney Spears Celebrates 45th Birthday with Free 'Forever Zine' of Iconic Fashion Moments",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/britney-spears-celebrates-45th-birthday-130352580.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/856fc7f7d042b89336f84ce7a974864b328dc06773414cd6596256db03cf6de9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparade_250%2F9621603fb81f54a7db5a7690eb3c906c.jpg",
-   "published": "2026-12-04T13:03:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Zendaya was frustrated she couldn't cry on cue on first day filming The Odyssey",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/zendaya-frustrated-she-couldnt-cry-130238943.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/61ec22c10c5d6f4543b5674a00f76002dcbddfcea7511098fd859570e01a9bde/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F02fa5dee9411df01a1b3c0a4841411ff.jpg_up.jpg",
-   "published": "2026-12-04T13:02:38+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "I Just Found Out Ron Moore’s Favorite Battlestar Galactica Scene Was One ‘The Network Hated’",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/just-found-ron-moore-favorite-130125120.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/22bf633c054d4ef608dfca2c26bb03b65ce66d888746776f954343b7c1315d2d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2Fc12f71ef24ef492ee3644be9e1d1e709.jpg",
-   "published": "2026-12-04T13:01:25+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lego Godzilla Was So Heavy, Its Bricks Needed Special Testing",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/lego-godzilla-heavy-bricks-needed-130050962.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/d7bf893ef542134f906d8278452037f7cfdca66f9ccfb3fd25438663d6466327/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F8eabc260ddd2013da6915fff590cc83b.jpg_up.jpg",
-   "published": "2026-12-04T13:00:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Prince Harry and Meghan Markle ‘Trying’ to Get King Charles on ‘Their Side Against’ Prince William",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-markle-trying-130043650.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e0d417792c904c1b06056b099c1972a4fde9553bcb3263327ffee3a0814b2a35/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnational_examiner_239%2F378c080a89c5f8f1a8e5d000ef27ad38.jpg",
-   "published": "2026-12-04T13:00:43+00:00",
-   "trending": true,
-   "trend_term": "meghan markle",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "How Did 'Selling Sunset' Address the Show's Numerous Offscreen Cast Exits?",
-   "url": "https://www.usmagazine.com/entertainment/news/how-selling-sunset-season-10-addressed-shows-numerous-cast-exits/",
-   "source": "usmagazine.com",
-   "category": "TV",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2025/11/Selling_Sunset_n_S7_E12_00_00_50_19R.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-04T13:00:38+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Erin Napier Dishes on Her Favorite Festive Treats, Holiday Decor and Traditions",
-   "url": "https://www.usmagazine.com/celebrity-news/news/erin-napier-shares-christmas-traditions-decorating-tips-and-more/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/The-Christmas-House-Erin-Napier.jpg",
-   "published": "2026-12-04T13:00:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Percy Jackson’ Star Talks Leaving Harvard to Play Zoë Nightshade",
-   "url": "https://www.yahoo.com/entertainment/articles/percy-jackson-star-talks-leaving-130022128.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/3cbab91620b69cf8fdf0b9cb5e04d72c534279c6f0151357bdb23f9aaf128377/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F21e5540b5b6ccb59f71e02ad84b9d038.jpg",
-   "published": "2026-12-04T13:00:22+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Natalie Portman Talks Influencers in Hollywood, New Film ‘The Gallerist’",
-   "url": "https://www.usmagazine.com/entertainment/news/natalie-portman-talks-influencers-in-hollywood-the-gallerist/",
-   "source": "usmagazine.com",
-   "category": "Movies",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Natalie-Portman-The-Gallerist-2.jpg",
-   "published": "2026-12-04T13:00:14+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "To Reach Gen Z Consumers, Luxury Fashion Is Turning To Film",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/reach-gen-z-consumers-luxury-130000631.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/11fc58bb97989632ee1c500b8ad8893ab916f1ab5424e5781a80cb0a51ed915c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F1d62feb4fa803070d9d1254646fde9e8.jpg_up.jpg",
-   "published": "2026-12-04T13:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "12 TV Shows That Refuse to Go Off Air",
-   "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/12-tv-shows-refuse-off-130000143.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/562b80a43c39a923062fa097b33dff3bc1e702c09b8e14c542269f815ef1163e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcracked_901%2Feba975043038b52044a39dc77f0505da.jpg",
-   "published": "2026-12-04T13:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Listen Linda’ Mom Linda Beltran’s Son Went Viral Before the Rise of Influencer Culture. Here’s Why She Decided Against the Spotlight (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/listen-linda-mom-linda-beltran-130000194.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/6564783eac633e0359d30a1f16c2251cc5d650d2ee6d62c8b6a3197b77ee1f83/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fde7c1bc8fa96fab240c3230109113443.jpg",
-   "published": "2026-12-04T13:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "5 Albums I Can’t Live Without: Johnny Whitney of the Blood Brothers and Evil Island",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/5-albums-t-live-without-130000337.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/453a455b040cc6f1ad06dd2f833b1615ddb62368a8adb30fe5d78bfa64428ad4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspin_digital_media%2Ff191f6df1babd5557b55e862ecf3e6c5.png_up.jpg",
-   "published": "2026-12-04T13:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Ariana Grande Misses Out On A Historic New No. 1 By One Space",
-   "url": "https://www.yahoo.com/entertainment/music/articles/ariana-grande-misses-historic-no-130000681.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/e692a5f11b2f391da3949389c772aa92b5526ba1c4179c42bdc6a456ebc9d16a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Ff90368056d0c0cf861d093c601ed8b60.jpg_up.jpg",
-   "published": "2026-12-04T13:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "International Insider: Farewell, Mr Caine; Channel 4 Fumbles Huw Edwards Doc; Spain Lurches Right",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/international-insider-farewell-mr-caine-130000983.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/76b2fabde218b87afc5e2c6d2af3403fdec78a224802fbe40a37aed527c86c1d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fa5a331ce9955e79c879fda95bf57a8e5.jpg",
-   "published": "2026-12-04T13:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "We Officially Ranked the 10 Best Whodunit Movies of All Time",
-   "url": "https://collider.com/best-whodunit-movies-of-all-time-ranked/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/09/Collage-Maker-04-Sep-2022-1043-AM.jpg",
-   "published": "2026-12-04T12:57:12+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
