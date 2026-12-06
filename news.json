@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-06T14:46:58.313436+00:00",
+ "generated_at": "2026-12-06T15:43:11.226930+00:00",
  "date_us": "2026-12-06",
  "per_site": {
-  "usmagazine.com": 18,
+  "usmagazine.com": 17,
   "news.meaww.com": 5,
-  "profiles.yahoo.com": 9,
-  "yahoo.com": 28,
-  "jang.com.pk": 9,
-  "collider.com": 9
+  "profiles.yahoo.com": 8,
+  "yahoo.com": 27,
+  "jang.com.pk": 10,
+  "collider.com": 8
  },
  "items": [
   {
@@ -16,7 +16,182 @@
    "source": "yahoo.com",
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/961fc3db27fe4d43bd18e3f4fba0a3380307a0ab8685498bf68e3c0299bd8892/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2Fa5814df89d8b6ae65b341f42ef7d0a1b.jpg",
-   "published": "2026-12-06T14:41:05+00:00",
+   "published": "2026-12-06T15:32:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Elon Musk’s Mother Says She Guarded His College Party Cash With a Kitchen Knife",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/elon-musk-mother-says-she-153045579.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d3605a0741d35e913eeb007530a82fc4e01d65374a566d1c9e2a281c570a2b20/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F0e3b01018358c45b440b669b479d6df8.jpg",
+   "published": "2026-12-06T15:30:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Fans Are Finding Sweet Set Moments With Chicago Med’s Marlyne Barrett After Her Death",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/fans-finding-sweet-set-moments-152930339.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/bce4f49d3d0e15451dc1798a367c17f374987e714127ccdcfee84b5515aa2099/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2Fbe6df1be5e14a00e139e17400d34b7b6.jpg",
+   "published": "2026-12-06T15:29:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "New book recommendations from The Reader and \"Sunday Morning\"",
+   "url": "https://www.yahoo.com/entertainment/articles/book-recommendations-reader-sunday-morning-134840391.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/8a9031f479aa115e06b4f02ac59d4fa2fdc616634ea21f4f68a9560d18a16db1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2F8da973bc83483d182d8e1e47309cd4f5.jpg",
+   "published": "2026-12-06T15:18:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "From Truckston To Ya'Highness, Here Are Some Of The Absolute Worst Baby Names People Have Heard IRL",
+   "url": "https://www.yahoo.com/entertainment/articles/truckston-yahighness-absolute-worst-baby-151602786.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/ab74867e7acc2a906e78ebe8715b13079581533db6bd5a38c0e698c2af792d2f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F38111bd6fef5d893e9517bf52546623f.jpg",
+   "published": "2026-12-06T15:16:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Zendaya Channels a Desert Rebel and a Desert Goddess for ‘Dune: Part Three’ in Berlin",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-channels-desert-rebel-desert-151539191.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/cabd81b50ba291f48b4781fae6e2be95ac0560013a4654ee76bec49a4b94e46d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2F8db487a35bfc38b48a47a3a094ddaac5.jpg",
+   "published": "2026-12-06T15:15:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "90 Hilarious Posts From An Absolutely Ridiculous Week Online",
+   "url": "https://www.yahoo.com/entertainment/articles/90-hilarious-posts-absolutely-ridiculous-151159372.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/2a2eef55aa51ba448bce79a508b8304f64599b475dd571ca53c9b7d38a38dd2e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F5da6f70059011fc48075c9ecaef66868.jpg",
+   "published": "2026-12-06T15:11:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kim Kardashian Says Her Kids Can Wear Her Met Gala Dresses to Prom",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kim-kardashian-says-her-kids-150903801.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/cada338064b54e66420b393fde866939965dacb8a2c7ca844d0f90b62e9edec7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F50b888ac04f220dff98a8d38241d0cb4.jpg",
+   "published": "2026-12-06T15:09:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Chicago Med’ Cast Mourns Heartbreaking Death in Emotional Tributes",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chicago-med-cast-mourns-heartbreaking-150332832.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/2ed8ebb9b32eb82e1ce89e9acf33dfbbc5db68a2827ab862b2b64c90f9fd4b01/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F713674660a4c78c6d08e3f40f9bd117b.jpg",
+   "published": "2026-12-06T15:03:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Meghan Markle Wears a Surprisingly Affordable $89 Double-Breasted Jacket During Unexpected Solo Appearance in Rome",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/meghan-markle-wears-surprisingly-affordable-150058084.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/9fc50706854400cbc2361a0d2a5086683edec1bfd3e41fecd7642abbbdda937c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2Ff2dc874b6162fed0a3bd42fe0768297a.jpg",
+   "published": "2026-12-06T15:00:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Nathan Fillion’s Netflix Sensation Is Officially the No. 1 Show of 2026",
+   "url": "https://collider.com/the-rookie-nathan-fillion-netflix-2026-top-10-record-201-days/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/the-rookie-nathan-fillion-1-1.jpg",
+   "published": "2026-12-06T15:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘The Boys’ Star Tomer Capone Reveals His ‘Hanukkah Miracle’ to Noa Tishby | Exclusive",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/boys-star-tomer-capone-reveals-150000266.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e29308386f073b278cee7f22a477ebec9795134c6d39d84497395a2ec037bd73/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F16a89eb56d8bce88f7afe0484053df68.jpg",
+   "published": "2026-12-06T15:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Anthony Ippolito Pays Tribute to Sylvester Stallone and Hopes His Example Inspires Like-Minded Dreamers",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/anthony-ippolito-pays-tribute-sylvester-150000689.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/f87780b0d607fb3173df4c081bf62b444c4d8e223e114a2188ea158ecd313b07/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findiewire_268%2F4e3c735d9e4cecd0e17ac26f586e351a.jpg",
+   "published": "2026-12-06T15:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Dolly Parton’s sister Stella ‘envied’ an iconic part of the late country star’s brand",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/dolly-parton-sister-stella-envied-150000392.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/63776b8c0383f35618d0d740fa9bda38a3e6cd8b3bc39a1854feff2c7ff5151e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F80c02a0314e1ab4471719ba122fdefed.jpg",
+   "published": "2026-12-06T15:00:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -69,19 +244,6 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/jonah-hill-and-emma-stone-in-maniac.jpg",
    "published": "2026-12-06T14:27:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "New book recommendations from The Reader and \"Sunday Morning\"",
-   "url": "https://www.yahoo.com/entertainment/articles/book-recommendations-reader-sunday-morning-134840391.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/8a9031f479aa115e06b4f02ac59d4fa2fdc616634ea21f4f68a9560d18a16db1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcbs_news_897%2F8da973bc83483d182d8e1e47309cd4f5.jpg",
-   "published": "2026-12-06T14:27:02+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1964,9 +2126,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/884b439a428b5f4fadc5c5b90feecbc971559990dd0a75603e9f344e06315984/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgold_derby_993%2Fcfd8c475572cee732c107d8947c238fa.jpg",
    "published": "2026-12-06T04:30:00+00:00",
    "trending": true,
-   "trend_term": "cold opening snl tonight",
-   "also": [],
-   "trend_score": 0,
+   "trend_term": "cold opening snl tonight · covered by 2 sites",
+   "also": [
+    "jang.com.pk"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2749,12 +2913,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/sophiabushjenhamilton.png?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-06T00:45:16+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Split"
    ]
@@ -11527,265 +11689,6 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/c10911c8cd0b679c130bec4a8994a05023aa25029107cda0664d4f15bfd87609/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F90b8299148fcbdb47c9fd89e4d6fb5fa.jpg",
    "published": "2026-12-04T15:42:38+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Taylor Swift Puts a Vintage Spin on Her Game-Day Wardrobe with Oversize Sweater to Support Husband Travis Kelce at Chiefs Game",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/taylor-swift-puts-vintage-spin-154226509.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/b727ac185a9320524c0555cae3f270d58dfc17fce2b17059a1b50b5be1bac02d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F2713d89756718eb159a9f98b4f6ce516.jpg",
-   "published": "2026-12-04T15:42:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Troy Aikman’s Future Plans Revealed Amid 'MNF' Drama Involving Joe Buck",
-   "url": "https://www.usmagazine.com/sports/news/troy-aikmans-future-plans-revealed-amid-joe-buck-drama/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Troy-Aikmans-Future-Plans-Revealed-Amid-Drama-With-Joe-Buck-on-Monday-Night-Football.jpg?crop=2px%2C0px%2C1746px%2C986px&resize=1000%2C563&quality=78&strip=all",
-   "published": "2026-12-04T15:38:53+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'Avengers: Doomsday' star Chris Hemsworth shields reporter as gatecrasher rushes toward him",
-   "url": "https://www.yahoo.com/entertainment/celebrity/article/chris-hemsworth-rushed-by-gatecrasher-at-avengers-event-143030846.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/88ec6c05dc99216c4aee2cdfa628aaa4a3cdb35d8247e70d6d740b6a0edfd802/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-chris-hemsworth-rushed_7544.jpg",
-   "published": "2026-12-04T15:33:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Prince Harry Left With ‘No Wiggle Room’ To Point Fingers After His Latest Security Blow, Expert Claims",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-left-no-wiggle-153000475.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/caa08d09ab4301f65b80fa433cff5ea87096af0da5526062d3b2e8ea535f864e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fe5113bfc94f55e9e1bbab330a3ff9ef3.jpg",
-   "published": "2026-12-04T15:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Robert Pattinson Says a Therapist Once Asked Him ‘Are You on Drugs?’ During Their First Session. He Wasn’t",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/robert-pattinson-says-therapist-once-153000596.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/1f8360a20c27d93a6db0ca75f9c6dad26e9c1f69489d095000cc7bbd3727f98d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fd033f692d1f2e9f16146310a71f97a55.jpg",
-   "published": "2026-12-04T15:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mckenna Grace’s Ladylike SHUSHU/TONG Look for ‘The View’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/mckenna-grace-ladylike-shushu-tong-152902238.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/5b7a408093c6b02df06e0630481f81d18360ea196d69ba33691f359ea43e52fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2Fda066255c046b3b9ab0b2592a94619ad.jpg_up.jpg",
-   "published": "2026-12-04T15:29:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kate Middleton and Prince William Have a Celebrity Tutor to Help Them with Speaking Welsh",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/kate-middleton-prince-william-celebrity-152854288.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/42980de05c7c5840302b6f7d90e530aee946c06e1acf916ebb17937eb291285a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F25a48a3acb0bf1d43fd02579fbca759d.jpg",
-   "published": "2026-12-04T15:28:54+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Alan Ritchson Has a Brutal Warning for ‘Reacher’ Season 5 Fans",
-   "url": "https://collider.com/reacher-season-5-filming-status-alan-ritchson-update/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/reacher-alan-ritchson-prime-video-lee-child.jpg",
-   "published": "2026-12-04T15:28:28+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Taylor Swift Taught Matthew Stafford’s Daughters Soulja Boy's Crank Dat Dance",
-   "url": "https://www.usmagazine.com/sports/news/taylor-swift-teaches-soulja-boy-dance-to-stafford-daughters/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/kelly-and-matthew-stafford-rams-game-ig.jpg",
-   "published": "2026-12-04T15:27:13+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "‘Dunesday’ is almost here. Florence Pugh already has her eye on something new: ‘Bond.’",
-   "url": "https://www.yahoo.com/entertainment/movies/article/dunesday-is-almost-here-florence-pugh-already-has-her-eye-on-something-new-bond-152537704.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/85e46ea237b7af84033b6ad5492d190e3c500e51cdafb6dc9e292841efa61e54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F29625ed9-d36f-49fa-a158-910a6c11677d",
-   "published": "2026-12-04T15:25:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'Abbott Elementary' Officially Recruits 2 TV Veterans for a Major Fall Finale Reveal",
-   "url": "https://collider.com/abbott-elementary-season-6-jacob-parents-kristin-davis-dylan-mcdermott/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/abbott-elementary-season-5-tyler-james-williams-quinta-brunson.jpg",
-   "published": "2026-12-04T15:20:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Alix Earle Fits Into Latex Dress With a High Slit for Art Basel Miami",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/alix-earle-fits-latex-dress-151208648.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/88350f78b6c9ff26ac138a61e967ab045a5a12b3cf4e0c4e703b2db518c0fcdf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F78ccbaf9f15265099300c15fb56693d0.jpg",
-   "published": "2026-12-04T15:12:08+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Selling Sunset's Bre Claims Nick Cannon Could 'Die Any Day' Amid Lupus Battle",
-   "url": "https://www.usmagazine.com/entertainment/news/selling-sunsets-bre-claims-nick-cannon-could-die-any-day/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/10/GettyImages-2297912539-nick-cannon-bre-tiesi-e1791498740626.jpg?crop=0px%2C186px%2C1333px%2C752px&resize=1000%2C563&quality=40&strip=all",
-   "published": "2026-12-04T15:00:20+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Titus Welliver Says ‘Bosch’ Fans Were “Ripped Off” by ’Legacy’s Cancellation",
-   "url": "https://collider.com/titus-welliver-bosch-legacy-cancellation-fans-ripped-off/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/bosch-legacy-titus-welliver.jpg",
-   "published": "2026-12-04T15:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jason Statham Officially Returns to the Hive in First Look at ‘The Beekeeper 2’",
-   "url": "https://collider.com/the-beekeeper-2-jason-statham-image/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/_the-beekeeper-2-feature.jpg",
-   "published": "2026-12-04T15:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Tracker’ Officially Airs Final Episode of 2026 This Sunday, But There’s a Catch",
-   "url": "https://collider.com/tracker-season-4-fall-finale-december-6-2026-new-airtime-return-date/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/tracker-4x09-colter-tent-2.jpg",
-   "published": "2026-12-04T14:55:56+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Fox Sports’ Charissa Thompson Gets Candid About Past Divorces",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/fox-sports-charissa-thompson-gets-145156213.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/16434787d4ddf2b7d2740a98ebc87b1bb8fa2209ee80a95719b784a3c0919dfb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Faf5b797859f1c49530f5b68f59800338.jpg",
-   "published": "2026-12-04T14:51:56+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "Sheinelle Jones Gets Emotional Over ‘Today’ Clip of Late Husband",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/sheinelle-jones-gets-emotional-over-144941424.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/2e26e71af050f5045d7ae59cf87b9ce025b9e5e12f1feac1abd9825632bae52a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F3a7d366376a061e6b94739a6ebfb9daf.jpg",
-   "published": "2026-12-04T14:49:41+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "‘Sopranos’ Star Dominic Chianese, 95, Reveals Secret to a Long Life",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/sopranos-star-dominic-chianese-95-144902103.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/194284aca19a871234d4402ff02ea8189819f8b8791fe4d4ee852ba4c5b159f4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F0c0a809ebe2f0fbe5687a2edcaf11bb0.jpg",
-   "published": "2026-12-04T14:49:02+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
