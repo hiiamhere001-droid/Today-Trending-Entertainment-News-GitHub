@@ -1,15 +1,303 @@
 {
- "generated_at": "2026-12-07T16:02:57.192451+00:00",
+ "generated_at": "2026-12-07T17:03:22.091546+00:00",
  "date_us": "2026-12-07",
  "per_site": {
   "usmagazine.com": 19,
   "news.meaww.com": 5,
   "profiles.yahoo.com": 10,
-  "yahoo.com": 29,
-  "jang.com.pk": 9,
+  "yahoo.com": 30,
+  "jang.com.pk": 8,
   "collider.com": 10
  },
  "items": [
+  {
+   "title": "New Documentary Trailer Takes a Hard Look at the Roots of Hatred",
+   "url": "https://collider.com/the-hurt-paradox-documentary-trailer/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/exclusive.jpg",
+   "published": "2026-12-07T17:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Only Murders in London’ Is a Loving Ode to Agatha Christie | Review",
+   "url": "https://collider.com/only-murders-in-the-building-season-6-london-review/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/182550_0107r2.jpg",
+   "published": "2026-12-07T17:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "M. John Harrison Shatters the Dreams of Neoliberalism",
+   "url": "https://www.yahoo.com/entertainment/articles/m-john-harrison-shatters-dreams-165617356.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/411c854c26a950a4fb74d02ac061a13cc6f848d112b4e9adfe25df3d1f500ca7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjacobin_644%2F49d7231152970b725ae98cb163392273.jpg",
+   "published": "2026-12-07T16:56:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ruby Franke Appears with Darker Hair, Burgundy Prison Uniform at First Parole Hearing",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/ruby-franke-appears-darker-hair-165318656.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/af1524a2a580930626fc104ccd3d0b99a4426d1cbccc7cd067248bb680ac777d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F6bd5bdc2bd3d6e9a569991fb1490d9d6.jpg",
+   "published": "2026-12-07T16:53:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Possible Love’ Star Jeon Do-Yeon On Making History With Korea’s First Golden Globes Nomination For Best Actress: “Now My Phone Is On Fire”",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/possible-love-star-jeon-yeon-165125802.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/5de8a8ab330e678c787ca62ed9e4d5525f0da1f2c2700bc5b26793f9758b0c59/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F55f280198531dcf0602c3a4e4e506b62.jpg",
+   "published": "2026-12-07T16:51:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "How Jenna Bush Hager & Sheinelle Jones Dealt With False Pregnancy Rumors",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jenna-bush-hager-sheinelle-jones-165007725.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/5976e5ef981222c3ad3c03261ef6d603f390c5b68bbd8d875ba0a6457687f4f8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fe805356b019b941944159f504acb989e.jpg",
+   "published": "2026-12-07T16:50:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Golden Globes 2027 nominations snubs and surprises: Tom Cruise defies critics, 'Dune: Part Three' falls short and 'The Pitt' burns out",
+   "url": "https://www.yahoo.com/entertainment/movies/article/golden-globes-2027-nominations-snubs-and-surprises-tom-cruise-defies-critics-dune-part-three-falls-short-and-the-pitt-burns-out-160306241.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/1aeb1e92e205e4358cdb99c8fbbc543c6796657445b3e3e547028e9232eb77af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-globes-shocks-snubs_9245.jpg",
+   "published": "2026-12-07T16:48:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Look: 'Zootopia' director helms 'Eddie and the Beanstalk' film for Netflix",
+   "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/look-zootopia-director-helms-eddie-164749921.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/f8b01f8402e411d9280a28dd8702d585791eb88b5d532d9c327e1a2254624149/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2F861ae06ab10f57339073e034feb335ef.jpg_up.jpg",
+   "published": "2026-12-07T16:47:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "Stephen Curry’s wife Ayesha reacts to Nick Young, Gilbert Arenas’ ‘blemish’ criticisms after landing Broadway debut",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/stephen-curry-wife-ayesha-reacts-164744300.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/72a4b264cfac7cb0f7510b317a63c17d7e269900a830487da062fb27d671a921/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fclutchpoints_articles_939%2Fb5d555897cf9b1a2ba27b2832db1e9f9.jpg_up.jpg",
+   "published": "2026-12-07T16:47:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Wheel of Fortune’ Contestant Sets New Record With $193,000 Win",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/wheel-fortune-contestant-sets-record-164644502.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/ef190699c55dae849e49e603e45f001af1c5fa9b58a92684dc3b50d3ea2596c7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F40712080f0bb81dbff250d02688b7491.jpg",
+   "published": "2026-12-07T16:46:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Golden Globes 2027: Everything You Need to Know",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/golden-globes-2027-taps-nikki-160054884.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/9036f6f15e33cb9960ca4a4d5faed7bc6abce877655d6abb99e03551d55aba76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F1514188e93e40b62052f708749e1c2b6.jpg",
+   "published": "2026-12-07T16:45:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Banksy tribute to Michael Caine appears in London",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/banksy-tribute-michael-caine-appears-162142255.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/8d64d129b2e0ae9d8381ba2153018b15eabd501f4ce107245990f749c35f8109/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F48b6ecf75c16b2b49ba971f7c518f326.jpg",
+   "published": "2026-12-07T16:45:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Cole Hauser Officially Moves on From ‘Yellowstone’ With New Netflix Thriller",
+   "url": "https://collider.com/cole-hauser-panama-mel-gibson-netflix-streaming-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/dutton-ranch-rip-wheeler-cole-hauser-1.jpeg",
+   "published": "2026-12-07T16:45:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Gayle King Acknowledges ‘Tough Week’ As She Returns To CBS Following Family Tragedy",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/gayle-king-acknowledges-tough-week-164500200.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/91f89f1d503318a026713b6e0e30663442fed023806ed1fcce761335ebc0ebed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fa026c8f1186c20a61989c5cc8755706d.jpg",
+   "published": "2026-12-07T16:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Lori Loughlin Credits ‘Good Doctor’ and Facials for Her Age-Defying Appearance: ‘I Want to Be Transparent’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/lori-loughlin-credits-good-doctor-164335293.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/a0bffd0c842de532e4c91dcca9562637c5e61c0b70550985b93316df3eaf802a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Ff6451b17ecc9944c79f3ecbdb2c4818f.jpg",
+   "published": "2026-12-07T16:43:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meghan Markle Struggles With ‘Always Being Compared’ to ‘Saint’ Princess Kate Following U.K. Move",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-struggles-always-being-164230149.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/67f38393d5e579910e972f1149a83dd5b019ede89b2fb86d6da2f0fd54a68b97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstar_860%2Fb7a1651be968d05b1a733b8efd79bbb5.jpg",
+   "published": "2026-12-07T16:42:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kim Kardashian, Cardi B, Zendaya and More!",
+   "url": "https://www.usmagazine.com/hot-pics/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/HOT-PICS-Kim-Kardashian-Lewis-Hamitlon.jpg?w=800&h=450&crop=1&quality=55&strip=all",
+   "published": "2026-12-07T16:40:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Chuck Lorre Recalls Charlie Sheen’s ‘Frightening’ Final Day on ‘Two and a Half Men’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/chuck-lorre-recalls-charlie-sheen-163031178.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/f54511f5b30ee49ddb8258ea26c9cc8a9b120e568e41e89e09439e9fefbb85d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F18861217cd95f9fa5a23e7d19483714c.jpg",
+   "published": "2026-12-07T16:30:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Dakota Johnson Picked the Most Extravagant Leopard-Print Coat for Variety Hitmakers",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/dakota-johnson-picked-most-extravagant-163016460.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/3a7694e5dddae0603005dea839a8ca2313a11883df708c6f6e280e4211a0a40d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2F8e42bda03380e3323e8adc2e3df9a6ad.jpg_up.jpg",
+   "published": "2026-12-07T16:30:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'The Gilded Age' Finally Returns to Its Winning Formula in Season 4",
+   "url": "https://collider.com/the-gilded-age-season-4-episode-6-bertha-george-reunion/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/morgan-spector-carrie-coon_gilded-age-season-4.jpg",
+   "published": "2026-12-07T16:27:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Frozen Officially Returns in 2027 With a Different Kind of Adventure",
+   "url": "https://collider.com/frozen-3-update-emotional-songs-trailer-release/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/frozen-2-exclusive-1.jpg",
+   "published": "2026-12-07T16:23:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Zootopia 3’ Creator Officially Reveals a Major Change for Disney’s Next Sequel",
+   "url": "https://collider.com/zootopia-3-story-update-birds-new-location/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/zootopia-2-exclusive.jpg",
+   "published": "2026-12-07T16:15:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘Clayface’ Officially Sets Digital Release Date With New Deleted Scene",
    "url": "https://collider.com/clayface-deleted-scene-matt-hagen-caitlyn/",
@@ -17,6 +305,19 @@
    "category": "Movies",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/clayface-exclusive-1.jpg",
    "published": "2026-12-07T16:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Zendaya Bares Her Hips in a Sculptural Knit Cutout Dress With a Dramatic Backless Design",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-bares-her-hips-sculptural-155729432.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/c3d42b0c7c6d79cf3e738b65fc60e13f2101997063099dbc15ab41e447397504/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F6a0742aefc1cfdf10005336b1d60c27c.jpg",
+   "published": "2026-12-07T15:57:29+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -226,6 +527,19 @@
    "mw": []
   },
   {
+   "title": "Hilary Duff, Raye, Cardi B and More Lead the Fashion Front on the Variety Hitmakers Red Carpet",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/hilary-duff-raye-cardi-b-152938797.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/3200f606ace79ba27c8359a212e28aec1f13671c654948da5f47b92188aec977/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F5a03309b6820fa81a8fec3b9336eb7d6.jpg",
+   "published": "2026-12-07T15:29:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Prince Archie and Princess Lilibet’s sweet Christmas voice message leaves Meghan Markle emotional during radio debut",
    "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-archie-princess-lilibet-sweet-152933621.html",
    "source": "yahoo.com",
@@ -241,6 +555,19 @@
    ]
   },
   {
+   "title": "Duchess Sophie's quiet support for Archduchess' fashion brand with handbag she can't stop carrying",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/duchess-sophies-quiet-support-archduchess-152537298.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/12ed1ae84f5f144e3e5e0869ffb5b6e018e24f80e77389fe0840d0595a519a70/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F1a5158bd30c2110c013d5fad17190f6e.jpg",
+   "published": "2026-12-07T15:25:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "A mouth, a nose, two cameras — Banksy unveils tribute to actor Michael Caine",
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/mouth-nose-two-cameras-banksy-151753301.html",
    "source": "yahoo.com",
@@ -254,6 +581,19 @@
    "mw": [
     "Death"
    ]
+  },
+  {
+   "title": "Ella Langley cuts her signature long locks, debuting new short haircut",
+   "url": "https://www.yahoo.com/entertainment/celebrity/article/ella-langley-cuts-her-signature-long-locks-debuting-new-short-haircut-151422276.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/ce7ad095c64a18c41f4f66e3536c8e128432472c9380c7771a2ec56175d38e20/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-ella-langley-haircut_2662.jpg",
+   "published": "2026-12-07T15:14:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "Golden Globe Nominations 2027 list in full: The Odyssey dominates as Dune and Cliff Booth are snubbed",
@@ -429,6 +769,21 @@
    "mw": []
   },
   {
+   "title": "Jeanne Pruett, 'Satin Sheets' singer and longtime Grand Ole Opry member, dies at 91",
+   "url": "https://www.yahoo.com/entertainment/celebrity/article/jeanne-pruett-satin-sheets-singer-and-longtime-grand-ole-opry-member-dies-at-91-143154328.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/e8961186b0ac1a4e5b8c52e4909f6b8046748b81f85dd5b6d4e254223d02ff2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-jeanne-pruett_3737.jpg",
+   "published": "2026-12-07T14:31:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
    "title": "Charlie Sheen Reveals Why He Hasn't Dated Anyone in 9 Years: ‘I Spent Most of My 50s Apologizing’",
    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/charlie-sheen-reveals-why-hasnt-143020363.html",
    "source": "yahoo.com",
@@ -531,6 +886,19 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/scarlett-johansson.jpg",
    "published": "2026-12-07T13:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Nathan Fielder Is TIME’s 2026 Entertainer of the Year",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/nathan-fielder-time-2026-entertainer-130027633.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/48d4a1664c17ba2e4f8e74496e2f1f4f4ff574fe1a267c28a57fe1f10693de9a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftime_72%2Fb72c4e65024086e4bcf5681575a1d199.jpg",
+   "published": "2026-12-07T13:00:27+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1058,6 +1426,24 @@
    ]
   },
   {
+   "title": "'RHOBH' Alum Adrienne Maloof Mourns the Death of Brother Phillip at 59",
+   "url": "https://www.usmagazine.com/celebrity-news/news/rhobhs-adrianne-maloof-mourns-death-of-brother-phillip-at-59/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/RHOBH-Adrianne-Maloof-Mourns-Death-of-Brother-Phillip-at-59.jpg?crop=0px%2C33px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-07T10:25:15+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death",
+    "Illness"
+   ]
+  },
+  {
    "title": "Amanda Seyfried Turns up the Bling in Miu Miu Micro Minidress at ‘SNL’ Party",
    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/amanda-seyfried-turns-bling-miu-102333395.html",
    "source": "yahoo.com",
@@ -1103,8 +1489,8 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/78ff73b092cbd58e9067023c66680a1cd1226a7bb4f9f60eb46af1af31cc9716/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-image-crop-3000x2000_9781.png",
    "published": "2026-12-07T09:23:16+00:00",
-   "trending": true,
-   "trend_term": "beyond the spider verse",
+   "trending": false,
+   "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": []
@@ -2029,7 +2415,7 @@
    "trending": true,
    "trend_term": "country singer jeanne pruett passes",
    "also": [],
-   "trend_score": 20000,
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -2716,7 +3102,7 @@
    "trending": true,
    "trend_term": "country singer jeanne pruett passes",
    "also": [],
-   "trend_score": 20000,
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -3477,11 +3863,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Taylor-Swift-GettyImages-2307345315.jpg?crop=0px%2C55px%2C1333px%2C752px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-06T20:45:19+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "jang.com.pk"
+    "jang.com.pk",
+    "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -3667,11 +4054,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Frasier-Cast-TSDFRAS_NB146.jpg?crop=0px%2C113px%2C1472px%2C832px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-06T20:19:31+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "news.meaww.com"
+    "news.meaww.com",
+    "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -4130,10 +4518,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Whitney-Leavitt-GettyImages-2280381031.jpg?crop=0px%2C139px%2C1333px%2C752px&resize=1000%2C563&quality=70&strip=all",
    "published": "2026-12-06T18:39:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -10185,334 +10575,6 @@
    "also": [],
    "trend_score": 0,
    "mw": []
-  },
-  {
-   "title": "Oprah Winfrey, 72, Gets Visibly Emotional While Revealing Why She Never Had Children",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/oprah-winfrey-72-gets-visibly-170034454.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/27cc34fef0693d1c22316616bb6a3200f4aa736995da03b1bac1d5ddda18b358/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F6919af1860f417d4a54fc5a88424f046.jpg",
-   "published": "2026-12-05T17:00:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Harrison Ford Says He Doesn’t Discuss His Marriage to Calista Flockhart in Public, Then Sums It Up in Four Words",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/harrison-ford-says-doesn-t-170020238.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/1fbb8802d2bdbb948b30adab708ecc427ab26dd6f26545812e4a76a73bd1424a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fd4303a224163d9f3aaf32744053fd85a.jpg",
-   "published": "2026-12-05T17:00:20+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Zendaya’s Bureau of Imagination Dress Is Practically in Shreds for Vogue",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/zendaya-bureau-imagination-dress-practically-170000039.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/24088eb1cadab293901105dd051ff3508e55e5c7b66790bbda3f68131bc35ce0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F9d5e3daae3e7f0a9170f451450c2bde6.jpg",
-   "published": "2026-12-05T17:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "“Love Is Blind”’s Jax Guelli Cries Over Scott ‘Stew’ Stewart’s Meaningful Gift in Unseen Footage from the Pods (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/love-blind-jax-guelli-cries-170000304.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/6851b430bf43fa4987424a463a1d56cc4be0d0b909c77eb6cb5ba22276d5e94c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F83cb669f2d24652ebbf08c3d65f1e057.jpg_up.jpg",
-   "published": "2026-12-05T17:00:00+00:00",
-   "trending": true,
-   "trend_term": "from",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "“Sopranos” star reveals unusual ritual he performs at 95 in hopes of living another year",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/sopranos-star-reveals-unusual-ritual-170000267.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/213d6f0b20cf43d24d61c74e320346374ea633714f7b0ed1503624e7fb497d8c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F059a171d9ccafb31025dfe7de552a87f.jpg",
-   "published": "2026-12-05T17:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "NBC’s Forgotten 3-Season Sci-Fi Series Is a Masterclass in Worldbuilding",
-   "url": "https://collider.com/nbc-forgotten-series-land-of-the-lost-best-world-building-sci-fi-fantasy/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/land-of-the-lost-2025.jpg",
-   "published": "2026-12-05T16:57:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "911 Dispatch Audio Reveals New Details About Jaime Pressly’s L.A. Car Crash, DUI Arrest",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/911-dispatch-audio-reveals-details-165405704.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/91020fd7c76e3a6ae554eaf41ba21baccf834efb4ee897a4bc33f932acd9c036/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fec5d3b681aa35744f8ca90a445398940.jpg",
-   "published": "2026-12-05T16:54:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Accident",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "BOX OFFICE: ‘Hunger Games: Sunrise on the Reaping’ Remains No. 1 With $6.42 Million as ‘Violent Night 2’ Opens to $3 Million on Friday",
-   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/box-office-hunger-games-sunrise-163812998.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/ed5fb0a00386acc01d516ab2bf5eb7b4fedbb0e7263ab7a7d321f2e54a4f971d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F03c305014e4e11a63703e912392367bf.jpg",
-   "published": "2026-12-05T16:38:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Madonna opens up about her sexuality alongside bold photoshoot",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/madonna-opens-her-sexuality-alongside-163607718.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/727bc61946e0dbe4bdae1b5196789b17ee17490f363af3c117fcce573ec58cd5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F1f61504f8b629fd31aae17b16828461c.jpg",
-   "published": "2026-12-05T16:36:07+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Christopher Knight: Rewatching ‘Brady’ Christmas Movie Was ‘Almost Horrifying’",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/christopher-knight-rewatching-brady-christmas-163349468.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/b648e9fd5fe07c519322dddb6013fc225a97be60533990912a4238b3ef161142/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F8ef21bfd77bb6c86bc0b5196d3b81b5d.jpg",
-   "published": "2026-12-05T16:33:49+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Bumpy reunion: Brazilian star's jet crashes into ex-wife's plane",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/bumpy-reunion-brazilian-stars-jet-163332519.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/bb924c0913af2ea0afc2b0f8892fe95f6845fad2d87bd793399e2587c7628426/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdpa_international_526%2F14410f590dceb84f465effb4e21caf04.jpg",
-   "published": "2026-12-05T16:33:32+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Accident",
-    "Big move"
-   ]
-  },
-  {
-   "title": "19 Behind-The-Scenes Christmas Movie Facts You Never Knew",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/19-behind-scenes-christmas-movie-163102026.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/f134b2ec5d140487c22439bc9021646a66484556add93ba542537bb0ea0285d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2Ff6f3860492acf9368d1c1c12104e5593.jpg",
-   "published": "2026-12-05T16:31:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Paris Jackson Wins $1 Million in Legal Fees After Challenging Michael Jackson’s Estate",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/paris-jackson-wins-1-million-163051025.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e6f1c743299ff495395ffd8025d12401c5e82c2183a03e51e52bbe36942b5a4f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F0034ffae0617720811a9951a89dbffe1.jpg",
-   "published": "2026-12-05T16:30:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Taylor Sheridan Officially Closes Out 2026 With One Last Show",
-   "url": "https://collider.com/frisco-king-taylor-sheridan-samuel-l-jackson-paramount-plus-december-18/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/frisco-king-6.jpg",
-   "published": "2026-12-05T16:30:12+00:00",
-   "trending": true,
-   "trend_term": "taylor sheridan",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "George Russell \"nervous\" for wedding speech at Alex Albon's upcoming Thailand celebrations",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/george-russell-nervous-wedding-speech-163002310.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/c106e4c9494e2046ef462e84485f88acf913cf103c918f750dbc379238b6b672/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorsport_articles_445%2Ffb235e8ff03795ac61750370081e70dc.jpg_up.jpg",
-   "published": "2026-12-05T16:30:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Tracy Morgan Rips ‘Opp’ Former New York Knicks Player",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/tracy-morgan-rips-opp-former-163000488.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/a28ba4151bbffc921c763ab4e2f2594a8801f3c97d3e3566245597dd64bffe99/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fad0aaf26ce7973dc2745593dae364404.jpg",
-   "published": "2026-12-05T16:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Gianmarco Soresi on Being Heckled During Netflix Taping, Simulating Oral Sex With a Microphone and Candace Owens Sharing His Holocaust Joke",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gianmarco-soresi-being-heckled-during-163000485.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "image": "https://s.yimg.com/lo/mysterio/api/a95c537b78e5daeb5515d929731638c028c66ffc6bedc021d328cf71b14fc460/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fa78c4a033398f6716cbe6533a08c18da.jpg",
-   "published": "2026-12-05T16:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Emmy winner Jaime Pressly arrested on DUI & was allegedly way over legal limit",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/emmy-winner-jaime-pressly-arrested-162431286.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/b42741c1c93f17cf84f5fb4eeb2b3d8c5b236df2aea7b7222ab1d8e593188667/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F13f6be37dc74d28592b36a3b593ac188.jpg",
-   "published": "2026-12-05T16:24:31+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "49ers' George Kittle Reacts to Kyle Juszczyk's Drama With Nick Emmanwori",
-   "url": "https://www.usmagazine.com/sports/news/george-kittle-reacts-to-kyle-juszczyk-nick-emmanwori-drama/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kittle-on-49ers-and-Seahawks-Drama.png?crop=0px%2C29px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-05T16:17:16+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Vanessa Williams Revisits Her Miss America Resignation",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-williams-revisits-her-miss-161444356.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/cbc91ef824ffdb0b71506300fe3616dba7d89287fd475f58ded1d8769ebc12fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F0250b5e118f26429f2fd89085e7ff9a0.jpg",
-   "published": "2026-12-05T16:14:44+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'90s child star Bradley Pierce reveals 'midlife crisis' years after 'Jumanji' fame",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/90s-child-star-bradley-pierce-161210776.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/1baac64da129d80e9a8de90affde14ceb5484f40bb1151d9c68d3bed089e107e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F349f13710ecf59846f59f665218fcbf0.jpg",
-   "published": "2026-12-05T16:12:10+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Simone Biles Carries $1,745 Balenciaga Bag at Colts Game",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/simone-biles-carries-1-745-160826755.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/c7d11637534e9757e51c302fe8af46a9bf8b903efe27aa30ce6cc82891161f86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fda8bbcde4d0ace2fdd06ed539633a692.jpg",
-   "published": "2026-12-05T16:08:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Oprah Winfrey Reflects on Her Decision to Not Have Children, Admits She ‘Would Not Be Good’ with Motherhood",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/oprah-winfrey-reflects-her-decision-160640227.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/39ecc074db8be414375305ad53831c919c5db75350aadce20ac72143b3c45d22/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fe189b12bf05fe4e110164ec8b7381b41.jpg",
-   "published": "2026-12-05T16:06:40+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "What Prince William was really like at Prince Harry and Meghan's wedding when cameras were off",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-really-prince-harry-160355049.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/7cc4848582066d4053c04d77b445314f72517fdbf324ed34f0dbfcc4db25939c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F66364afbde3983f0381ddb63c1fbfc62.jpg",
-   "published": "2026-12-05T16:03:55+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
   }
  ]
 }
