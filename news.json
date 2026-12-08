@@ -1,15 +1,229 @@
 {
- "generated_at": "2026-12-08T05:03:01.566182+00:00",
+ "generated_at": "2026-12-08T06:02:26.529692+00:00",
  "date_us": "2026-12-08",
  "per_site": {
-  "usmagazine.com": 19,
-  "news.meaww.com": 3,
-  "profiles.yahoo.com": 10,
+  "usmagazine.com": 17,
+  "news.meaww.com": 5,
+  "profiles.yahoo.com": 8,
   "yahoo.com": 30,
-  "jang.com.pk": 10,
+  "jang.com.pk": 9,
   "collider.com": 8
  },
  "items": [
+  {
+   "title": "Jon Stewart Roasts Chuck Schumer’s Tearful Retirement Speech: ‘What the F—?’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/jon-stewart-roasts-chuck-schumer-055026124.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/96ee6dc24a1176ab18d66a3a6eaf440aacfcbaff1f833564b3705def5953819f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2Fbdbc4e72d18ce98c83ac2f97740ed27d.jpg",
+   "published": "2026-12-08T05:50:26+00:00",
+   "trending": true,
+   "trend_term": "jon stewart",
+   "also": [],
+   "trend_score": 200,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Nathan Fielder named TIME's 2026 Entertainer of the Year",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/nathan-fielder-named-times-2026-054433281.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/b9769455407334d3407f108f7a8dbc519af4d0091ccf8e502bdfb20764e89b04/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2Ffe39b05c5c33d1cb3d25c902ec6cc6bf.jpg_up.jpg",
+   "published": "2026-12-08T05:44:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Anne Hathaway’s Apple TV Remake Is Officially One of the Biggest Movies in the World",
+   "url": "https://collider.com/anne-hathaway-get-smart-apple-tv-hit-streaming-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/verity-anne-hathaway.jpg",
+   "published": "2026-12-08T05:41:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Mariah Carey to sing national anthem at 2027 Super Bowl",
+   "url": "https://www.yahoo.com/entertainment/music/articles/mariah-carey-sing-national-anthem-053627987.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/61f7d2c519eb6b3ced15892654dad7ad9fe3d7e3bf036f4a2d8fdce9188e1b91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F85742abb624d9b3eea64b0b62da91004.jpg_up.jpg",
+   "published": "2026-12-08T05:36:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘The Hunting Wives’ Star Malin Akerman Recalls Frightening Teen Photo Shoot and Her Agency’s Dismissive Response",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/hunting-wives-star-malin-akerman-053020220.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4b268413f2e91332c01b0b977e17aa33f4e10b3a4b473629b7fe5c6d956b42e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F6ff8246d0cff188f446e980f35652444.jpg",
+   "published": "2026-12-08T05:30:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Zendaya’s ‘presence’ prompted major change to Dune: Part Three storyline, says director",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/zendaya-presence-prompted-major-change-124955414.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/cb4a9d5567c20309e7e77ac8827f01e594ed71b81157761b581970b4d721cdc2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fe2c57291d946e1bfd2733e274c5b040c.jpg",
+   "published": "2026-12-08T05:27:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Forget ‘Yellowstone,’ Kevin Costner’s Crime Thriller Is a Masterpiece",
+   "url": "https://collider.com/kevin-costner-untouchables-crime-thriller-streaming-pluto-tv-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/kevin-costner-yellowstone-everett-collection.jpg",
+   "published": "2026-12-08T05:22:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Blueface Reportedly Arrested on Domestic Violence Charges",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/blueface-reportedly-arrested-domestic-violence-052119040.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/1ab01dd2ce1c85ecebdbefa858e77c06f435485852f2adb76814beaf4ebdb83a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fd0f20a1b912d190652c6c626501926ea.jpg",
+   "published": "2026-12-08T05:21:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "7 Greatest Fantasy Shows That Are Worth Watching Over and Over, Ranked",
+   "url": "https://collider.com/fantasy-shows-worth-watching-over-and-over-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/supernatural-jared-padalecki-jensen-ackles.jpg",
+   "published": "2026-12-08T05:18:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jon Stewart Slams Nvidia CEO Jensen Huang and Performs ‘Oppenheimer’-Inspired AI Monologue: It May ‘Destroy the World,’ But We ‘Have Quarterly Earnings Reports to Think About’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/jon-stewart-slams-nvidia-ceo-051427711.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/515ffcf7b7a4e7de67cc9b44ecb27791335c9f3ee0c399b2e17cab58d643cc21/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F76f360eee92da4943d953c2d51170009.png_up.jpg",
+   "published": "2026-12-08T05:14:27+00:00",
+   "trending": true,
+   "trend_term": "jon stewart",
+   "also": [],
+   "trend_score": 200,
+   "mw": []
+  },
+  {
+   "title": "The Best Urban Fantasy Book of the 2010s Is 'The Godfather' With Martial Arts",
+   "url": "https://collider.com/jade-city-best-urban-fantasy-book-2020s-the-godfather-influence/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/jade-city.jpg",
+   "published": "2026-12-08T05:14:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kelly Piquet's Abu Dhabi GP Fashion Made a $210K Statement, Led by a $100K Patek Philippe Timepiece",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kelly-piquets-abu-dhabi-gp-051323366.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/7bb3d1bc75f9907c3b1d2c9cfd219073f5dfc93ead0b6165bbb57a013e7796f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ff1_chronicle_874%2Fd9804e2ff4967a61ac82ab7b0ff764ec.png",
+   "published": "2026-12-08T05:13:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Taylor Swift at Bengals-Chiefs? 6 reasons why Dec. 13 could be special",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/taylor-swift-bengals-chiefs-6-051018640.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/219b0ceb0a1100b16e4e9fa2deff4667cfed427c85a87c0244d6053656529cbf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_enquirer_natl_articles_358%2Fc2ad4717ff4b2eeb22b1c20edc9713f4.jpg",
+   "published": "2026-12-08T05:10:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Robert De Niro’s Epic Crime Thriller Streaming for Free Ahead of Leonardo DiCaprio Sequel",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/robert-niro-epic-crime-thriller-050707065.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/a7cdea0bdb299803b1ceac9f28f33c2abebb0723dc50321ee5c8177c01eb081a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Fa195964ab39a7be3c40d01d485368345.jpg",
+   "published": "2026-12-08T05:07:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Alan Ritchson’s ‘Reacher’ Replacement Is Officially Hulu’s Action Masterclass",
+   "url": "https://collider.com/alan-ritchson-runner-action-thriller-reacher-hulu-streaming-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/runner_13may25_vv_05609_color-treated.png",
+   "published": "2026-12-08T05:05:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Carolina Herrera Pre-Fall 2027: A Celebration of Botanical Artistry",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/carolina-herrera-pre-fall-2027-050100733.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/95c5b41045d05f25fa9efebbc2025f4b799083399eefcbfc3a09809a1decd38f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F5446ee9733b2633a3ad0023e8b3174f4.jpg",
+   "published": "2026-12-08T05:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "6 Classic Romance Books That Are a Masterclass in Yearning",
    "url": "https://collider.com/classic-romance-books-masterclass-yearning/",
@@ -137,7 +351,7 @@
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/robin-williams-son-reflects-draining-211556442.html",
    "source": "yahoo.com",
    "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/9908b3a09b69960742d9af54b761a0b07a1b205397f047bde47df996e5a67088/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F8d502a893fab895c20f5da628f248812.jpg",
+   "image": "https://s.yimg.com/lo/mysterio/api/fcd3f623be9b77c3378202eca6e0ffc7f77ff0856a413207f47c2cfc7b92f386/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F60220790e53436d574950309911f8195.jpg",
    "published": "2026-12-08T04:29:53+00:00",
    "trending": false,
    "trend_term": null,
@@ -1078,10 +1292,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/1fcb8e37bd598d644b7acd9b5943b798e9b29131c29cdf3a4cd92d6e13ed3ad2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fcb501a701a6f9e3ded5d5dc776342cbc.jpg",
    "published": "2026-12-07T23:45:58+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Illness",
@@ -1306,6 +1522,21 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Cindy Crawford's Tribute, Kelly Ripa's Son Gets Married, More Top Us Stories",
+   "url": "https://www.usmagazine.com/celebrity-news/news/cindy-crawfords-tribute-to-presley-and-more-top-us-stories/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Cindy-Crawfords-Tribute-to-Presley-Kelly-Ripa-and-Mark-Consuelos-Son-Gets-Married-More-Top-Stories.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-07T23:22:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
   },
   {
    "title": "Timothée Chalamet Swaps Petrol Blue for Oil Green at the ‘Dune: Part Three’ Paris Screening",
@@ -1626,10 +1857,12 @@
    "category": "Fashion",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/alabama-barker.jpg",
    "published": "2026-12-07T22:28:31+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1733,10 +1966,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/dc510337edcab558247faf8dbe51954bb7fc76bd2dfecff0e681fd8c216552c9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fjust_jared_884%2F2bcf8fe8c98fa3744897dcc462e85d78.jpg",
    "published": "2026-12-07T21:53:07+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "anya taylor-joy",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -1916,9 +2149,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/ec0073fb4c58786184adeb64a3b61a11424d7feed2f12246cf3101b69172b217/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F452ea9bcfebbee54d000fb5f284d8be4.jpg",
    "published": "2026-12-07T21:38:57+00:00",
    "trending": true,
-   "trend_term": "miley cyrus maxx morando wedding",
-   "also": [],
-   "trend_score": 0,
+   "trend_term": "miley cyrus maxx morando wedding · covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ]
@@ -2092,12 +2327,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/2-Crime-Junkie-Reporter-Weighs-in-on-Possible-Michigan-Serial-Killer-Case-After-4-Women-Found-Dead.jpg",
    "published": "2026-12-07T21:00:55+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -2109,12 +2342,10 @@
    "category": "TV",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/tv-anchor-husband-crashed-boat-drunk.jpg?crop=0px%2C397px%2C1200px%2C679px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-07T20:59:13+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Accident"
    ]
@@ -2126,12 +2357,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Delilah-Family-Guide-GettyImages-813952066.jpg?crop=0px%2C164px%2C1333px%2C753px&resize=1000%2C563&quality=70&strip=all",
    "published": "2026-12-07T20:58:48+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -2169,12 +2398,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Andy-Cohen-Reveals-the-1-Plastic-Surgery-Procedure-He-Wants-to-Do-in-3-or-4-Years-GettyImages-2295417934.jpg?crop=221px%2C61px%2C1435px%2C810px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-07T20:43:02+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Illness"
    ]
@@ -2309,10 +2536,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/a3dc71ca31d7dfc94cbdfd60c47b569cfbdc325071af92e6346d761ad2b0a899/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2F22e6461b40a5b5cae4aced5adb633234.jpg_up.jpg",
    "published": "2026-12-07T20:28:50+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "anya taylor-joy",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -4888,7 +5115,7 @@
    "trending": true,
    "trend_term": "dermot mulroney",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -5930,10 +6157,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/538236f2a43898a828116c71c38e5a0b58fd8ce871f1580c986d4836fbe702ac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fcc43c89cd81b7dbfd7340a623dc5f24f.jpg_up.jpg",
    "published": "2026-12-07T03:30:39+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "anya taylor-joy",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -6105,10 +6332,10 @@
    "category": "Awards",
    "image": "https://s.yimg.com/lo/mysterio/api/0ba9b2998909dab29017af79074843c8740810d1675810b191f3e342053c8763/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F21996e31b00f842d65a46e8f8253c329.jpg_up.jpg",
    "published": "2026-12-07T02:46:27+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "anya taylor-joy",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -7734,9 +7961,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/480b34eb74518dcc14395c5cab10076c0cc756f5eefe54c6f48854e95b721163/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Ffe29b6156154502288da44e266f66a6d.jpg",
    "published": "2026-12-06T20:25:10+00:00",
    "trending": true,
-   "trend_term": "will smith",
+   "trend_term": "anya taylor-joy",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": [
     "Sudden"
    ]
@@ -7774,10 +8001,10 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/80ce4076a9c3df8ec1b27e09d9b56ac0692d755b53f284fde6e7b37b18f85883/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthegrio_yahoo_articles_946%2Fdddc52d59fe4b472dba4988fee2fab05.jpg",
    "published": "2026-12-06T20:23:03+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "shameless",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Split"
    ]
@@ -9755,9 +9982,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/3bc71579563f23baf5b545dc1153ddfe99dd4d820bf4b07fa5f1525a04fd8655/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2Ff9d569fa95f16213d12df826f2a6c461.jpg",
    "published": "2026-12-06T13:15:26+00:00",
    "trending": true,
-   "trend_term": "film",
-   "also": [],
-   "trend_score": 0,
+   "trend_term": "film · covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -10986,179 +11215,6 @@
    "also": [],
    "trend_score": 0,
    "mw": []
-  },
-  {
-   "title": "Jennifer Garner Says Paparazzi Made Her Life ‘So Uncomfortable’ After Her ‘Alias’ Breakthrough",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-garner-says-paparazzi-made-060014045.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/3554bde52157b0fef7fbc4f3dbed2ea8974635c2157e22c7bf324f4622addab8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Ffdf48ebcd0334d02fa0e7222e4ff014f.jpg",
-   "published": "2026-12-06T06:00:14+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jesse Eisenberg Recalls Being ‘Institutionalized’ as a Child for Anxiety: ‘Just a Sad, Anxious Kid’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jesse-eisenberg-recalls-being-institutionalized-055213461.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/120c3a6a3feeae70057ff1b9ddad451158862e11dd6ffbf91b98fd011ade724c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F59c3e0b3ac93bb2ba60ae5e1b2a1a662.jpg",
-   "published": "2026-12-06T05:52:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Taylor Swift calls Sabrina Carpenter a 'spark' as she praises her creative energy",
-   "url": "https://news.meaww.com/taylor-swift-calls-sabrina-carpenter-a-spark-as-she-praises-her-creative-energy",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-5/covers/1796533820370_5ecb485d9242.jpg",
-   "published": "2026-12-06T05:31:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Britney Spears Reveals Who Inspired Her New Jewelry Line: ‘I Loved Her Style’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/britney-spears-reveals-inspired-her-053017074.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/f50ddcb8a50c4cbc44867f1bde55e9c8035bce2a6f1b7a7800ef0e6139c4ba03/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fe5b647f971893f796466c0b6cf1ac4f1.jpg",
-   "published": "2026-12-06T05:30:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The Violent, Hilarious Coen Brothers Movie That Changed Their Careers Forever",
-   "url": "https://collider.com/blood-simple-changed-coen-brothers-forever/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/blood-simple-e-emmit-walsh.jpg",
-   "published": "2026-12-06T05:29:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘SNL’ host Amanda Seyfried channels ‘Mean Girls’ to roast Elizabeth Holmes during monologue",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/snl-host-amanda-seyfried-channels-052903412.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/3d830e0346fa8517c67c4028212490fd020b616b2e8e91131bbc99c9791f1041/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F5c2f7010112fc00456c9c869d01ab539.jpg",
-   "published": "2026-12-06T05:29:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Heated Rivalry’ Author Reveals Seasons 2 & 3 Have “Finished Filming”",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/heated-rivalry-author-reveals-seasons-052516943.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/2ed7f8d27bd947c4d6c8ca8db4b271403d703a6b55a7ed3412661d5d8c223bb0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fd3d90c54b2e99d283068aef1a3e81b30.jpg",
-   "published": "2026-12-06T05:25:16+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Amanda Seyfried Quotes Regina George From ‘Mean Girls’ in Elizabeth Holmes’ Voice and Jokes About Her ‘Mamma Mia 3’ Contract",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/amanda-seyfried-quotes-regina-george-051414311.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/9035985d92e568a9d6a5abe4d1a6c25aecce8463783abc23eb2b3944f76477f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fc8312b10e454c49b4dea6cba99191f8c.jpg",
-   "published": "2026-12-06T05:14:14+00:00",
-   "trending": true,
-   "trend_term": "from",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Olivia Rodrigo reveals her ultimate dream after winning Variety's Songwriter of the Year Award",
-   "url": "https://jang.com.pk/en/77363-olivia-rodrigo-reveals-her-ultimate-dream-after-winning-varietys-songwriter-of-the-year-award-news",
-   "source": "jang.com.pk",
-   "category": "Awards",
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-06/77363_101125_eng.jpg",
-   "published": "2026-12-06T10:12:50+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Celebrity Go-To Ugg Boots & Clothing Are on Sale, Just In Time for Cozy Season",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/6-celebrity-worn-ugg-boots-215334675.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/a42d51f5c0f63b9fedbcb40f95e6db8339d4ce923a4e062e2ba9150a26cf3236/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_ecomm_787%2Fc5a5ebe4976d53c18a31fee1ff5ca8a9.jpg",
-   "published": "2026-12-06T05:09:41+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "ICG Publicists Awards Nominations: ‘East of Eden,’ ‘Cupertino’ Among Contenders for Best TV Publicity Campaign",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/icg-publicists-awards-nominations-east-050736923.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/d42810d6e56b9baa0cde5161c98017cd443a5ddb0b96f68198268a9f4c4c4bc2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2F624f659f3be6a85dfa718d006e53e11c.jpg",
-   "published": "2026-12-06T05:07:36+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘SNL’ Legends Kate McKinnon and Bowen Yang Reunite to Savage Sex-Mad CEO Jensen Huang",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-legends-kate-mckinnon-bowen-050600433.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/2dddbffdf36c61b07ac5e235312075121a8763920a120604e7585f6ee74ec0d3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2Fc983d47b95de90efaea625453e550b95.jpg",
-   "published": "2026-12-06T05:06:00+00:00",
-   "trending": true,
-   "trend_term": "jensen huang snl skit",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "44 Years Later, Star Trek’s Best Quote Is Still the Greatest in Space Opera History",
-   "url": "https://collider.com/best-space-opera-quote-all-time-sci-fi-star-trek-wrath-of-khan/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/07/wrathofkhan.jpg",
-   "published": "2026-12-06T05:05:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
   }
  ]
 }
