@@ -1,15 +1,265 @@
 {
- "generated_at": "2026-12-12T19:03:43.965582+00:00",
+ "generated_at": "2026-12-12T20:23:02.659005+00:00",
  "date_us": "2026-12-12",
  "per_site": {
-  "usmagazine.com": 13,
+  "usmagazine.com": 12,
   "news.meaww.com": 3,
-  "profiles.yahoo.com": 6,
+  "profiles.yahoo.com": 7,
   "yahoo.com": 21,
-  "jang.com.pk": 9,
-  "collider.com": 8
+  "jang.com.pk": 8,
+  "collider.com": 9
  },
  "items": [
+  {
+   "title": "The 6 Best Wizard School Books That Aren't Harry Potter",
+   "url": "https://collider.com/best-wizard-school-books-not-harry-potter/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/a-wizard-of-earthsea-book.jpg",
+   "published": "2026-12-12T20:17:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "David Fincher Has Become the AI Whipping Boy. But Is ‘Cliff Booth’ Just a Scapegoat for People’s Fears?",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/david-fincher-become-ai-whipping-201639210.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/3f36d7b734b469c35aaadbca598a362b6e708214f43da2d0aad35ea43cacfefe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F3a7555deb01306abe6963a8917454378.jpg",
+   "published": "2026-12-12T20:16:39+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Woman Calls Justin Timberlake ‘Overhated’ and Says Fans Blame Him for Too Much of Britney Spears’ Downfall",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/woman-calls-justin-timberlake-overhated-201053527.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/40527504200ef95e3abfd19444667344021777e12bc19cb6f5635b2c688ad9fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F764041f8ddc4c5eba8064c3ecb96986d.jpg",
+   "published": "2026-12-12T20:10:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "“Die Hard” Actor and Martial Artist Al Leong Dies at 74 from Stroke Complications",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/die-hard-actor-martial-artist-201042997.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/cb6ac6d629e1ba0ea9da430ff2a251c35a5b844b606b024097ed8a13141b807f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fc16c4fe18e918ca45da6be5d07bc91db.jpg",
+   "published": "2026-12-12T20:10:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Illness"
+   ]
+  },
+  {
+   "title": "Joel Madden Celebrates 16 Years of Marriage to Wife Nicole Richie with Sweet Throwback Photos",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/joel-madden-celebrates-16-years-200912923.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/175d46ed18a1159bfdba43720ccd4ae7ea8d7422f8c73287cfb06c29ec40fa55/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F0264227a84ae00654d385b2eaa182a12.jpg",
+   "published": "2026-12-12T20:09:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Lacey Turner forced to withdraw from Strictly after injury",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/lacey-turner-forced-withdraw-strictly-191428198.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/f2c6ecb592001bcf74d557803ebb79438d1d2bb17f82722e5f54bd7d913905d3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F43516d5234580ce840aaf2d3dd3c5195.jpg",
+   "published": "2026-12-12T20:06:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident",
+    "Big move"
+   ]
+  },
+  {
+   "title": "Restaurant Worker Who Served Billionaire Heiress Nicky Hilton Praises Her as ‘Great’ on Fox Amid Nanny Lobster Salad Backlash",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/restaurant-worker-served-billionaire-heiress-200127333.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/6100c61e9cee11e68b3cf83a09dde3e4195e6f77032899da7d741eecdfd02c9e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmediaite_845%2F824e9504e923be8047fd745fdcb7c464.jpg_up.jpg",
+   "published": "2026-12-12T20:01:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Fired ‘Home Alone’ Actor Calls Out Director Over Alleged Apology",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/fired-home-alone-actor-calls-200051402.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/d5e3ac02060b75224afe7202b8140511537061dc7bb1160f2df06639f086ffa0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F860bdbac3d3f191fc52812f20715fdf6.jpg",
+   "published": "2026-12-12T20:00:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Dez Bryant Calls Out Dak Prescott’s Ex-Fiancée Sarah Jane Ramos After Her Tell-All Interview",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/dez-bryant-calls-dak-prescott-200037818.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/bb2bb053f275a803a13a67e2ef7a91a5df70d3acbae6c9f481c5640ef6af3f71/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fa1c24ea63341a94b13bc942a70f74b50.jpg",
+   "published": "2026-12-12T20:00:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
+   "title": "‘The Body’ Twins Reveal Brit & Bailey’s Biggest Differences",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/body-twins-reveal-brit-bailey-200035601.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/cf01ca4a1708df8054f23dc19ba0a498b89403e2d73423081d4874f985a0227e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Ff70e2ec4aca0b12c94667c641ee29ef0.jpg",
+   "published": "2026-12-12T20:00:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "'SNL' reveals host, musical guest ahead of tonight's show. Guess who?",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-reveals-host-musical-guest-200030989.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/2583348f107ded0db93f7c445d1d7d86a273669ff0e0f9217bcd0a0fab32a14d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Fb25d852ecc4da58dc683b4a79ad964ec.jpg_up.jpg",
+   "published": "2026-12-12T20:00:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jason Statham’s Must-Watch Action Sequel Officially Arrives in 1 Month",
+   "url": "https://collider.com/jason-statham-the-beekeeper-2-release-date-january-2027/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/jason-statham-5.jpg",
+   "published": "2026-12-12T20:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Romy Reiner steps out in Malibu ahead of first anniversary of parents Rob and Michele’s shocking murders",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/romy-reiner-steps-malibu-ahead-195511845.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/98a8fa8bb0ac89558f75482d3fc920f225d923467543637cdcb93840c46cac7e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F9cddefceb73690fc9be929d73b975c7f.jpg",
+   "published": "2026-12-12T19:55:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "'Lost' Meets 'The 4400' in Netflix's 4-Season Sci-Fi Hit That's Officially Getting a Spin-Off",
+   "url": "https://collider.com/manifest-netflix-lost-meets-the-4400-sci-fi-spin-off/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/lost-josh-holloway.jpg",
+   "published": "2026-12-12T19:38:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Netflix Is Removing the Sci-Fi Western That Taylor Sheridan Called Very “Dumb”",
+   "url": "https://collider.com/daniel-craig-cowboys-and-aliens-leaving-netflix-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/cowboys-and-aliens-daniel-craig.jpg",
+   "published": "2026-12-12T19:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Netflix’s 2-Season Western Romance Turned a Slow Burn Into a 279.7M-Hour Streaming Hit",
+   "url": "https://collider.com/netflix-greatest-western-romance-series-ransom-canyon-streaming-hit/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/minka-kelly-ransom-canyon-season-2.jpg",
+   "published": "2026-12-12T19:27:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Princess Charlene steps out for heartfelt cause during stylish festive outing",
+   "url": "https://jang.com.pk/en/77640-princess-charlene-steps-out-for-heartfelt-cause-during-stylish-festive-outing-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-13/77640_121849_eng.jpg",
+   "published": "2026-12-13T00:20:34+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Bad Day: How Cameron Diaz Directed Her Own Director | Collider BTS",
+   "url": "https://collider.com/video/bad-day-how-cameron-diaz-directed-her-own-director-collider-bts/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/collider-bts-bad-day-02.jpg",
+   "published": "2026-12-12T19:15:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Recasting 10 ‘Cheers’ Characters for 2026",
    "url": "https://collider.com/perfect-cheers-cast-2026/",
@@ -1251,10 +1501,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Queen-Latifah-GettyImages-2304676808.jpg?crop=0px%2C127px%2C1333px%2C753px&resize=1000%2C563&quality=62&strip=all",
    "published": "2026-12-12T13:00:33+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -7464,10 +7716,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/167549cf96bbc503c141cac1aaf9b8987a66dc15c0e30d1f492f9609cb198219/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fda53e5de50d9051b826276ff0431be91.jpg",
    "published": "2026-12-10T23:03:32+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "rdj",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -7490,10 +7742,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/e56f331f512d4076d022f4cf45e61f8664d3522fc215963707b3e9e10d682da9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_huffington_post_584%2F6b1a57bac7dff52cdf2686c32013b1de.jpg",
    "published": "2026-12-10T23:01:21+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "rdj",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -8213,354 +8465,6 @@
    "mw": [
     "Death"
    ]
-  },
-  {
-   "title": "‘Cross’ Won’t Return to Prime Video Until 2027",
-   "url": "https://collider.com/cross-season-3-filming-wraps-prime-video-update/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/cross-aldis-hodge.jpg",
-   "published": "2026-12-10T20:22:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Bryan Kohberger Loses Legal Battle Amid Conviction Withdrawal Attempt",
-   "url": "https://www.usmagazine.com/crime-news/news/bryan-kohberger-loses-legal-battle-in-conviction-withdrawal/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2225798835-bryan-kohberger-lost-legal-battle-conviction-withdrawn.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-10T20:19:54+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Cardi B’s Daughter Kulture, 8, Has Birkin Bag on Her Christmas Wish List",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/cardi-bs-daughter-kulture-asks-for-birkin-bag-for-christmas/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Cardi-B-Daughter-Kulture-Christmas.jpg",
-   "published": "2026-12-10T20:13:43+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Kelsey Grammer Tells Americans With Money Struggles 'Get a 2nd Job' or 'Move'",
-   "url": "https://www.usmagazine.com/celebrity-news/news/kelsey-grammer-tells-americans-with-financial-struggles-move/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kelsey-Grammer-Sparks-Controversy-Telling-Americans-With-Financial-Struggles-Get-a-Second-Job-or-Move-GettyImages-2290510130.jpg?crop=145px%2C66px%2C1662px%2C940px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-10T20:13:17+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Teacher Changed Name to Hide Child Abuse Past in Scheme Involving Principal",
-   "url": "https://www.usmagazine.com/crime-news/news/texas-teacher-and-principal-allegedly-hid-his-abuse-history/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Michael-Raymond-Roell-and-Wendy-Bailey-Mugshot.jpg?crop=0px%2C100px%2C2000px%2C1130px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-10T20:02:29+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Amazing Race's Ali Krieger, Joanna Lohman Share Kids' Reactions to Show",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/ali-krieger-joanna-lohman-share-kids-amazing-race-reactions/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/08/Ali-Krieger-and-Joanna-Lohman-The-Amazing-Race-Season-39.jpg?crop=0px%2C80px%2C1334px%2C754px&resize=1000%2C563&quality=40&strip=all",
-   "published": "2026-12-10T20:00:36+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Now That It’s Returning for Season 2, You Need To Watch HBO’s Wild Mystery Thriller",
-   "url": "https://collider.com/hbo-best-mystery-thriller-the-chair-company-series-season-2/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/the-chair-company.jpg",
-   "published": "2026-12-10T19:58:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘The Lincoln Lawyer’ Creator Officially Leaves Netflix Series Behind for New Prime Video Adaptation",
-   "url": "https://collider.com/the-lincoln-lawyer-creator-officially-leaves-netflix-series-behind-for-new-prime-video-adaptation/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/the-lincoln-lawyer.jpg",
-   "published": "2026-12-10T19:57:16+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "‘Dune: Part Three’ Is Officially Being Removed From Select Screens to Make Room for ‘Avengers: Doomsday’",
-   "url": "https://collider.com/dune-part-three-removed-theaters-avengers-doomsday/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/dune-part-3-zendaya.jpg",
-   "published": "2026-12-10T19:51:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Sealed Records in Thomas Ravenel and Kathryn Dennis’ Custody Case Can Be Opened, Court Rules",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/sealed-records-thomas-ravenel-kathryn-194932416.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/eb9fa2df1d76258e4070d53161bb32fcf0c225c74a9e6826c373c904b8a1451b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F206efa375740d793dbf1cb96c7d59966.jpg",
-   "published": "2026-12-10T19:49:32+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Teen Mom’s Jenelle Evans Hospitalized With CRPS: ‘Nonstop Crying for Days’",
-   "url": "https://www.usmagazine.com/celebrity-news/news/teen-moms-jenelle-evans-hospitalized-with-crps-symptoms/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/teen-mom-jenelle-evans.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-10T19:46:08+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "A 'Heated Rivalry' Christmas movie is coming to theaters in 2027, putting Kip and Scott centerstage",
-   "url": "https://www.yahoo.com/entertainment/movies/article/a-heated-rivalry-christmas-movie-is-coming-to-theaters-in-2027-putting-kip-and-scott-centerstage-190747638.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/6a1a217485a11c3cedbd4a081f2f2d7576279fd047fe793fb752ec673bc6cb9b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-heated-rivalry-movie_1824.jpg",
-   "published": "2026-12-10T19:39:11+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Aaron Rodgers Accused of Bizarre Behavior by Pittsburgh Car Dealership Owner",
-   "url": "https://www.usmagazine.com/sports/news/aaron-rodgers-accused-of-bad-behavior-by-dealership-owner/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2298148520.jpg-aaron-rodgers-october-2026.jpg?crop=0px%2C68px%2C1333px%2C753px&resize=1000%2C563&quality=78&strip=all",
-   "published": "2026-12-10T19:37:59+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "JoJo Siwa Hints at the Reason She Broke Up With Chris Hughes",
-   "url": "https://www.usmagazine.com/celebrity-news/news/jojo-siwa-addresses-split-from-boyfriend-chris-hughes/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/JoJo-Siwa-and-Chris-Hughes-IG-1.jpg?crop=0px%2C287px%2C2000px%2C1131px&resize=1000%2C563&quality=70&strip=all",
-   "published": "2026-12-10T19:36:08+00:00",
-   "trending": true,
-   "trend_term": "covered by 3 sites",
-   "also": [
-    "news.meaww.com",
-    "yahoo.com"
-   ],
-   "trend_score": 3000,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "‘Constantine 2’ Director Reveals Why Keanu Reeves’ Long-Awaited Sequel Still Hasn’t Happened Yet",
-   "url": "https://collider.com/constantine-2-update-dc-keanu-reeves-francis-lawrence/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/constantine.jpg",
-   "published": "2026-12-10T19:30:15+00:00",
-   "trending": true,
-   "trend_term": "keanu reeves",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Hunger Games Director Confirms Netflix’s ‘BioShock’ Movie Is Officially Moving Forward",
-   "url": "https://collider.com/bioshock-netflix-movie-update-francis-lawrence/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bioshock-exclusive.jpg",
-   "published": "2026-12-10T19:30:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'A Knight of the Seven Kingdoms' teaser reveals 'Red Widow' Lady Rohanne — and more adventures for Dunk and Egg",
-   "url": "https://www.yahoo.com/entertainment/tv/article/a-knight-of-the-seven-kingdoms-teaser-reveals-red-widow-lady-rohanne--and-more-adventures-for-dunk-and-egg-191205714.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/3aa95c6f2bb6ccb173116514608e53618072e0268828c49b1da1f120a0800d02/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-knight-of-the-seven-kingdoms_2304.jpg",
-   "published": "2026-12-10T19:12:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Buyer of Princess Diana’s Iconic ‘Revenge Dress’ Revealed After Spending Nearly $7.2 Million",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/buyer-princess-diana-iconic-revenge-190813616.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/669bc37e78a805682609236ac40642d0f1df90ee4cdafa8f27645b1e11285a92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffirst_for_money_323%2Ff10338f778ee727bf99c48dfa307ecfc.jpg_up.jpg",
-   "published": "2026-12-10T19:08:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Bachelor Nation’s Katie Morton Welcomes First Baby With Husband Nick Garside",
-   "url": "https://www.usmagazine.com/celebrity-moms/pictures/celebrity-babies-of-2026-stars-who-gave-birth-this-year/",
-   "source": "usmagazine.com",
-   "category": "TV",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/celebrity-babies-katie-morton2.jpg?crop=0px%2C255px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-10T19:07:56+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Rotterdam Unveils Opening & Closing Films As Well As Raft Of High-Profile Returnees",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/rotterdam-unveils-opening-closing-films-190621581.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/710a9c89d17555a681e6023982f271ae74eed52f458ed556e29fc6407fc2281c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Ff65f316cf428489976d52341d8386ff9.jpg_up.jpg",
-   "published": "2026-12-10T19:06:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Prince Harry Revisits a Royal Family Tradition During Surprise London Outing",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-revisits-royal-family-190519918.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/376e6cf9000aaa9979705d73fab31ce693c35c31b447c3ff4a6675300ae5846d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fd36b5e01bfc27c2e57b48a281710d043.jpg",
-   "published": "2026-12-10T19:05:19+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "The Sci-Fi Blockbuster That Replaced Will Smith With Chris Hemsworth",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/sci-fi-blockbuster-replaced-smith-190518039.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/4d5b60e5ec64a7f00b12983f3cbba2b1fb7262dcae8274e8727cc6abebbcbaf3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgiant_freakin_robot_articles_628%2F054428693393f08c28b4b1f53088ee58.jpg",
-   "published": "2026-12-10T19:05:18+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Martha Stewart Gives Daisy Toye’s Popcorn Ceiling Makeover a Chef's Kiss",
-   "url": "https://www.usmagazine.com/celebrity-news/news/martha-stewart-approves-daisy-toyes-popcorn-ceiling-update/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Martha-Stewart-Reveals-Daisy-Toye-Has-Finally-Updated-Her-Popcorn-Ceilings-That-Were-The-Talk-of-RHONY.jpg?crop=299px%2C0px%2C1437px%2C813px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-10T19:05:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Shakira Admits She’s ‘Never Happy with Anything I Do.’ Why Her 2026 World Cup Final Performance Felt Different",
-   "url": "https://www.yahoo.com/entertainment/music/articles/shakira-admits-she-never-happy-190448242.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/b1773bf0d016f526f554c2015b3b619c08f63b6dfaf4c402dfb8921e7799079f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fe7420315ad77493ecef44f87df147de8.jpg",
-   "published": "2026-12-10T19:04:48+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Savannah James Reveals Hilarious Condition for Joining OnlyF*ns After Being Asked About Selling Feet Pictures",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/savannah-james-reveals-hilarious-condition-190328008.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/ce7abf3781c9c7def403339fe659e5a90e609ef4decd71acdf1ba361bbf203d1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2F98171484ca1bd084a4ad03e04c27c110.jpg",
-   "published": "2026-12-10T19:03:28+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   }
  ]
 }
