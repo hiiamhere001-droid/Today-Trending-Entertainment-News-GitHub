@@ -1,15 +1,271 @@
 {
- "generated_at": "2026-12-12T18:01:43.815639+00:00",
+ "generated_at": "2026-12-12T19:03:43.965582+00:00",
  "date_us": "2026-12-12",
  "per_site": {
   "usmagazine.com": 13,
   "news.meaww.com": 3,
-  "profiles.yahoo.com": 7,
-  "yahoo.com": 20,
-  "jang.com.pk": 8,
-  "collider.com": 10
+  "profiles.yahoo.com": 6,
+  "yahoo.com": 21,
+  "jang.com.pk": 9,
+  "collider.com": 8
  },
  "items": [
+  {
+   "title": "Recasting 10 ‘Cheers’ Characters for 2026",
+   "url": "https://collider.com/perfect-cheers-cast-2026/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/cheers-ted-danson.jpg",
+   "published": "2026-12-12T18:58:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "7 Characters Most Likely To Die in 'Avengers: Doomsday,' Ranked",
+   "url": "https://collider.com/avengers-doomsday-deaths-likely-ranked/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/loki-tom-hiddleston-series-finale-1.jpeg",
+   "published": "2026-12-12T18:52:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Justin Timberlake Says He Found Britney Spears’ Letter to Another Man Before Their ‘SNL’ Appearance",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-timberlake-says-found-britney-184514344.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/dbe2affc27c651193ee1d06a9a73962030bec80035455ebca1c6e2b573891287/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F1b9ccd65308394183de6343615f5290f.jpg",
+   "published": "2026-12-12T18:45:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Al Leong, Memorable ‘Die Hard’ and ‘Lethal Weapon’ Villain, Dies at 74",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/al-leong-memorable-die-hard-184012379.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/a24fb8ee69d947d5ab54e28211c6d88e084fbf6cb85fbc8aae5f57c353590799/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F13a4f9fc5e647bb678277b77ec61559e.jpg",
+   "published": "2026-12-12T18:40:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Danny Boyle Has One Big Question for Rupert Murdoch About His Influence on the World",
+   "url": "https://collider.com/ink-danny-boyle-rupert-murdoch-the-sun-james-graham/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/ink-danny-boyle-guy-pearce.jpg",
+   "published": "2026-12-12T18:39:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Azealia Banks' NYC concert halted after racist remarks about Jacky Liang",
+   "url": "https://jang.com.pk/en/77638-azealia-banks-nyc-concert-halted-after-racist-remarks-about-jacky-liang-news",
+   "source": "jang.com.pk",
+   "category": "Music",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-12/77638_113635_eng.jpg",
+   "published": "2026-12-12T23:38:05+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Princess Kate debuts subtle hair transformation – See mid-length crop",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/princess-kate-debuts-subtle-hair-183159135.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/cbcb5c5df7d8d9fce118782ca48ecc31d0e354d4c34a1b836f2e72be6c9157f9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F0749c6cd7f5ba9104d52b99cdb4cffe1.jpg",
+   "published": "2026-12-12T18:31:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Sebastian Stan Wanted to Be Called ‘Chris’ and ‘Americanize’ Himself ‘As Much as Possible’ After Moving to the U.S. as a Child: My Name ‘Felt Weird and Different’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/sebastian-stan-wanted-called-chris-183124864.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/57adfd692a67357a24d25de8211d67cee54ed402becc8b0b171a15934eb462ab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fe4263d44d448a9169e0fd897ea68f916.jpg",
+   "published": "2026-12-12T18:31:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "EXCLUSIVE INTERVIEW: Chris LaMartina Takes SPIRIT TASTING On Tour",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/exclusive-interview-chris-lamartina-takes-183042122.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/25efb7f4aba1cbf37569039e5f768de7f95339980ab4d9702020ebc8788bbfc1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffangoria_208%2Fb220b41444819141dea7b00bd2ea81f6.png",
+   "published": "2026-12-12T18:30:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "John Krasinski Reveals Why Directing Emily Blunt Convinced Him She Was ‘Magic’",
+   "url": "https://www.yahoo.com/entertainment/articles/john-krasinski-reveals-why-directing-183036374.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/865707e2afd2f1cfe916b9cc1114d3424f38cbf88d207d4c003f889a49043e3c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F757c3ebd5be18299b056947d23b820cc.jpg",
+   "published": "2026-12-12T18:30:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "‘Logan’ Meets ‘The Last of Us’ in Mel Gibson’s Latest Streaming Sensation",
+   "url": "https://collider.com/mel-gibson-hunting-season-streaming-success-prime-video-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/hunting-season-mel-gibson.jpg",
+   "published": "2026-12-12T18:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kelsey Grammer Allegedly Apologized To Daughter Mason For Missing Her Birthday",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/kelsey-grammer-allegedly-apologized-daughter-183000091.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/a651a2b95d7cd5d3a85ed7025c41afade6a4367be09aea5a01eb05e184b46987/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F2d53d29d9c0ada136ad90e031cf698a0.jpg",
+   "published": "2026-12-12T18:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Martin Luther King Jr.’s Son and Granddaughter Share Family Photo and New Holiday Card with Important Message (Exclusive)",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/martin-luther-king-jr-son-183000034.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/edb493e40e4269b284302397ed05bbd60520934e8c42904ded50ddc4b43e8bbb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fad5aeaca4a0393852f9ec45994f50613.jpg",
+   "published": "2026-12-12T18:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Adam Lambert Recalls Brian May and Roger Taylor Telling Him Not to Imitate Freddie Mercury When Performing with Queen (Exclusive)",
+   "url": "https://www.yahoo.com/entertainment/music/articles/adam-lambert-recalls-brian-may-183000031.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/046dac4917370e98698b1caebb197cf4305c7d5079e23857716017820a49f069/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fc2b6bc71a0f4ed49dc9d97d1e02fe5b7.jpg",
+   "published": "2026-12-12T18:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "23 Celebrities Who Function In Ways That Are Absolutely Fascinating To Me",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/23-celebrities-function-ways-absolutely-182740906.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/056f8a10b4ded6ca258eeb704411f63cc033fd79e307ca903de50ca267ccbede/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F0c9b319b02fe35ccf6b06a76b15affd9.jpg",
+   "published": "2026-12-12T18:27:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Lena Dunham Styles Her Own Cover For Polyester Magazine",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/lena-dunham-styles-her-own-182231929.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/292b1956e0089464f4aa47c01d8bf7688b67939b332fa1fa61a65904824d485a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fb8fb3ef1bac0d057c34d114eae7b4815.jpg",
+   "published": "2026-12-12T18:22:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Celebrities at the Brunello Cucinelli Chateau Marmont Celebration",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/celebrities-brunello-cucinelli-chateau-marmont-181821444.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/d2f9d0cb9540667485f4c351ab73581ac0fa485c94bf92bce766828a1cc7cd92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2F8f3d8ec0d225d2f2d9bcffaa45146bcc.jpg",
+   "published": "2026-12-12T18:18:21+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "8 Greatest Classic American Movies To Watch in the Winter",
+   "url": "https://collider.com/best-classic-american-movies-watch-2026-holidays/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/inside-llewyn-davis-oscar-isaac.jpg",
+   "published": "2026-12-12T18:10:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Greatest TV Dramas of 2026, Ranked",
+   "url": "https://collider.com/best-drama-tv-shows-2026-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/a-knight-of-the-seven-kingdoms-1.jpg",
+   "published": "2026-12-12T18:04:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Indiana Jones Officially Returns Next Spring With a Dark New Adventure",
    "url": "https://collider.com/indiana-jones-marvel-comics-return-dracula-cult-of-the-impaler/",
@@ -609,6 +865,21 @@
    "mw": []
   },
   {
+   "title": "Serena Williams and Alexis Ohanian Sued by Daughter’s Swim Teacher Over Alleged Violent Dog Attack",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/serena-williams-alexis-ohanian-sued-152310461.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/5d5f6ffb390d278344632c564e17d805011da27263ff6594efe6bf0acff8eb17/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F59992cb5f3f2ecbd8b63ac8091f91f2f.jpg",
+   "published": "2026-12-12T15:23:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
    "title": "Meghan Markle surprises with shorter hair transformation",
    "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-surprises-shorter-hair-151647290.html",
    "source": "yahoo.com",
@@ -974,6 +1245,19 @@
    "mw": []
   },
   {
+   "title": "Queen Latifah Details Her Favorite Holiday Traditions With Son Rebel",
+   "url": "https://www.usmagazine.com/celebrity-news/news/queen-latifah-details-her-holiday-traditions-with-son-rebel/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Queen-Latifah-GettyImages-2304676808.jpg?crop=0px%2C127px%2C1333px%2C753px&resize=1000%2C563&quality=62&strip=all",
+   "published": "2026-12-12T13:00:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Netflix Pulls the Russell Crowe Movie That Ended a Franchise Before It Began",
    "url": "https://collider.com/russell-crowe-the-mummy-leaving-netflix-january-2027/",
    "source": "collider.com",
@@ -1236,10 +1520,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Hamish_102_MT_0506_00248_RT.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-12T11:16:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2573,12 +2859,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/SRFC_207_SG_0017b.jpg",
    "published": "2026-12-12T01:59:41+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -2631,12 +2915,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2252451825Anthony-Joshua-Refuses-to-Meet-Newborn-Daughter-Until-After-Tyson-Fury-Fight.jpg",
    "published": "2026-12-12T01:21:10+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -8274,192 +8556,6 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/ce7abf3781c9c7def403339fe659e5a90e609ef4decd71acdf1ba361bbf203d1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2F98171484ca1bd084a4ad03e04c27c110.jpg",
    "published": "2026-12-10T19:03:28+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kids sent so many angry letters about the original ‘Rudolph’s’ ending, it was reshot the next year.",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/kids-sent-many-angry-letters-190054437.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/ce419d26fb2e02da16746b6af9cb1d4fdf7d9ca32dc91a16a8577c14908c8a2b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2F7cd609dde8529eadf71908120f3e716b.jpg_up.jpg",
-   "published": "2026-12-10T19:00:54+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "In the 1990s, Donny Osmond Purchased a Humble Utah Home to Raise His Family. Decades Later, He Upgraded It with a DIY Custom Orchard",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/1990s-donny-osmond-purchased-humble-190051674.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/b04ec53485371898581b6ee4ce88ef9f1516158d5561286d3c61493b41bce16d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fd98a37ce128ceccd9324553a0dc80047.jpg",
-   "published": "2026-12-10T19:00:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Vevo Will ‘Wind Down’ Operations In 2027, Here’s What This Means For YouTube Videos",
-   "url": "https://www.yahoo.com/entertainment/music/articles/vevo-wind-down-operations-2027-190034282.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/7870d364d445a9309184de5384329a86cb0c8ccfd6bf1f0ab94a1475acb49622/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafrotech_articles_589%2F1f2a198644eee22fce1f9f4aa4ab7339.jpg_up.jpg",
-   "published": "2026-12-10T19:00:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Drew Barrymore and Valerie Bertinelli Reveal Which Costar Crushes Became Real Romances",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/drew-barrymore-valerie-bertinelli-reveal-190024129.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/1e6a76376a5b635c0b3ac5187820c6454f42c67d142b3a306211b53ec0d5909b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F3b3e8a048fa246e3ce5cda8d69693bc4.jpg",
-   "published": "2026-12-10T19:00:24+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Blue Bloods’ Spin-Off Gets New Look Before 4 Week Hiatus",
-   "url": "https://collider.com/boston-blue-season-2-episode-7-sneak-peek/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/boston-blue-2.jpg",
-   "published": "2026-12-10T19:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mark Zuckerberg, Wife Expecting Baby No. 4: 'Pregnant Priscilla Is the Cutest'",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/mark-zuckerbergs-wife-priscilla-chan-pregnant-with-4th-baby/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Mark-Zuckerberg-and-Priscilla-Chan.jpg?crop=0px%2C33px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
-   "published": "2026-12-10T18:59:30+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "jang.com.pk"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Michelle Duggar's Daughters Share Her 'Breaking Point' as a Mom After 6 Kids",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/michelle-duggar-hit-breaking-point-as-a-mom-after-6-kids/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Michelle-Duggar-Breaking-Point-as-a-Mom.jpg?crop=0px%2C375px%2C1600px%2C905px&resize=1000%2C563&quality=55&strip=all",
-   "published": "2026-12-10T18:52:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Mom of Teen Who Killed Friend Allegedly Knew of Son's 'Homicidal Thoughts'",
-   "url": "https://www.usmagazine.com/crime-news/news/texas-mother-indicted-after-teen-son-shot-and-killed-friend/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Johnece-Hilton-Mugshot.jpg?crop=0px%2C94px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-10T18:50:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Dentist Allegedly Threatened to 'Kill' Teen Son's Friends Over Marijuana",
-   "url": "https://www.usmagazine.com/crime-news/news/wa-dentist-allegedly-threatened-to-kill-teen-sons-friends/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/dentist-threatened-kill-sons-kids.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-10T18:41:55+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Mormon Wives’ Jessi Draper Gives Update on Coparenting With Ex Jordan",
-   "url": "https://www.usmagazine.com/celebrity-news/news/mormon-wives-jessi-draper-gives-jordan-coparenting-update/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2226564614-Mormon-Wives-Jessi-Draper-Gives-Coparenting-Update.jpg?w=1000&h=563&crop=1&quality=40&strip=all",
-   "published": "2026-12-10T18:41:25+00:00",
-   "trending": true,
-   "trend_term": "jordan",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "12 Most Shocking ‘Law & Order: SVU' Plot Twists of All Time, Ranked",
-   "url": "https://collider.com/law-and-order-svu-most-shocking-plot-twists-all-time-ranked/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/law-and-order-svu-27-02-feature-image.png",
-   "published": "2026-12-10T18:18:12+00:00",
-   "trending": true,
-   "trend_term": "law and order",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Kylie Kelce Gets Real About the 1 Plastic Surgery She's Had Done",
-   "url": "https://www.usmagazine.com/celebrity-body/news/kylie-kelce-reveals-1-plastic-surgery-shes-had-done/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kylie-Kelce-Reveals-the-1-Plastic-Surgery-Procedure-She-Has-Had-Done-Ears.jpg",
-   "published": "2026-12-10T18:08:34+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "The 9 Best Dystopian Book Masterpieces of the 20th Century, Ranked",
-   "url": "https://collider.com/best-dystopian-book-masterpieces-20th-century-ranked/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/brave-new-world-book.jpg",
-   "published": "2026-12-10T18:08:13+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
