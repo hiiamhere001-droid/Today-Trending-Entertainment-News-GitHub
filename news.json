@@ -1,15 +1,268 @@
 {
- "generated_at": "2026-12-13T03:41:29.282153+00:00",
- "date_us": "2026-12-12",
+ "generated_at": "2026-12-13T05:58:29.088917+00:00",
+ "date_us": "2026-12-13",
  "per_site": {
   "usmagazine.com": 16,
-  "news.meaww.com": 3,
+  "news.meaww.com": 4,
   "profiles.yahoo.com": 10,
   "yahoo.com": 21,
-  "jang.com.pk": 8,
-  "collider.com": 10
+  "jang.com.pk": 9,
+  "collider.com": 9
  },
  "items": [
+  {
+   "title": "Watt, Smith Welcome Springsteen, Jagger At New York Club Gig",
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/watt-smith-welcome-springsteen-jagger-053549434.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/33ae6e5a0c640bc670f8a4f1ecec3ea7fa35dd7ef38350e0f5da37a7f24e3fd8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspin_digital_media%2Fe5f62050877c1787d0d33feb694e7673.jpg",
+   "published": "2026-12-13T05:35:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'SNL' cold open roasts Pete Hegseth, Kash Patel at White House party",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-cold-open-roasts-pete-053333596.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/2d5a24068db0c7bf310a7a048ab39c8087e431be32a2bcb017b0bd49b801d389/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F3d975d0fc1f9d230b8448246ff086517.jpg_up.jpg",
+   "published": "2026-12-13T05:33:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "21 Years Later, Tommy Lee Jones’ Netflix Western Thriller 'The Three Burials of Melquiades Estrada' Is Still a Masterpiece",
+   "url": "https://collider.com/tommy-lee-jones-western-three-burials-of-melquiades-estrada-streaming-netflix-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/12/three-burials-tommy-lee-jones.jpg",
+   "published": "2026-12-13T05:29:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘SNL’ Host Robert De Niro Bashes Trump: ‘Trump Is Destroying This Country!’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/snl-host-robert-niro-bashes-052726546.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/88bc5f5f47ec909873eefb83506ba692e449d48a208fb67426874008ecbc9606/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F31092194516b9e82a7afcdf658245e04.png",
+   "published": "2026-12-13T05:27:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "2026 Heisman Trophy ceremony: TV channel, streaming replay and Jeremiah Smith’s historic win",
+   "url": "https://jang.com.pk/en/77643-2026-heisman-trophy-ceremony-tv-channel-streaming-replay-and-jeremiah-smiths-historic-win-news",
+   "source": "jang.com.pk",
+   "category": "Streaming",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-13/77643_102523_eng.jpg",
+   "published": "2026-12-13T10:25:20+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "‘SNL’ Cold Open: Pete Hegseth’s Christmas Party Toast Crumbles",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-cold-open-pete-hegseth-051605377.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/336e5fc6d3e113e0efd19a5f092a930501e98b1379c947a8492eea86766867ab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2F27a4d068cb6c9b0a4358864e58074128.png_up.jpg",
+   "published": "2026-12-13T05:16:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Colin Jost’s Pete Hegseth Goes Full Party Animal, Chugs Giant Bowl of Spiked Punch on SNL",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/colin-jost-pete-hegseth-goes-051103825.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/81935b9bd4834ccd8dde6be2045c1001e5d203737b284e0bd5a1fd4e16576562/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmediaite_845%2F49a204aa02d4b302ce68c0fe9b1aecd7.jpg",
+   "published": "2026-12-13T05:11:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘SNL’s’ Colin Jost Gives Pete Hegseth an Impeachment Meltdown",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-colin-jost-gives-pete-050315475.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/8a712f6e1cf11ad1e715063049c0bcabd5e1f33ade15a0f93dae01edbc273b07/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2Fa495440049bb61ec3c873a67bbfc9503.jpg",
+   "published": "2026-12-13T05:03:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Robert De Niro Declares “Trump Is Destroying This Country” In Deadpan ‘SNL’ Talk Show Sketch",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/robert-niro-goes-method-taxi-050131337.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/73a33e281c30d8f9daf11e537955152a13b97682831bf16d09caa8c22197e612/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F62481b6bab2ac9e156407e6b89239bf9.png",
+   "published": "2026-12-13T05:01:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kyary Pamyu Pamyu Announces New Album 'Harajuku's Mother'",
+   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/kyary-pamyu-pamyu-announces-album-050005479.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/95272444778277bdaca9c0ec7a48031e1e93aab2d2a92768052c01b340fd4810/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F2c2fbdc93602379628c72fd6c6963e9c.jpg",
+   "published": "2026-12-13T05:00:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Hilaria Baldwin Admits ‘Age Matters’ In 26-Year Age Gap Marriage To Alec Baldwin",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/hilaria-baldwin-admits-age-matters-050000065.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/54458fc3dee4ed22abc4a82ddc70d356c175bfbd3dfe8bf184298ed7a755871d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fb6cdacb2956f8c3612b95604ca2e6e70.jpg",
+   "published": "2026-12-13T05:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Leaked Photos Show an F1 Barbie Doll Mattel Hasn’t Announced Yet",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/leaked-photos-show-f1-barbie-050000510.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/29fb1099468669502a5239b08de9762c5d5fd6c8dc51bf0c787c595e4749c287/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmotorbiscuit_articles_333%2Fd8ef0af015141ee24ce80c586c257c69",
+   "published": "2026-12-13T05:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Paramount+'s Space Opera Epic 'Star Trek VI: The Undiscovered Country' Is a Masterclass in Ending a Franchise",
+   "url": "https://collider.com/star-trek-undiscovered-country-sci-fi-space-opera-ending-paramount-plus-december-2026/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/06/general-chang.jpg",
+   "published": "2026-12-13T04:43:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Queen Rania’s four granddaughters steal the spotlight in a new family portrait filled with symbolism",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/queen-rania-four-granddaughters-steal-044244602.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4f857adfb8be1c996f7ee488ca87710be085af7adf0371f4d1d16cfd86a19e96/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F102eb49554c195cb18f110d6a3100bf0.jpg",
+   "published": "2026-12-13T04:42:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "10 Greatest NCIS Franchise Characters, Ranked",
+   "url": "https://collider.com/greatest-ncis-franchise-characters-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/ncis-tony-and-ziva-1.jpg",
+   "published": "2026-12-13T04:39:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Michelle Obama shows off toned physique in curve-hugging leather halter dress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/michelle-obama-shows-off-toned-043343067.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/8318c55285e99d513295651e2017630b69188d15746042ef51324015a128a0e4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2Fe3c282ecf44a4a18ec3857149cc3b61f.png",
+   "published": "2026-12-13T04:33:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "10 Elite Crime Series That Said Everything in One Season, Ranked",
+   "url": "https://collider.com/best-crime-shows-didnt-need-second-season/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/matthew-mcconaughey-and-woody-harrelson-in-true-detective-1.jpg",
+   "published": "2026-12-13T04:12:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jason Statham's 93-Minute Action Thriller 'Crank' Is Still His Greatest Movie 20 Years Later",
+   "url": "https://collider.com/jason-statham-best-movie-crank-streaming-free-philo-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/crank-jason-statham.jpg",
+   "published": "2026-12-13T04:03:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Prime Video's 8-Season Magical Fantasy Series Is the Perfect Cozy Winter Binge",
+   "url": "https://collider.com/charmed-eight-season-fantasy-cozy-winter-binge/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/charmed-kaley-cuoco.jpg",
+   "published": "2026-12-13T03:49:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘Yellowjackets’ Creators Used Theme Song To Symbolize Teen Natalie’s “Crash Course” With Her Adult Self",
    "url": "https://www.yahoo.com/entertainment/tv/articles/yellowjackets-creators-used-theme-song-032000854.html",
@@ -842,6 +1095,19 @@
    "mw": []
   },
   {
+   "title": "Luigi Mangione's Letter to Brian Thompson's Family Revealed Before Sentencing",
+   "url": "https://www.usmagazine.com/crime-news/news/luigi-mangiones-letter-to-brian-thompsons-family-revealed/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2308584514luigimangioneletter.jpg?crop=479px%2C29px%2C1521px%2C860px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-12T22:40:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "‘Young Sheldon’ Star Annie Potts Calls Out Media Coverage of Her Finale Criticism, Stands by Her Opinion",
    "url": "https://www.yahoo.com/entertainment/tv/articles/young-sheldon-star-annie-potts-224003076.html",
    "source": "yahoo.com",
@@ -948,6 +1214,23 @@
    "mw": []
   },
   {
+   "title": "Jaguars QB Trevor Lawrence and Wife Marissa Mowry’s Relationship Timeline",
+   "url": "https://www.usmagazine.com/celebrity-news/pictures/jaguars-trevor-lawrence-wife-marissas-relationship-timeline/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/06/GettyImages-2260144104-trevor-lawrence-wife.jpg?crop=0px%2C93px%2C1200px%2C678px&resize=1000%2C563&quality=78&strip=all",
+   "published": "2026-12-12T22:24:59+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
    "title": "Netflix Adds Hugh Jackman’s Sci-Fi ‘Rocky’ Replacement",
    "url": "https://collider.com/hugh-jackman-real-steel-streaming-hit-netflix-december-2026/",
    "source": "collider.com",
@@ -1013,6 +1296,24 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Celebrity Exes Who Followed Gwyneth Paltrow's ‘Conscious Uncoupling’ Model",
+   "url": "https://www.usmagazine.com/celebrity-news/news/gwyneth-paltrow-chris-martin-split-inspires-more-celeb-exes/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Reese-Witherspoon-and-Jim-Toth-Conscious-Uncoupling-GettyImages-1197751146.jpg",
+   "published": "2026-12-12T22:00:07+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Split",
+    "Wedding"
+   ]
   },
   {
    "title": "‘Wheel of Fortune’ Star Vanna White, 69, Shares Rare Family Photo With Her Husband and Two Children",
@@ -1201,6 +1502,21 @@
    "mw": []
   },
   {
+   "title": "CEO's Family’s Impact Statements Revealed Before Luigi Mangione's Sentencing",
+   "url": "https://www.usmagazine.com/crime-news/news/victim-statements-revealed-before-luigi-mangiones-sentence/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/luigimangionevictimimpactstaements.png?crop=0px%2C39px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-12T21:25:04+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
    "title": "Al Leong, ‘Die Hard,’ ‘Lethal Weapon’ Actor and Martial Artist, Dies at 74",
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/al-leong-die-hard-lethal-212321447.html",
    "source": "yahoo.com",
@@ -1215,6 +1531,19 @@
     "Death",
     "Illness"
    ]
+  },
+  {
+   "title": "Busboy at L.A.’s The Ivy Defends Nicky Hilton After Viral Nanny Lobster Salad Drama: ‘Nice’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/busboy-l-ivy-defends-nicky-211229555.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/11a21b2968bb90ff8df797424ebc16105bdc536ee6e1af649a9d3f0a39fa5060/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F2b7f4ebcc6d4fbe46300f96c1d68b1a1.jpg",
+   "published": "2026-12-12T21:12:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "The 10 Most Original Books of 2026, Ranked",
@@ -1367,10 +1696,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/6100c61e9cee11e68b3cf83a09dde3e4195e6f77032899da7d741eecdfd02c9e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmediaite_845%2F824e9504e923be8047fd745fdcb7c464.jpg_up.jpg",
    "published": "2026-12-12T20:01:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1681,10 +2012,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/865707e2afd2f1cfe916b9cc1114d3424f38cbf88d207d4c003f889a49043e3c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F757c3ebd5be18299b056947d23b820cc.jpg",
    "published": "2026-12-12T18:30:36+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Big move"
    ]
@@ -1856,12 +2189,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/scooterbraun_1797047256_4050245957034845107_7255963.jpg",
    "published": "2026-12-12T17:52:51+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2053,12 +2384,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/davidChokachiexclusive.png?crop=0px%2C33px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-12T17:19:02+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2109,12 +2438,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/jeanine-amapola-miscarriage_1790032330_3991401391396992960_2445912.jpg?crop=0px%2C307px%2C1500px%2C847px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-12T17:09:29+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2192,12 +2519,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Gabriel-Brown-Files-for-Custody-of-Kids.jpg?crop=0px%2C414px%2C1600px%2C905px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-12-12T16:39:32+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Split"
    ]
@@ -4641,7 +4966,7 @@
    "trending": true,
    "trend_term": "mike tyson",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -4656,7 +4981,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -6221,7 +6546,7 @@
    "trending": true,
    "trend_term": "mike tyson",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -7009,10 +7334,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/ff3c27ad44031346be659509a2762c789839970d13d53ed33182e041f41aebf7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F86caf4040eb7fb8fae8fd5ec12b9bc2d.jpg",
    "published": "2026-12-11T15:06:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -8139,339 +8466,6 @@
    "trend_score": 0,
    "mw": [
     "Big move"
-   ]
-  },
-  {
-   "title": "Fact Check: Are GTA 6 actors Dylan Rourke and Manni L Perez dating in real life?",
-   "url": "https://news.meaww.com/fact-check-are-gta-6-actors-dylan-rourke-and-manni-l-perez-dating-in-real-life",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-6/covers/1796966575029_74a365afc558.jpg",
-   "published": "2026-12-11T05:57:18+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "5 Thriller Miniseries You Can Binge in One Sitting",
-   "url": "https://collider.com/thriller-miniseres-binge-one-sitting/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/tcdhian_zx044-1.jpg",
-   "published": "2026-12-11T05:51:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Quentin Tarantino says Hollywood struggles to find 'real men' like actors of earlier generations",
-   "url": "https://news.meaww.com/quentin-tarantino-says-hollywood-struggles-to-find-real-men-like-actors-of-earlier-generations",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-5/covers/1796965813125_920018e9cdbf.jpg",
-   "published": "2026-12-11T05:36:07+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "31 Years Later, Russell Crowe’s 107-Minute Gunslinger Western Is Still a Perfect Rewatch",
-   "url": "https://collider.com/russell-crowe-best-western-the-quick-and-the-dead/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/quixk.jpg",
-   "published": "2026-12-11T05:28:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Russell Crowe’s Psychological Western Remake Is Still a Masterclass 19 Years Later",
-   "url": "https://collider.com/russell-crowe-western-310-to-yuma-streaming-free-philo-december-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/3-10-to-yuma-russell-crowe.jpg",
-   "published": "2026-12-11T05:28:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jelly Roll Is ‘Absolutely Disgusted’ With Himself and Asks for Fans’ Support",
-   "url": "https://www.yahoo.com/entertainment/music/articles/jelly-roll-absolutely-disgusted-himself-051017417.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/d4cd6308ac9ee7e1ff22a5ea5a6c979ff070797d2a2ed73e65147041bfdae8df/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F184d0381e4fc291bc7450f552903576a.jpg",
-   "published": "2026-12-11T05:10:17+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "5 Greatest Stephen King Books Released Since 2000, Ranked",
-   "url": "https://collider.com/best-stephen-king-books-since-2000-ranked/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/rebecca-ferguson-doctor-sleep-1.jpg",
-   "published": "2026-12-11T05:07:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Post Malone Celebrates 10th Anniversary of ‘Stoney’ With 8 Unreleased Songs: Listen",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/post-malone-celebrates-10th-anniversary-050447075.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/c0198e44eb441181cf9f8933debd5413506f3cf4e6213fa7eab2c9133e4629b8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2Fe5a7315898654ce607c1bc6302125773.jpg",
-   "published": "2026-12-11T05:04:47+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Justice Releases 51-Track ‘GTA VI’ Score With New Collabs Featuring The Weeknd & Djo: Stream It Now",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/justice-releases-51-track-gta-050237474.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/0f08f669c466355befd70a685a20b619d5c6b8cc531b9a6bdc12bf5d84e66c93/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F14ac847918634938db9729707b147678.jpg",
-   "published": "2026-12-11T05:02:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "What was Cincinnati searching for in 2026? Google reveals top trends",
-   "url": "https://www.yahoo.com/entertainment/articles/cincinnati-searching-2026-google-reveals-050147392.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/13596dfb8fa9a9f0fa9f75abbe3d28bb0db16da74bc28683145ef5c4d2f466a8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_enquirer_natl_articles_358%2Fec1644461229a26358a4fecf3682343c.jpg",
-   "published": "2026-12-11T05:01:47+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Barbie's Formula 1 Debut Has Leaked, and Her Racing-Inspired Look Is Turning Heads Online",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/barbies-formula-1-debut-leaked-050105270.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/05976f154be8dce5ac522a147228847ebb8db5108df6c2705af91efa31631ddb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ff1_chronicle_874%2F1c4e123cc4b922e95ef4d0ec748e5435.jpg",
-   "published": "2026-12-11T05:01:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "The Game Awards 2026 winners so far: Full list and biggest reveals",
-   "url": "https://jang.com.pk/en/77561-the-game-awards-2026-winners-so-far-full-list-and-biggest-reveals-news",
-   "source": "jang.com.pk",
-   "category": "Awards",
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-11/77561_100029_eng.jpg",
-   "published": "2026-12-11T10:00:25+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Chrissy Metz, Mandy Moore and More “This Is Us” Cast Sing Together During Emotional Reunion at NBC100",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/chrissy-metz-mandy-moore-more-050015011.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/0ee3e42a5e080b67166bd2097d01b198bc9e9fe6957f96cacdb62b0a57f92c43/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fa733b6e24e6f7a6383e38c112fcf4744.jpg",
-   "published": "2026-12-11T05:00:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Ambulance Ltd. Unearths John Cale-Produced Tracks",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/ambulance-ltd-unearths-john-cale-050000988.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/dd930b953c45271e4e5c2541a009b09aa3a70b2ef3b1fcb60151e48435c4f59e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fspin_digital_media%2F35d967e505aeaf698b5c1c8575f92ad8.jpg",
-   "published": "2026-12-11T05:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "1VERSE Goes Into ‘Uncharted’ Territory With First Mini-Album",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/1verse-goes-uncharted-territory-first-045822247.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/e0cfd5144e670b7748ff9bc7fef7fc453d6151ab3ef065b98737851dc802525b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fd50a0b924979895258c1bb207af569d2.jpg_up.jpg",
-   "published": "2026-12-11T04:58:22+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "NBC100 Remembers “Friends”’ Legacy in Surprising Tribute Without Cast",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/nbc100-remembers-friends-legacy-surprising-045525066.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/cc4c315e3fa75039fcb4b0338a93e3f7893386866f099feb9668a43f9cb56919/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fad16331051aa0e3e96809289b68c7b4f.jpg",
-   "published": "2026-12-11T04:55:25+00:00",
-   "trending": true,
-   "trend_term": "friends cast skip nbc anniversary",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Carly Simon reveals three main Parkinson’s symptoms ‘they don’t talk about’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/carly-simon-couldn-t-walk-132752225.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/57003acb8b2161c0c2371f90b4175d2eb1a93e2fd76aae18db428034ca415406/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F3d94af732bc0dddbfb2fee3bf2371c4f.jpg",
-   "published": "2026-12-11T04:53:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "Kate Hudson honors mom Goldie Hawn’s legacy on “Laugh-In” at NBC100",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/kate-hudson-honors-mom-goldie-045246870.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/89be63e5c2a9ccd128082436a6f5d529592c24c1e31c334164d5a2111386cbc6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2Ff1cca949ff58cbd3942a9319c70f851e.jpg",
-   "published": "2026-12-11T04:52:46+00:00",
-   "trending": true,
-   "trend_term": "kate hudson",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Hayden Panettiere's Ex Milo Ventimiglia Breaks Silence on Her Shocking Death",
-   "url": "https://www.usmagazine.com/celebrity-news/news/hayden-panettieres-ex-milo-ventimiglia-reacts-to-her-death/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-75895492Hayden-Panettieres-Ex-Milo-Ventimiglia-Breaks-Silence-on-Her-Shocking-Death-1.jpg",
-   "published": "2026-12-11T04:52:18+00:00",
-   "trending": true,
-   "trend_term": "variety",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Prince Harry and Meghan Markle’s passports published online in apparent data breach",
-   "url": "https://news.meaww.com/prince-harry-and-meghan-markles-passports-published-online-in-apparent-data-breach",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-5/covers/1796962902652_7d13a7263694.jpg",
-   "published": "2026-12-11T04:50:22+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jon Bernthal's 112-Minute Action Thriller Is a Near-Perfect Watch From Start to Finish",
-   "url": "https://collider.com/jon-bernthal-netflix-thriller-the-unforgivable/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/jon-bernthal-the-unforgivable.jpg",
-   "published": "2026-12-11T04:48:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Oprah Winfrey Tearfully Explains Why She Never Had Children",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/oprah-winfrey-tearfully-explains-why-044327393.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/35aaa309a3fc9047664c4dc682bd0369db453aa3ca42069c266d86f188674965/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fdde3509a6b7334cad1fcc60a8aeb5265.jpg",
-   "published": "2026-12-11T04:43:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Justin Timberlake Calls ‘Cry Me a River’ Video About Britney Spears ‘Cheeky’: ‘I Felt Like Fighting Back’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-says-cry-river-043051023.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/8d5ece3bdda667f21a1803c1f551264c07467b51c5ac2eb905db6fb667363141/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F12f38936ad3707a3834d9e3a093de761.jpg",
-   "published": "2026-12-11T04:30:51+00:00",
-   "trending": true,
-   "trend_term": "documentary",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "'Elsbeth' Reveals [Spoiler]'s Replacement After Shocking Suspension",
-   "url": "https://www.usmagazine.com/entertainment/news/elsbeth-reveals-replacement-after-wagners-suspension/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/3258106_ELSB_04_0236b.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-11T03:59:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
    ]
   }
  ]
