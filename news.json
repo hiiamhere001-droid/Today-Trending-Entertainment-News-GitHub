@@ -1,15 +1,321 @@
 {
- "generated_at": "2026-12-13T23:56:57.183815+00:00",
+ "generated_at": "2026-12-14T01:28:03.244387+00:00",
  "date_us": "2026-12-13",
  "per_site": {
-  "usmagazine.com": 14,
+  "usmagazine.com": 16,
   "news.meaww.com": 1,
-  "profiles.yahoo.com": 6,
-  "yahoo.com": 19,
+  "profiles.yahoo.com": 8,
+  "yahoo.com": 18,
   "jang.com.pk": 6,
-  "collider.com": 0
+  "collider.com": 10
  },
  "items": [
+  {
+   "title": "One Year Later, Jake Reiner Sets The Record Straight About His Parents’ Death",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/one-later-jake-reiner-sets-012204625.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/3b2bffaea348edc61efda28b322d8bb7569d9f74065a065609a32aff83597250/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F7542736c838f907244a90fe68e005e1f.jpg",
+   "published": "2026-12-14T01:22:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Taylor Sheridan's 2-Part Historical Western Is a Masterpiece From Start to Finish",
+   "url": "https://collider.com/1923-taylor-sheridan-best-western-show/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/brandon-sklenar-1923.jpg",
+   "published": "2026-12-14T01:20:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Book of Mormon’ Broadway Crew Member Dies After Backstage Medical Emergency",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/book-mormon-broadway-crew-member-011518266.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/f466c93186837d0c437423d6e3af4a07d8b38e0adfdcf1afc5ddb9f61fabe4b1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2Fabd798372334b5a8e84c5caabfc14157.png",
+   "published": "2026-12-14T01:15:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Illness",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "HBO’s Latest ‘Game of Thrones’ Spin-Off Is Officially 2026's Most Popular Fantasy Series",
+   "url": "https://collider.com/george-r-r-martin-knight-of-seven-kingdoms-most-popular-fantasy-series-2026-imdb/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/06/game-of-thrones-george-rr-martin-social-featured-jpg.jpg",
+   "published": "2026-12-14T01:15:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/michael-palin-not-sure-truce-002846980.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/64d871534d0d35d8c115abf222728348a9f404264b24f1647ce1b15d1e27d962/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F3ce5dbea22fdb35e6dd452ffb5335416.jpg",
+   "published": "2026-12-14T01:07:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Matt Damon Nude Scene: Emily Blunt Asks If He'd Bare His Butt Again",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/matt-damon-nude-scene-emily-010640643.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/177b3286f92eac38f14d9696edb1c9b9ae7d1c7bb8042450507d490e6e48df3d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fab43628fc3fe638456c4891b06720128.jpg",
+   "published": "2026-12-14T01:06:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Quentin Tarantino Suggests There Are No ‘Real Men’ In Hollywood Today",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/quentin-tarantino-suggests-no-real-010230835.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/2315962a10ee0b9fac52cbc6942400b75471f01f95e9dd77c5d96f1379816b62/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_huffington_post_584%2Ff5685c2c22144087cc29bff4049f8e0a.jpg",
+   "published": "2026-12-14T01:02:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Greatest Thriller TV Performances of All Time, Ranked",
+   "url": "https://collider.com/best-thriller-tv-show-performances-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/bryan-cranston-in-breaking-bad.jpg",
+   "published": "2026-12-14T01:02:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Shawn Levy Reflects on “Night at the Museum” Turning 20, Says He Never Imagined Film Would Increase Museum Attendance (Exclusive)",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/shawn-levy-reflects-night-museum-010000024.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/fc089ebda4e8686575c36ea9eb2d463b3c0dd4460b50af5cedceb8ee6cc4e03b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F16e6a175e63cb2de979ff59c1df1fa56.jpg",
+   "published": "2026-12-14T01:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "John Travolta’s Gritty Thriller Officially Bombs Despite a ‘Yellowstone’ Co-Star",
+   "url": "https://collider.com/november-1963-john-travolta-jefferson-white-box-office/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/john-travolta.jpg",
+   "published": "2026-12-14T00:45:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Denis Villeneuve Says Feeling ‘So Free’ Directing ‘Dune’ Is Why He Wants to Make a James Bond Film: ‘My Job Is Just to Make a Great Bond Movie… I Adore This Idea’",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/denis-villeneuve-says-feeling-free-004008844.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/fa05add2c4ec6b80244500a46393f5090c7e61abf9a432555fb2cf8a81b3f423/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F0362f53a920a44caa1192a4c79e5b389.jpg",
+   "published": "2026-12-14T00:40:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Travis Barker, Sammy Hagar lead tributes to the late Deen Castronovo",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/travis-barker-sammy-hagar-lead-003013528.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/ef9e3dfe877e2aafcf54c259d0de6c8fd827e1f49abb200b54dcec6279a17f82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2Fbc1e68ad6deff9bcd5db831d143bb415.jpg_up.jpg",
+   "published": "2026-12-14T00:30:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "‘Dungeon Crawler Carl’ Conquers the Bestseller Charts Ahead of Live-Action Series",
+   "url": "https://collider.com/dungeon-crawler-carl-new-york-times-bestseller-peacock-series/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/samjad-94.jpg",
+   "published": "2026-12-14T00:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Donald And Melania Trump Reportedly ‘Eat Separately’ As First Lady’s ‘Perfect’ Tactic To Live In White House Is Exposed",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/donald-melania-trump-reportedly-eat-003000949.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/af30f2935a56d7878b72dce47271661f40c2650b258aa67acf37d0096ab86b72/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F4ad377731806b9902bc58282f1ae5026.jpg",
+   "published": "2026-12-14T00:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split",
+    "Wedding",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Tamera Mowry-Housley Recalls Online Attacks Over Interracial Marriage",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/tamera-mowry-housley-recalls-online-002214731.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e9a4b204eb70f73b77fba55a6ec1de82e84505eec59dfb7ccccdd46622656225/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fe330404c5bb31570709ce197dedb9e37.jpg_up.jpg",
+   "published": "2026-12-14T00:22:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Sexyy Red Accepts 49ers' Invitation to Sunday's Rams Game",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/sexyy-red-accepts-49ers-invitation-002148369.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/6cf3433fa2d2f44c22408bcc665b2b93823372ebb63c584f152ceb779bcb7e23/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Ff3928ec556561aa1e2e5fcd79db2e631.jpg",
+   "published": "2026-12-14T00:21:48+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "6 Unwatchable Comedy Movies That Were Once Considered Masterpieces",
+   "url": "https://collider.com/unwatchable-comedy-movies-once-masterpieces/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ace-ventura-pet-detective.jpg",
+   "published": "2026-12-14T00:21:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Dermot Mulroney happy to reunite with old 'Young Guns,' 'Family Stone' friends",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/dermot-mulroney-happy-reunite-old-001856350.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/c7f37eccc677a949df0463bc7afe065b553ece3a8e14aa94fe200df2be87dba4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2Fbd658420313903291df46be833eac9a2.jpg_up.jpg",
+   "published": "2026-12-14T00:18:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "‘Avengers: Doomsday’ Star Officially Joins Meryl Streep in New Netflix Series",
+   "url": "https://collider.com/ebon-moss-bachrach-netflix-adaptation-the-corrections/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/netflix-logo-tv.jpg",
+   "published": "2026-12-14T00:15:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jared Padalecki’s ‘Fire Country’ Spin-Off Is Officially in Trouble",
+   "url": "https://collider.com/jared-padalecki-fire-country-surfside-development-trouble/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/fire-country-jared-padalecki.jpg",
+   "published": "2026-12-14T00:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meghan Markle Urged To Use Anticipated Tell-All Book To ‘Rebuild’ Bridges Harry ‘Blew Up’ With Royal Family: ‘Peace Memoir’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-urged-anticipated-tell-000000180.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/846e8ba5fd32bd8b3f0d4ce2bba56a7e14201cb6fd8306e93abfff0687124d54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fc32c1d0b89150ca59adaf7e5ae6d2032.jpg",
+   "published": "2026-12-14T00:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "23 Years Later, ‘NCIS’ Still Owes One of Its Best Characters to a 3-Minute Problem",
+   "url": "https://collider.com/ncis-sean-murray-guest-star-series-regular-timothy-mcgee-cbs/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ncis-1.jpg",
+   "published": "2026-12-13T23:49:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Film Collector Says Studios Should Lose Rights to Movies They Refuse to Sell for Decades",
    "url": "https://www.yahoo.com/entertainment/movies/articles/film-collector-says-studios-lose-234504810.html",
@@ -600,10 +906,10 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/lioness-season-3.jpg",
    "published": "2026-12-13T21:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "taylor sheridan spy thriller netflix",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -680,19 +986,6 @@
    "mw": [
     "Death"
    ]
-  },
-  {
-   "title": "‘The Family Stone’ Sequel Wraps Production: “A Most Deeply Meaningful Experience”",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/family-stone-sequel-wraps-production-203217507.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/32681d521008aad6a185cbc8977307304c084890ead7ee39feaa7ba2b9bc2649/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fc0d551c194a92376bea991a246de36a9.png_up.jpg",
-   "published": "2026-12-13T20:32:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   },
   {
    "title": "Mariska Hargitay, 62, Reveals the Mantra Behind Her Broadway Debut and Emmy Hosting",
@@ -861,6 +1154,34 @@
    "mw": []
   },
   {
+   "title": "Erin Andrews' Coat Draws Carmela Soprano Comparisons During Chiefs Game",
+   "url": "https://www.usmagazine.com/stylish/news/erin-andrews-faux-fur-coat-at-game-draws-sopranos-comparison/",
+   "source": "usmagazine.com",
+   "category": "Fashion",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Erin-Andrews-IG.png",
+   "published": "2026-12-13T19:22:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Teddi Mellencamp Shares Intense Before-and-After Pics of Chemo Hair Growth",
+   "url": "https://www.usmagazine.com/celebrity-news/news/teddi-mellencamp-shares-pics-of-chemo-hair-growth-amid-cancer/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Teddi-Mellencamp-Shares-Intense-Before-and-After-Pics-of-Chemo-Hair-Growth.jpg",
+   "published": "2026-12-13T19:13:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
+   ]
+  },
+  {
    "title": "‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
    "url": "https://www.yahoo.com/entertainment/tv/articles/body-cast-confirms-t-t-190352587.html",
    "source": "yahoo.com",
@@ -934,10 +1255,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/20449b3726363af4401efd8ef4d7e2955711a6d1e0d8e45b6c5736a2874ad9ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Feb3b7d61b42fb67af159d0ed5821601f.jpg",
    "published": "2026-12-13T18:59:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "dj moore · covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2500,
    "mw": []
   },
   {
@@ -1010,6 +1333,23 @@
    "mw": []
   },
   {
+   "title": "'Family Stone' Sequel Wraps Production 1 Year After Diane Keaton's Death",
+   "url": "https://www.usmagazine.com/entertainment/news/family-stone-sequel-wraps-1-year-after-diane-keatons-death/",
+   "source": "usmagazine.com",
+   "category": "Movies",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Family-Stone-Sequel.jpg?w=1000&h=563&crop=1&quality=40&strip=all",
+   "published": "2026-12-13T18:44:31+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
    "title": "‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update",
    "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-bound-combined-183945769.html",
    "source": "yahoo.com",
@@ -1064,6 +1404,38 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Jimmy Fallon Shares His Candid Reaction to Justin Timberlake's 'Raw' Doc",
+   "url": "https://www.usmagazine.com/entertainment/news/jimmy-fallon-reacts-to-bff-justin-timberlakes-docuseries/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jimmy-Fallon-and-Justin-Timberlake-GettyImages-177696959.jpg?crop=0px%2C152px%2C1331px%2C753px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-13T18:09:38+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "Allison Holker Honors Stephen ‘tWitch’ Boss 4 Years After His Death: ‘Angel’",
+   "url": "https://www.usmagazine.com/celebrity-news/news/allison-holker-honors-stephen-twitch-boss-4-years-after-death/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1447050212-Allison-Holker-Pays-Tribute-to-tWitch.jpg?crop=0px%2C64px%2C1490px%2C842px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-13T18:06:53+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ]
   },
   {
    "title": "45 Years Later, William Shatner’s Most Beloved Star Trek Movie Returns to Theaters",
@@ -2622,19 +2994,6 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/2e8c1c4178beb1349ab08468a08701cc1530a06142525b010b721aa80a88166d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2Fe688e3cc4696a64046c8e89863444672.png",
    "published": "2026-12-13T08:38:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Michael Palin 'not sure truce is possible' over John Cleese and Eric Idle feud",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/michael-palin-not-sure-truce-002846980.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/64d871534d0d35d8c115abf222728348a9f404264b24f1647ce1b15d1e27d962/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F3ce5dbea22fdb35e6dd452ffb5335416.jpg",
-   "published": "2026-12-13T08:31:49+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -4754,7 +5113,7 @@
    "trending": true,
    "trend_term": "rob reiner",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -7266,10 +7625,12 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/43356ef3579548343d7d63ef129412953608c2b7b4d7d7c5cee34946602b0acf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Fba6b6f15d3f82a0a60878de7f0baaf14.jpg",
    "published": "2026-12-12T05:01:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "collider.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -7904,338 +8265,6 @@
    "category": "TV",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/08/sigourney-weaver-holds-an-orange-tabby-space-cat-while-standing-in-front-of-steampunk-equipment-from-the-movie-alien.jpg",
    "published": "2026-12-12T01:39:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Anthony Joshua Refuses to Meet Newborn Daughter Until After Tyson Fury Fight",
-   "url": "https://www.usmagazine.com/sports/news/anthony-joshua-wont-see-baby-until-after-tyson-fury-fight/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2252451825Anthony-Joshua-Refuses-to-Meet-Newborn-Daughter-Until-After-Tyson-Fury-Fight.jpg",
-   "published": "2026-12-12T01:21:10+00:00",
-   "trending": true,
-   "trend_term": "mike tyson",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Anthony Joshua Refuses to Meet Newborn Daughter Until After Tyson Fury Fight",
-   "url": "https://www.usmagazine.com/celebrity-news/news/anthony-joshua-wont-see-baby-until-after-tyson-fury-fight/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2252451825Anthony-Joshua-Refuses-to-Meet-Newborn-Daughter-Until-After-Tyson-Fury-Fight.jpg",
-   "published": "2026-12-12T01:21:10+00:00",
-   "trending": true,
-   "trend_term": "mike tyson · covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Jesse Eisenberg thought 'The Debut' was serious but audiences are laughing",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/jesse-eisenberg-thought-debut-serious-011553261.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/62946de3adab0afa81bb0966d16f96cc83ca52a5ebe15844ff4cd215c4644a83/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2Fab18aaf6249b978405eae66f9b74c5ef.jpg_up.jpg",
-   "published": "2026-12-12T01:15:53+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lena Dunham Steps Down as ‘10 Things I Hate About You’ Musical Writer as Carly Rae Jepsen Continues Broadway Project",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/lena-dunham-steps-down-10-011552280.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/448e7855c258dbfcad2b0b34a9dd32f74b4ce8737a6e21ca4131e09d19010daa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fa29e3d61996ab3f208465dcafed48d57.jpg",
-   "published": "2026-12-12T01:15:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Renate Reinsve on the challenge of playing a conservative Christian",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/renate-reinsve-challenge-playing-conservative-011527553.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/1e4488e61a69424c4cbb711c04c251377874c6d8224b1ffe7dc9ceb554cb19aa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2Fe5085af2f8a61f04f7d0c74dd536aef6.jpg_up.jpg",
-   "published": "2026-12-12T01:15:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Emmy Rossum Says Going to a Séance Helped Her Get Over Being the Second Choice for “Phantom of Opera” Lead",
-   "url": "https://www.yahoo.com/entertainment/articles/emmy-rossum-says-going-ance-010937679.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/d36611e333546c6c71c8e2059d2208b6a58221cfad611447aeb438781a3729ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fe7d14cf9e982e615a46199f4d67ba5ea.jpg",
-   "published": "2026-12-12T01:09:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Swift’s White Elephant Win Sparks Pregnancy Rumors At Chiefs Party",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/swift-white-elephant-win-sparks-010620597.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/dc893f6901edd7e39ddd8407d655188f10cafda61e4afa605e517ffcf63356e1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgameday_kansas_city_840%2F5cb9db1991822b4469b8c3876d330d0e.jpg",
-   "published": "2026-12-12T01:06:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "I Didn't Expect One Modern Family Actor To Have A Similar Story To Robert Downey Jr. And Marvel",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/didnt-expect-one-modern-family-010200119.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e132e7b974f9fb6fa3e31769222b511b477eb67e133d2d4036c48bc34cd8ffe1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2F3e7515d2f142570dbee0ca10623b3b85.jpg",
-   "published": "2026-12-12T01:02:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "How ‘Tender Loving Care’ Became Mike Leigh’s Cinematic Swan Song",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/tender-loving-care-became-mike-010120193.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/6e83449059c77c7a25a625aa4a03f6d6b74b04b34e3e5286e22c5a5dd8b2784e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F9a1778c59145243e7d78b6dad757a321.jpg",
-   "published": "2026-12-12T01:01:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "HBO’s Acclaimed British Crime Series Surges Back Into the U.S. Top 10",
-   "url": "https://collider.com/strike-the-running-grave-hbo-max-streaming-success-december-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/hbo.jpg",
-   "published": "2026-12-12T01:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Percy Jackson and the Olympians’ EPs Explain That Finale Post-Credits Scene",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/percy-jackson-olympians-eps-explain-010000606.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/484c5ecae1f1ee99b4e643a08cd580b2ec603b508f17f19074e0a5b4b6c167ef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F81c625e4771199e99472ed8c5f92bd40.jpg",
-   "published": "2026-12-12T01:00:00+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "collider.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Megan Fox Makes Her Skintight Little Black Dress Even Sexier With a Garter Belt and Thigh-High Stockings",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/megan-fox-makes-her-skintight-004929997.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/93e10278b5eb2b90c08c23fef2ac4500db1d6c07c65c2d2ae89ddbeaa803efc8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2Fbf55cd9abc626218967fda759e3f6296.jpg",
-   "published": "2026-12-12T00:49:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "HBO Max’s 5-Season Sci-Fi Thriller Is a Masterclass in Opening Strong",
-   "url": "https://collider.com/best-sci-thriller-series-orphan-black-pilot-episode-masterpiece/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/06/orphan-black-collapse-of-nature.jpg",
-   "published": "2026-12-12T00:47:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Aaron Carter’s 5-Year-Old Son Could Receive $518,167 From Wrongful Death Settlements",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/aaron-carter-5-old-son-004557198.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/68ff669194649ac97a0bac37da9350634863a645887f17ac59bb76f839e51797/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F9a95c3ddd8561708bc15849dbd66e1d9.jpg",
-   "published": "2026-12-12T00:45:57+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Wedding",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "3 Elite Prime Video Series to Binge This Weekend (Dec 12-13)",
-   "url": "https://collider.com/prime-video-shows-binge-december-12-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/fallout-season-3-ella-purnell-2.jpg",
-   "published": "2026-12-12T00:43:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Princess Beatrice and Princess Eugenie Make Rare Public Appearance at Kate Middleton’s Christmas Concert",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/princess-beatrice-princess-eugenie-rare-003724603.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/22db3485edf5a981633e17add5f59fb0a3ad4d864a7fd4717996a2e6fc1f2b65/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F637352f6cc9ccb6dc0a9935ba3d9e3e8.jpg",
-   "published": "2026-12-12T00:37:24+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "news.meaww.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Taylor Sheridan’s Newest ‘Yellowstone’ Spin-Off Is Officially America’s Biggest Television Offshoot of 2026",
-   "url": "https://collider.com/dutton-ranch-taylor-sheridan-yellowstone-google-trends-2026/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/dutton-ranch-natalie-alyn-lind.jpg",
-   "published": "2026-12-12T00:30:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Academy Members Get Ballots For First Oscar Vote Of The Year, Plus ‘I Play Irwin’ As P.J. Byrne Goes One On One With The Real ‘Rocky’ Producer – Notes On The Season",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/academy-members-ballots-first-oscar-003000835.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/eb5f8f454f52b49a52518c1c9522eddac838c96a6881e6388b7f9ad9fa5681a4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F885038910aedae5a7b42139f3ba331b1.jpg",
-   "published": "2026-12-12T00:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The Crucial Piece Of Advice Daniel Radcliffe Gave The New Harry Potter",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/crucial-piece-advice-daniel-radcliffe-003000719.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/ccc7acc42774a7b630f23db085d2e964f3df88fa99f71549fb0029c2e369ebab/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F6a497e784b0f708675bbe479add6f085.jpg",
-   "published": "2026-12-12T00:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "James Gray Officially Reveals His Batman Movie Pitch: “They’d Fire Me on Day 2\"",
-   "url": "https://collider.com/james-gray-batman-pitch-comments/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/the-batman-part-ii-robert-pattinson.jpg",
-   "published": "2026-12-12T00:15:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lance Bass Talks 'NSync Split, Taylor Swift at WAGS Holiday Party, Top Stories",
-   "url": "https://www.usmagazine.com/celebrity-news/news/lance-bass-addresses-nsync-split-and-more-top-us-stories/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Lance-Bass-Addresses-NSync-Split-Taylor-Swift-Wows-at-Chiefs-Wives-Holiday.jpg?crop=0px%2C37px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-12T00:14:40+00:00",
-   "trending": true,
-   "trend_term": "taylor swift",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "Mob Wives' Renee Graziano Checks Herself Into Rehab to ‘Stay on Course’",
-   "url": "https://www.usmagazine.com/celebrity-news/news/mob-wives-renee-graziano-checks-herself-into-rehab/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Renee-graziano-mob-wives.jpg",
-   "published": "2026-12-12T00:03:23+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "Alan Ritchson’s ‘Reacher’ Officially Loses Its Prime Video Crown to Jason Statham’s Action Thriller",
-   "url": "https://collider.com/jason-statham-shelter-overtakes-reacher-prime-video-streaming-success/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/reacher-bar.jpg",
-   "published": "2026-12-12T00:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Ariana Grande, Justin Timberlake and the Show Everyone Keeps Asking Me About",
-   "url": "https://www.usmagazine.com/entertainment/news/ariana-grande-justin-timberlake-and-more-to-watch/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Timberlake-Justin-Timberlake-Watch-With-Us.jpg",
-   "published": "2026-12-11T23:56:32+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
