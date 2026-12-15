@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-15T07:43:12.263252+00:00",
+ "generated_at": "2026-12-15T07:48:04.922720+00:00",
  "date_us": "2026-12-15",
  "per_site": {
   "usmagazine.com": 18,
@@ -10,6 +10,32 @@
   "collider.com": 8
  },
  "items": [
+  {
+   "title": "DMA’S Named Most-Played Artist on Australia’s Triple J in 2026",
+   "url": "https://www.yahoo.com/entertainment/music/articles/dma-named-most-played-artist-074231904.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/7726c1120c0cba417f0140f5b08915aa30de776e24f1262eaf124ec7d15626d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F7ff9c03f8fcbab3c550e18c653884e5c.jpg",
+   "published": "2026-12-15T07:42:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ex-Prince Andrew’s Controversy Is Testing Royal Family’s Trust — Expert",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ex-prince-andrew-controversy-testing-072551620.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/3fc101fadffd9151fd2d4d3f2a363c88a88dddd6b94035e981d45ade45a5ab91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F9823731831cc2bee92816b933b033b8c",
+   "published": "2026-12-15T07:25:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Trinity Tatum’s Lily Phellera Dress Goes Sheer Down Below for ‘Avengers: Doomsday’",
    "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/trinity-tatum-lily-phellera-dress-071913472.html",
@@ -2993,10 +3019,10 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/705857ed76001d727cf392e5781d1f3e28a90e3da59eab9c78e0a5c01a4867dd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F81b9207e8a4fcd4996dea39217733092.jpg_up.jpg",
    "published": "2026-12-14T14:35:27+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "rotten tomatoes",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -7762,21 +7788,6 @@
    "trend_score": 0,
    "mw": [
     "Sudden"
-   ]
-  },
-  {
-   "title": "Meghan Markle and Kate Middleton connected by unexpected move ahead of Christmas",
-   "url": "https://jang.com.pk/en/77648-meghan-markle-and-kate-middleton-connected-by-unexpected-move-ahead-of-christmas-news",
-   "source": "jang.com.pk",
-   "category": "Celebrity",
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-13/77648_125218_eng.jpg",
-   "published": "2026-12-13T12:45:11+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
    ]
   }
  ]
