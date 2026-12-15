@@ -1,15 +1,272 @@
 {
- "generated_at": "2026-12-15T09:57:18.147762+00:00",
+ "generated_at": "2026-12-15T11:36:06.042983+00:00",
  "date_us": "2026-12-15",
  "per_site": {
-  "usmagazine.com": 18,
+  "usmagazine.com": 17,
   "news.meaww.com": 3,
-  "profiles.yahoo.com": 10,
+  "profiles.yahoo.com": 9,
   "yahoo.com": 19,
-  "jang.com.pk": 6,
+  "jang.com.pk": 5,
   "collider.com": 8
  },
  "items": [
+  {
+   "title": "Queen Mary joins Princess Josephine for special Christmas concert in rare outing",
+   "url": "https://jang.com.pk/en/77743-queen-mary-joins-princess-josephine-for-special-christmas-concert-in-rare-outing-news",
+   "source": "jang.com.pk",
+   "category": "Music",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-15/77743_043109_eng.jpg",
+   "published": "2026-12-15T16:31:06+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Sam Rockwell’s New Spy Thriller Officially Loses 500 Theaters",
+   "url": "https://collider.com/john-malkovich-sam-rockwell-wild-horse-nine-box-office-theater-loss-december-2026/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/wild_horse_nine.jpg",
+   "published": "2026-12-15T11:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 15 Greatest 'Breaking Bad' Characters, Ranked",
+   "url": "https://collider.com/breaking-bad-best-characters-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/giancarlo-esposito-as-gus-fring-in-breaking-bad.jpg",
+   "published": "2026-12-15T11:27:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Karan Johar Plots Directing Return With an ‘Intense Love Story’: ‘Everything Else Is a Side Hobby’",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/karan-johar-plots-directing-return-112038027.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/7a33a5ef4f0cd3badddc663784f548b0b60654ff77919335288dfb4307be580a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F18f16c1126cb619f445a325e51459daf.jpg",
+   "published": "2026-12-15T11:20:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Don Johnson Turns 77! See the “Miami Vice” Actor’s Sweetest Family Photos with His 5 Kids",
+   "url": "https://www.yahoo.com/entertainment/articles/don-johnson-turns-77-see-111500557.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4dabbd3d526391e30472569352c51fc6443f29ff9eb3f18463f4a5ceb36d5842/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F3ec70ae0fac117ca9a3ca631b469a098.jpg",
+   "published": "2026-12-15T11:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Livvy Dunne Swaps Shorts With Micro Minidress for ‘Baywatch’ Premiere",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/livvy-dunne-swaps-shorts-micro-111403258.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/40d1674c8d3cb0463c9148e866c7a06b991daef9d1b421f316491ccf1f663ea1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F445a02b79c6dbeab8f918476d84eb0fb",
+   "published": "2026-12-15T11:14:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Heidi Klum and Daughter Lou Samuel, 17, Step Out in Contrasting Looks at “Avengers: Doomsday” Premiere",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-daughter-lou-samuel-111326424.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/389ad60e8d7f44469a7f77b29b4010886cc5f05544ff600ac834a8cd27c9ae54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fe760d9efbcfef89b9c79707c01bbf55d.jpg",
+   "published": "2026-12-15T11:13:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Forget ‘Summer I Turned Pretty,’ Prime Video’s Newest Romance Series Is Your Next Binge",
+   "url": "https://collider.com/sterling-point-prime-video-romance-summer-i-turned-pretty-successor/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/08/bonrad-1.jpg",
+   "published": "2026-12-15T11:08:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Anya Taylor-Joy’s Sheer Ashi Studio Gown Is Basically a Micro Minidress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anya-taylor-joy-sheer-ashi-110721051.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/e0b4d43a55e54d6e40e624182ba7eacf47f3a116b4ac9aab01b2c212b75bc6bf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F8b43581b93a8e5ad560606115c6ffabe.jpg",
+   "published": "2026-12-15T11:07:21+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Turkish Horror Franchise ‘Dabbe’ Returns After 12 Year Hiatus With Seventh Installment ‘Dabbe 7: El-Nazar’",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/turkish-horror-franchise-dabbe-returns-110503486.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/26d19c5dd2b05b6a2cc1f3265cc2653709224983c62bec3f7223a93f98ba2c86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fc1851fd787f7676d40468ae5fa3f371b.jpg",
+   "published": "2026-12-15T11:05:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Anya Taylor-Joy’s Sheer Ashi Studio Gown Is Basically a Micro Minidress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anya-taylor-joy-sheer-ashi-110122104.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/e70c956808710bc32dc3d60388d27ac1b1b8d3b0a519b37bd47c7519ac624f33/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2Fe324873e6682b4c0bbeebd209d64d114.jpg",
+   "published": "2026-12-15T11:01:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jenna Ortega’s New Movie Officially Removed From 490 Theaters in Just 1 Week",
+   "url": "https://collider.com/jenna-ortega-the-gallerist-removed-from-490-theaters-box-office/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/jenna-ortega-1.jpg",
+   "published": "2026-12-15T11:01:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Justin Timberlake Made ‘Things All About’ Him Before He ‘Turned’ His Marriage to Jessica Biel ‘Around’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-timberlake-made-things-him-110049224.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/8b5e4bf5ee06560e0c0fe7221222f5b1eedb69f230895d504d101f362e0bc83b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fin_touch_weekly_articles_766%2Fa586390f8dc37669e0c155a7d54a5426.jpg",
+   "published": "2026-12-15T11:00:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Don McLean’s Girlfriend Paris Dylan, 32, Will ‘Likely’ Get ‘Majority of His Money’ Following His Death",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/don-mclean-girlfriend-paris-dylan-110019811.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/eec7f584bdfe7fc69579a960b3023538c83030862f1cf61cd8a358f7d551f30f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnational_examiner_239%2F538f69bf930d1a8f63435337e8420c7a.jpg",
+   "published": "2026-12-15T11:00:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Wedding",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "12 Photos of the Kardashian-Jenners on Picturesque Winter Vacations Over the Years",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/12-photos-kardashian-jenners-picturesque-110000529.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/1bcbecfb5f5f26bdc5eb875d24526ebee30350ff26321bedde17dbd6e920b205/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F9b5755f431f2ec28adc8427e3e906476.jpg",
+   "published": "2026-12-15T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "One of Britain’s Biggest Crime Series Is Officially Ending",
+   "url": "https://collider.com/line-of-duty-season-7-ending/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/stephen-graham-line-of-duty.jpg",
+   "published": "2026-12-15T10:55:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "8 Most Underrated Avengers, Ranked",
+   "url": "https://collider.com/most-underrated-avengers-ranked/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-jeremy-renner.jpg",
+   "published": "2026-12-15T10:42:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Mark Harmon’s NCIS Future Officially Addressed by CBS Boss",
+   "url": "https://collider.com/mark-harmon-ncis-future-addressed-cbs-boss/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/3244749_ncor_s3_0302b2-1.jpg",
+   "published": "2026-12-15T10:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Greatest Crime TV Performances of All Time, Ranked",
+   "url": "https://collider.com/best-crime-tv-show-performances-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/sopranos-james-gandolfini-pilot.jpg",
+   "published": "2026-12-15T09:58:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "'Avengers: Doomsday' 1st reactions are in. How good is it?",
    "url": "https://www.yahoo.com/entertainment/movies/article/avengers-doomsday-1st-reactions-are-in-how-good-is-it-092121440.html",
@@ -536,6 +793,23 @@
    "mw": []
   },
   {
+   "title": "Chantal Danielle's BF Launches Fundraiser for Late OnlyFans Star's Daughter",
+   "url": "https://www.usmagazine.com/celebrity-news/news/chantal-danielles-bf-launches-fundraiser-for-her-daughter/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Chantal-Danielles-Boyfriend-Big-Keat-Launches-GoFundMe-to-Support-Late-OnlyFans-Stars-Daughter-e1797306665505.jpg?crop=0px%2C233px%2C893px%2C504px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-15T04:43:29+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
    "title": "Christina Aguilera Shares Rare Photo of Family Outing With 12-Year-Old Daughter Summer and Fiancé Matthew Rutler at Hockey Game",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/christina-aguilera-shares-rare-photo-044015050.html",
    "source": "yahoo.com",
@@ -586,7 +860,7 @@
    "trending": true,
    "trend_term": "nicola coughlan",
    "also": [],
-   "trend_score": 100,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -629,6 +903,21 @@
    "mw": [
     "Death"
    ]
+  },
+  {
+   "title": "‘The Voice’ Crowns a New Winner: Find Out Who Won Season 30",
+   "url": "https://www.usmagazine.com/entertainment/news/the-voice-crowns-a-new-winner-find-out-who-won-season-30/",
+   "source": "usmagazine.com",
+   "category": "TV",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/the-voice-season-30-judges.jpg?crop=0px%2C188px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-15T04:02:12+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
   },
   {
    "title": "Brad Paisley revives 2007 cricket prank as he sends Taylor Swift hilarious 37th birthday wish",
@@ -737,7 +1026,7 @@
    "trending": true,
    "trend_term": "iman vellani",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1414,12 +1703,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/What-Happened-to-JonBenet-Ramsey-Pageant-Queens-Murder-Is-Unsolved-30-Years-Later.jpg?crop=10px%2C0px%2C1980px%2C1119px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-14T22:35:24+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -1828,16 +2115,16 @@
    "mw": []
   },
   {
-   "title": "Grandmother Allegedly Fell Asleep Holding Baby Who Died of Fentanyl Poisoning",
-   "url": "https://www.usmagazine.com/crime-news/news/ohio-grandmother-found-guilty-in-baby-girls-fentanyl-death/",
-   "source": "usmagazine.com",
+   "title": "Grandmother Fell Asleep Holding Baby Girl Who Then Died of Fentanyl Poisoning: Prosecutor",
+   "url": "https://www.yahoo.com/news/us/articles/grandmother-fell-asleep-holding-baby-213038093.html",
+   "source": "profiles.yahoo.com",
    "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Taletha-Kropp-Mugshot.jpg?crop=0px%2C148px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "image": "https://s.yimg.com/lo/mysterio/api/3a317581f234b74c03b868366ee57feeb4d652cdc7dd7fdcf5eb6ac3eb5a71dc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F69ead49705e9ac4a637f227b22c8cbd6.jpg",
    "published": "2026-12-14T21:30:38+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "yahoo.com"
+    "usmagazine.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -7568,249 +7855,6 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/ren-e-zellweger-in-only-murders-in-the-building.jpg",
    "published": "2026-12-13T11:44:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Queen Camilla gives King Charles surprising new title ahead of his Netflix debut",
-   "url": "https://jang.com.pk/en/77666-queen-camilla-gives-king-charles-surprising-new-title-ahead-of-his-netflix-debut-news",
-   "source": "jang.com.pk",
-   "category": "Streaming",
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-13/77666_043030_eng.jpg",
-   "published": "2026-12-13T16:30:26+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The BBC Sets a ‘Sherlock’ Reunion With a Very Twisted Christmas Tale",
-   "url": "https://collider.com/sherlock-reunion-mark-gatiss-martin-freeman-charles-dickens-adaptation-bbc/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/sherlock-holmes-benedict-cumberbatch-dr-watson-martin-freeman-promotional-image-sherlock.jpg",
-   "published": "2026-12-13T11:30:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Netflix’s New Award-Winning Epic Is Breaking One of the Film Industry’s Unwritten Rules",
-   "url": "https://collider.com/la-bola-negra-directors-javier-calvo-javier-ambrossi-netflix-interview/",
-   "source": "collider.com",
-   "category": "Awards",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/guitarricadelafuente-standing-on-statue-in-la-bola-negra.jpg",
-   "published": "2026-12-13T11:10:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden",
-    "Big move"
-   ]
-  },
-  {
-   "title": "7 Sci-Fi Miniseries You Can Binge in One Sitting",
-   "url": "https://collider.com/sci-fi-miniseries-binge-one-sitting/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2021/12/mackenzie-davis-station-eleven.jpg",
-   "published": "2026-12-13T11:01:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'The Lincoln Lawyer' Creator's Hit Apple TV Legal Thriller Returns in 2027",
-   "url": "https://collider.com/presumed-innocent-season-2-apple-tv-release-date-february-2027/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/fiona-shaw-presumed-innocent.jpg",
-   "published": "2026-12-13T11:00:12+00:00",
-   "trending": true,
-   "trend_term": "presumed innocent",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Where Is JonBenét Ramsey’s Dad, John Ramsey, Now? Inside His Life 30 Years After His Daughter’s Murder",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/where-jonben-t-ramsey-dad-110000140.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/10d8eba5d2cabc84eb7e664f8a0aa76761cdaa284060aad85e761e924b8fac5a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F217a955aa69d8a5e8a932480f4e7c9d4.jpg",
-   "published": "2026-12-13T11:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "25 Corny But Humorous Dad Jokes To Lighten The Mood",
-   "url": "https://www.yahoo.com/entertainment/articles/25-corny-humorous-dad-jokes-110000691.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/01337cec0b6fc5d200209ea8969daed6d4d4598e8f97ba9f87c719f6d683747a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknow_your_meme_909%2F0feb3b04948b6d92d04a23bca11badcd.jpg",
-   "published": "2026-12-13T11:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Best Red Carpet Beauty Moments of 2026: Stars Over 40",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/best-red-carpet-beauty-moments-110000436.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/cf92097315404e934d0cdb9eea8cb5749b1522db37791f8cf345cd7e553a0200/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F821833856283057deb7b945133f8a85a.jpg",
-   "published": "2026-12-13T11:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Angelina Jolie Strikes a Pose at TIME100 Party in India, Plus Timothée Chalamet, Hailey Bieber and More",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/angelina-jolie-strikes-pose-time100-110000125.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/a08fb484ad938dfee9d2e280a80856293a05615aec0ad9d21fff1bcbe0154aec/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F5bc0b108eee162f5cae35cf9b5c71f9b.jpg_up.jpg",
-   "published": "2026-12-13T11:00:00+00:00",
-   "trending": true,
-   "trend_term": "angelina jolie",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Broadway stars say ‘divine intervention’ led to them making history in Tabernacle Choir Christmas concert",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/broadway-stars-divine-intervention-led-110000329.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/c9532bed8e47aa37fef9d98b8e1f4f543989acdb4f75622d3ef58421b32c6044/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeseret_news_992%2Ffa5aeb49397a490a03e591f6811c8d2c.jpg_up.jpg",
-   "published": "2026-12-13T11:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Male Celebrities Who Make Facial Hair Fashionable",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/male-celebrities-facial-hair-fashionable-105200725.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/071ed78e9fc15f3b00dcbb8e90e24d6a6095ddcb4e87fb2294add6a74262a5a7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffcce_216%2F27e6871d7cfb5612f382aa3fbb96b88e.jpg",
-   "published": "2026-12-13T10:52:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mia Goth’s Journey into Unforgettable Performances",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mia-goth-journey-unforgettable-performances-105000217.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/1ddfa33afeb6933098108afd45d2a289095bc65d263aec20a6ac874a5c37fd28/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffcce_216%2F506792ded498784c7ff2b161767d6e86.jpg",
-   "published": "2026-12-13T10:50:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The Unconventional Rise of Joe Keery",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/unconventional-rise-joe-keery-105000744.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/41ff75f39c89c58616aef36f5e814f102ffa0989fa185f6013d927cd9b35d5e4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffcce_216%2Fb0fef0ea616b2ca71ebf22d96ff2149d.jpg",
-   "published": "2026-12-13T10:50:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Off Campus’ Favorite Officially Trades Very R-Rated Romance for WWII Horror",
-   "url": "https://collider.com/off-campus-belmont-cameli-i-am-the-river-adaptation/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/tcdofca_zu030-1.jpg",
-   "published": "2026-12-13T10:40:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Russell Brand Warned Major Broadcasters May Never Touch Him Again Following His Prison Sentence",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/russell-brand-warned-major-broadcasters-103000554.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/ded7f02c03969772b1f2620f8b4c900fc242f1a6d9639de3589329f87e637a19/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F623bfa3ce2ba3c3780b777f82826785e.jpg",
-   "published": "2026-12-13T10:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Dick Van Dyke's great-granddaughter shares emotional message as star turns 101",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dick-van-dykes-great-granddaughter-101124167.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/00c52928b176301af7a5ded45f9a5739408abb52cc961b5da1cda784927ed96e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F1384163eb3780aa78980afe374742003.jpg",
-   "published": "2026-12-13T10:11:24+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Slayyyter Makes ‘SNL’ Debut With ‘Brand New Chanel$’ & ‘Crank’",
-   "url": "https://www.yahoo.com/entertainment/music/articles/slayyyter-makes-snl-debut-brand-100500760.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/60ba87d2e5996d74844b0363c2fc720a8a135f824af8f91e16186a1df8676840/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F382fc1741a2ea8b77777062442f33389.jpg",
-   "published": "2026-12-13T10:05:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Netflix’s Mind-Bending Sci-Fi Series Officially Returns After a 2-Year Wait",
-   "url": "https://collider.com/netflix-3-body-problem-season-2-release-date-january-2027/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/jess-hong-3-body-problem.jpg",
-   "published": "2026-12-13T10:00:12+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
