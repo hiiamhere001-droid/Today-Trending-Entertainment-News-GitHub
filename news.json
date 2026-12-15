@@ -1,15 +1,298 @@
 {
- "generated_at": "2026-12-15T17:21:40.533481+00:00",
+ "generated_at": "2026-12-15T19:17:51.613697+00:00",
  "date_us": "2026-12-15",
  "per_site": {
   "usmagazine.com": 14,
-  "news.meaww.com": 4,
-  "profiles.yahoo.com": 7,
+  "news.meaww.com": 3,
+  "profiles.yahoo.com": 8,
   "yahoo.com": 19,
-  "jang.com.pk": 5,
-  "collider.com": 10
+  "jang.com.pk": 7,
+  "collider.com": 9
  },
  "items": [
+  {
+   "title": "Prince Albert reflects on Chief Raoni's legacy in emotional tribute: 'His fight will not end'",
+   "url": "https://jang.com.pk/en/77760-prince-albert-reflects-on-chief-raonis-legacy-in-emotional-tribute-his-fight-will-not-end-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-16/77760_121701_eng.jpg",
+   "published": "2026-12-16T00:18:18+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "‘The Odyssey’ tops 2027 Oscars shortlists with 7 mentions; ‘Digger,’ ‘Dune,’ ‘La Bola Negra’ nab 5 each",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/2027-oscars-shortlists-announced-see-160000535.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/8597482f8c8409cb7244fa3a64649e2f6392fba669c3af98430b23a95b1d980a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgold_derby_993%2Ffb69d40fa512f4fd9be81bf47a9c570e.jpg",
+   "published": "2026-12-15T19:07:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "’Wheel of Fortune’s Maggie Sajak Reveals Secret About the Show’s Letter Board",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/wheel-fortune-maggie-sajak-reveals-190427416.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/ee02a37ed4daf55138cad73de8e58423c5ae4d3b61a318b59da043e9c44664ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Facf5f574b91c396b0cb6eefc67e49ff9.jpg",
+   "published": "2026-12-15T19:04:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Harry Reportedly ‘Dead’ to William After ‘Killing Off’ Any Chance of Reconciliation with ‘Absolutely Disgraceful’ Diana Death Comment",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/harry-reportedly-dead-william-killing-190410710.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/24d862763ee9bf5901a59f2e872bfbac963e858953073276d5fc753a20c804be/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstylecaster_935%2F1302412709d37d0b686a30d005ec70f3.jpg",
+   "published": "2026-12-15T19:04:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Oscars Shortlists Announced in 12 Categories: ‘The Odyssey’ and ‘La Bola Negra’ Dominate",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/oscars-shortlists-announced-12-categories-190335102.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/3ee5fe6b7cb246aa88089c6e924fc208009da1514e66bd2865ee78303926090a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F10703aaacb9e4a797603a4b03773422e.jpg_up.jpg",
+   "published": "2026-12-15T19:03:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "You Might’ve Missed the Boots Zendaya Wore With Her Brooklyn Museum-Sourced Iris van Herpen Look",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/might-ve-missed-boots-zendaya-190219088.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/a1b14701a1b2ee9a747818585b7f963eb40a07e417dfffdaaafe0c966854caf5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2F688101746cbc50b0af906758357d34e9.jpg",
+   "published": "2026-12-15T19:02:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "PHNX Content Advent Calendar",
+   "url": "https://www.yahoo.com/entertainment/articles/phnx-content-advent-calendar-195614063.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4e4ca5a23dc640b570bb965a74488440f32b456bb356c4bb969cb366cbd6ea59/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fallcity_network_phoenix_articles_275%2F38205df3cbc4a5ed5d7bcf3276618584.jpg",
+   "published": "2026-12-15T19:02:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jennifer Lawrence shuts down eye surgery rumors during PJ party with Kim Kardashian",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-lawrence-shuts-down-eye-190206231.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/cd1480c7467848d42a9d66afa35bfc71e3c2112b6d7e2381f80b5657a67f1ae2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Fc88055b856a294c7ed9e2b16f87f145e.png",
+   "published": "2026-12-15T19:02:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
+   ]
+  },
+  {
+   "title": "Channing Tatum Brings His 13-Year-Old Daughter Everly to ‘Avengers: Doomsday’ Premiere in Rare Red Carpet Appearance",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/channing-tatum-brings-13-old-190058361.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/50dced9424cc48bb2a063e9d7fae867c02a484e5ccca1c7c232bc79f6abd00f6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F6a37698cd512c265f7158fab50f8c050.jpg",
+   "published": "2026-12-15T19:00:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘The Price Is Right’ Boss Has $1 Million Plans for Future Live Episode",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/price-boss-1-million-plans-190040383.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/feaf2232daaf29c61effab0366c1b647560a20fee25d708ecaf61f045b3ba79d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fc215af1bfbb29128e76c7266186a6429.jpg",
+   "published": "2026-12-15T19:00:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Tiffani Thiessen Just Broke The Internet For Millennials With One Short Video",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/tiffani-thiessen-just-broke-internet-190036517.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4d526cd608e267f76ed85cbaee6076bf2c10a386068397fdd0ad99500c022ee6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2Fe945a74fba4c18a1072c00d9708a9ac7.jpg",
+   "published": "2026-12-15T19:00:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "James Marsden’s Kids Make a Rare Red Carpet Appearance at “Avengers: Doomsday” Premiere in Los Angeles",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/james-marsden-kids-rare-red-190020309.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/e17cefcdeed6ea77c1be70d6418b09369afa4e69875877c890cba8f1f34c0357/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Ffb1f74eaadf8dae406046b1335d84e54.jpg",
+   "published": "2026-12-15T19:00:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Supernatural’ Meets ‘Constantine’ in First Look at New 5-Part Comic",
+   "url": "https://collider.com/corduroy-road-1-preview-ahoy-comics/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/corduroy-road.jpg",
+   "published": "2026-12-15T19:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Winston Duke Teases M'Baku's Secret Weapon in 'Avengers: Doomsday'",
+   "url": "https://collider.com/avengers-doomsday-x-men-winston-duke-rebecca-romijn-kathryn-newton/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-winston-duke-letitia-wright.jpg",
+   "published": "2026-12-15T19:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Thor or Hulk? We Officially Rank the 12 Strongest Avengers in the MCU",
+   "url": "https://collider.com/mcu-strongest-avengers-ranked/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/thor-ragnarok-hulk-mark-ruffalo-1.jpeg",
+   "published": "2026-12-15T18:53:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Avengers: Doomsday’ Officially Earns Its First Wave of Praise From Early Viewers",
+   "url": "https://collider.com/avengers-doomsday-first-reactions/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-robert-downey-jr.jpg",
+   "published": "2026-12-15T18:45:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Emma Stone’s New Rom-Com Officially Removed From 2027 Release Date",
+   "url": "https://collider.com/emma-stone-the-catch-removed-from-universal-release-schedule-2027/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/emma-stone.jpg",
+   "published": "2026-12-15T18:40:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Battlestar Galactica’s Brilliant Sci-Fi Prequel Officially Finds Another Streaming Home",
+   "url": "https://collider.com/caprica-battlestar-galactica-prequel-paramount-plus-streaming/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/bsg.jpg",
+   "published": "2026-12-15T18:39:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Nearly 50 Years Later, Ridley Scott’s Alien Is Heading in a Completely New Direction",
+   "url": "https://collider.com/new-alien-movie-sebastien-vanicek/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/ridley-scott.jpg",
+   "published": "2026-12-15T18:24:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Gerard Butler’s ‘How to Train Your Dragon 2’ Officially Changes Release Date",
+   "url": "https://collider.com/how-to-train-your-dragon-2-release-date-change-may-21-2027/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/how-to-train-your-dragon-gerard-butler.jpg",
+   "published": "2026-12-15T18:20:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Timberlake’ director says ‘you ain’t seen nothing yet’ about the rest of polarizing 4-part documentary",
+   "url": "https://www.yahoo.com/entertainment/tv/article/timberlake-director-says-you-aint-seen-nothing-yet-about-the-rest-of-polarizing-4-part-documentary-180226939.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/755e8f9da062c3b4408f7257bdb23864bd2fee5b92a71667137ade13c5dd3f89/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff64ac8ae-b7cb-41c1-bfd9-3385836c50f6",
+   "published": "2026-12-15T18:02:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "The 15 Best SNL Characters in the History of Saturday Night Live",
    "url": "https://www.yahoo.com/entertainment/tv/articles/15-best-snl-characters-saturday-083700219.html",
@@ -48,7 +331,7 @@
    "trending": true,
    "trend_term": "heidi klum avengers doomsday premiere",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -201,6 +484,19 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Robert-Downey-Jr-and-Pedro-Pascal-Avengers-Doomsday-World-Premiere-Hot-Pics.jpg?crop=0px%2C29px%2C1406px%2C795px&resize=800%2C450&quality=40&strip=all",
    "published": "2026-12-15T16:15:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Keke Palmer to Host 2027 Actor Awards Presented by SAG-AFTRA",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/keke-palmer-host-2027-actor-160252779.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/c8c6074d2f5872f3eb96be36d15259918f348e7761e65ee65a1ba16383844b40/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2Fd4989d0333c2009a5ca836adc8003d97.jpg",
+   "published": "2026-12-15T16:02:52+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -505,6 +801,23 @@
    "mw": []
   },
   {
+   "title": "Rob Lowe Breaks Silence After Niece Fiona's Death at 13",
+   "url": "https://www.usmagazine.com/celebrity-news/news/rob-lowe-breaks-silence-on-death-of-chad-lowes-daughter/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/09/Rob-Lowe-GettyImages-2258157195.jpg?crop=459px%2C92px%2C1137px%2C642px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-15T13:13:23+00:00",
+   "trending": true,
+   "trend_term": "chad lowe · covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2500,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
    "title": "Prime Video's 2-Part 'Reacher' Replacement Series Is Officially Back on Streaming Charts",
    "url": "https://collider.com/the-terminal-list-season-2-streaming-charts-prime-video-december-2026/",
    "source": "collider.com",
@@ -734,6 +1047,19 @@
    ]
   },
   {
+   "title": "Chase Chrisley Shares 1st Glimpse of Newborn Baby With Wife Sarah",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/chase-chrisley-shares-1st-photos-of-newborn-baby/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Chase-Chrisley-Shares-Photo-With-Wife-and-Baby.jpg",
+   "published": "2026-12-15T12:42:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "8 Elite Romance Shows You Can Stream on HBO Max",
    "url": "https://collider.com/romance-shows-hbo-max/",
    "source": "collider.com",
@@ -790,6 +1116,24 @@
    ]
   },
   {
+   "title": "Busy Philipps Explains Why She Hasn't Legally Divorced Marc Silverstein",
+   "url": "https://www.usmagazine.com/celebrity-news/news/busy-philipps-explains-why-she-hasnt-divorced-marc-silverstein/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1127228066-Busy-Philipps-Explains-Why-She-Is-Not-Legally-Divorced-Marc-Silverstein.jpg?crop=39px%2C61px%2C1220px%2C688px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2026-12-15T11:24:34+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Split",
+    "Wedding"
+   ]
+  },
+  {
    "title": "Karan Johar Plots Directing Return With an ‘Intense Love Story’: ‘Everything Else Is a Side Hobby’",
    "url": "https://www.yahoo.com/entertainment/movies/articles/karan-johar-plots-directing-return-112038027.html",
    "source": "yahoo.com",
@@ -801,6 +1145,23 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Which TV Shows Had the Most Shocking Recastings in 2026?",
+   "url": "https://www.usmagazine.com/entertainment/news/tv-shows-that-recast-in-2026-testaments-boston-blue-and-ted-lasso/",
+   "source": "usmagazine.com",
+   "category": "TV",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/08/tedlassorecast.jpg",
+   "published": "2026-12-15T11:16:32+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ]
   },
   {
    "title": "Don Johnson Turns 77! See the “Miami Vice” Actor’s Sweetest Family Photos with His 5 Kids",
@@ -838,7 +1199,7 @@
    "trending": true,
    "trend_term": "heidi klum avengers doomsday premiere",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1002,7 +1363,7 @@
    "trending": true,
    "trend_term": "ncis cbs mark harmon news",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2348,10 +2709,10 @@
    "category": "Streaming",
    "image": "https://s.yimg.com/lo/mysterio/api/c346038848542a8552a8a096fd016bbf162972ad2b2aec5c831c7b2cd0616a03/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F1afaa7e49247b15d728e2c2127e6ef04.jpg",
    "published": "2026-12-14T23:00:00+00:00",
-   "trending": true,
-   "trend_term": "television show",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -3140,11 +3501,12 @@
    "image": "https://s.yimg.com/lo/mysterio/api/404a2eb6c4a5bf8ed3d9397bb89d4aed910f93d4cba7bc5a2b8798f9f747f5cf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fsheknows_79%2F9847fd8ae85ed1627ff1c6b9c4a785ab.jpg",
    "published": "2026-12-14T20:06:24+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "jang.com.pk",
     "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -3232,10 +3594,12 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/c50aec203085d92a0b25e116051628bf6e88803c6af21bb98b976151d4eb7b66/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F0840b5560cea133794b4129910331830.jpg",
    "published": "2026-12-14T20:00:16+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "collider.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -7107,491 +7471,6 @@
    "category": "Fashion",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Erin-Andrews-IG.png",
    "published": "2026-12-13T19:22:30+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Teddi Mellencamp Shares Intense Before-and-After Pics of Chemo Hair Growth",
-   "url": "https://www.usmagazine.com/celebrity-news/news/teddi-mellencamp-shares-pics-of-chemo-hair-growth-amid-cancer/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Teddi-Mellencamp-Shares-Intense-Before-and-After-Pics-of-Chemo-Hair-Growth.jpg",
-   "published": "2026-12-13T19:13:55+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "Rumer Willis Opens Up About the Holidays With Family Amid Dad Bruce Willis’ Diagnosis",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/rumer-willis-opens-holidays-family-191334086.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/ec73f55815c83aace262d9eb39b1548668d9b687df2dc9377e61fc16c7b287d1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F43f16a37df7fd661cfab3b50013d9262.jpg",
-   "published": "2026-12-13T19:13:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "‘The Body’ Cast Confirms t.A.T.u. Song Was Changed Because Of ‘Heated Rivalry’: “We Were Still In The Heat Of Filming”",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/body-cast-confirms-t-t-190352587.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/70eab514fda23cc195557ef082eb9e952d1cc9b65c714c39e9aab5e0055d04d8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F7fc01773d9aa247e0c9dd3b6be331eaa.jpg",
-   "published": "2026-12-13T19:03:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "22 Wildly Jarring Celebrity Nicknames You Never Knew About",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/22-wildly-jarring-celebrity-nicknames-190042674.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/40abf639b4f1e2768bc0af95362923b4936dc8809c9d1f1154f0dfb4ab80d76c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2Fada32d58e31707b59edc7d9e85b4bfc3.jpg",
-   "published": "2026-12-13T19:00:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Johnny Depp’s New Fantasy Hit Officially Defeats His Sci-Fi Classic",
-   "url": "https://collider.com/johnny-depp-ebenezer-overtakes-edward-scissorhands-box-office-removed-from-800-theaters/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/ebenezer-johnny-depp-andrea-riseborough.jpg",
-   "published": "2026-12-13T19:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Ice-T Reveals the Nickname He Gave Costar Mariska Hargitay During Their Early “Law & Order: SVU” Days",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ice-t-reveals-nickname-gave-190000915.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/395175a030c344ffd9cd8f79d9152422e91df89a5515383be54caaa4e7f76ef8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fe0d60aff3342c5cc6acb1a32666eeb1e.jpg",
-   "published": "2026-12-13T19:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Brock Bowers’ fiancée Cameron Newell pens heartfelt birthday note with candid photos",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/brock-bowers-fianc-e-cameron-185938218.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/bef9c4a07b054a1228ce0f86e6caf3bb3eb3619b55874a2b409d47f762c4ebbc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2F4260299bc9beeef9cc6ada1fc3b302cd.jpg",
-   "published": "2026-12-13T18:59:38+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "JonBenét Ramsey’s Family Says No One ‘Ever Contacted Us’ About Netflix Series: ‘When We Asked to See It First, Netflix Said No’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jonben-t-ramsey-family-says-185919681.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "image": "https://s.yimg.com/lo/mysterio/api/f432ef246de7318bb42f3b4d6d121f487c7e5b3c15d4c6168704fa2aacfccccc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fc5e02d98c0240e3eb7ff65c2ecc085be.jpg",
-   "published": "2026-12-13T18:59:19+00:00",
-   "trending": true,
-   "trend_term": "who killed jonbenet · covered by 2 sites",
-   "also": [
-    "collider.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Rumer Willis Recalls Dad Bruce and Mom Demi Moore Hiring a Santa. Now She Wants to Do the Same for Her Daughter (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/rumer-willis-recalls-dad-bruce-185900602.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/20449b3726363af4401efd8ef4d7e2955711a6d1e0d8e45b6c5736a2874ad9ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Feb3b7d61b42fb67af159d0ed5821601f.jpg",
-   "published": "2026-12-13T18:59:00+00:00",
-   "trending": true,
-   "trend_term": "dj moore · covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Apple TV's 2-Season Sci-Fi Thriller Is the Perfect Holiday Escape",
-   "url": "https://collider.com/severance-apple-tv-sci-fi-thriller-perfect-holiday-escape/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/severance.jpg",
-   "published": "2026-12-13T18:58:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Sarah Michelle Gellar Shares ‘Proof’ of Freddie Prinze Jr. Date Night",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/sarah-michelle-gellar-shares-proof-185431501.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/dbc71b0403c3b9df9f11845c1ddf77e02872feeb50a3e956b71b3e1bdb014e88/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fbe9e78b94ffc2a4536bdcbb8028c0504.jpg",
-   "published": "2026-12-13T18:54:31+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Robert Pattinson’s James Bond Casting Is a ‘Real Win for the Ladies’ Because ‘He’s the Least Misogynistic Man I Could Imagine,’ Says Christina Ricci",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/robert-pattinson-james-bond-casting-184917762.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/c64a807d78c68ef89f277a591e7a0d1e9809daa977c70a857a9854b13ac17656/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F6f14c21b2e056a472f06f4f6ba9d0aa9.jpg_up.jpg",
-   "published": "2026-12-13T18:49:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Girl stops 80s game show host in his tracks after uncomfortable interactions with other kids",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/girl-stops-80s-game-show-184626531.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/f7c2345ef080a0ea4cd78667c91d2cdcc77cf6935d21e5249952bd15ee056942/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2F89be907c0f16b9eea6525d2182f1efb1.jpg_up.jpg",
-   "published": "2026-12-13T18:46:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Gwyneth Paltrow Feels ‘Lucky’ to Have Robert Downey Jr. as Her Friend, Says They ‘Tease’ Each Other ‘All the Time’ (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gwyneth-paltrow-feels-lucky-robert-184500265.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/7da3ae8c2e63c861c1e1a108b053d041528f10351ef4131bcf30233bc3e29331/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F661b907d542adbcc3451081e8f2ea7d8.jpg",
-   "published": "2026-12-13T18:45:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'Family Stone' Sequel Wraps Production 1 Year After Diane Keaton's Death",
-   "url": "https://www.usmagazine.com/entertainment/news/family-stone-sequel-wraps-1-year-after-diane-keatons-death/",
-   "source": "usmagazine.com",
-   "category": "Movies",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Family-Stone-Sequel.jpg?w=1000&h=563&crop=1&quality=40&strip=all",
-   "published": "2026-12-13T18:44:31+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "‘Doomsday’ & ‘Dune 3’ Bound For Combined $1B+ WW Opening Weekend; ‘Hunger Games’ At $554M+ Cume – Global Box Office Update",
-   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/doomsday-dune-3-bound-combined-183945769.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/ecfcad7de4b9f0ac3a0ec20fb8cbbc2ada8d612254cc35ce5db54967a1e0a928/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F79a4f0daeffa54ed809f18e273d7514d.jpg",
-   "published": "2026-12-13T18:39:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Journey drummer Deen Castronovo announced departure from famed band just 3 days before death",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/journey-drummer-deen-castronovo-announced-183940660.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/4e7eab83df3688afa83a888476b3b14eae944b3ce4aadfca0fa10237c14d0176/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F2d4789ea917c9164bfee474cf9c5c363.jpg",
-   "published": "2026-12-13T18:39:40+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Prince Harry Rejects Princess Diana Assassination Theory",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-rejects-princess-diana-183556648.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/a495846b5e61dd8c9e59f3eea076d6176c4f308c2869ab4a7cdc7e43545ef4d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F77b922f160ac205f4a493fafe73a091a.jpg",
-   "published": "2026-12-13T18:35:56+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Accident"
-   ]
-  },
-  {
-   "title": "Dick Van Dyke turns 101. Here's what he has said about how he made it this far",
-   "url": "https://www.yahoo.com/entertainment/celebrity/article/dick-van-dyke-101st-birthday-longevity-182619191.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/60ea9b5162129ccf8a469368f3523b7cc3ee491a0ea3a9adda7ed90ebd009191/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2F1bd92e0b-3161-4c09-b4d6-428ce66505e0",
-   "published": "2026-12-13T18:34:54+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jimmy Fallon Shares His Candid Reaction to Justin Timberlake's 'Raw' Doc",
-   "url": "https://www.usmagazine.com/entertainment/news/jimmy-fallon-reacts-to-bff-justin-timberlakes-docuseries/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jimmy-Fallon-and-Justin-Timberlake-GettyImages-177696959.jpg?crop=0px%2C152px%2C1331px%2C753px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-13T18:09:38+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Allison Holker Honors Stephen ‘tWitch’ Boss 4 Years After His Death: ‘Angel’",
-   "url": "https://www.usmagazine.com/celebrity-news/news/allison-holker-honors-stephen-twitch-boss-4-years-after-death/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1447050212-Allison-Holker-Pays-Tribute-to-tWitch.jpg?crop=0px%2C64px%2C1490px%2C842px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-13T18:06:53+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "45 Years Later, William Shatner’s Most Beloved Star Trek Movie Returns to Theaters",
-   "url": "https://collider.com/star-trek-2-wrath-of-khan-directors-cut-theatrical-release-2027/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/kirk-star-trek-vi-the-undiscovered-country.jpg",
-   "published": "2026-12-13T18:01:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Journey drummer Deen Castronovo dies at 62 after exiting band",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/journey-drummer-deen-castronovo-dies-175045359.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/0f53285369e0fee9afaa8edb28d9868f532f516f73c9cb4606941b13fc671ec2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Faaff38ec265f0991ed7988cf4e78a8e0.jpg",
-   "published": "2026-12-13T17:50:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Alexandra Daddario Gets Into the Christmas Spirit in Valentino Red Velvet Mules at Moët & Chandon Icon of Celebration in New York",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/alexandra-daddario-gets-christmas-spirit-174905836.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/3dead48ace6e28e9fc0632d7b1812561bbda6f3e6702564cd3de171bc59fe202/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2Fc830bee1cad88802837bce799d386730.jpg",
-   "published": "2026-12-13T17:49:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kai Cenat Faces Criticism After Telling the ‘Avengers’ Cast to ‘Shut Up’",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/kai-cenat-faces-criticism-telling-174537207.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/7b2ae18c0c98cb2db9196245aaef61c2bb14fd1b48fe17efe2c957c91aaf486e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F3599affd886f40ecee96ca98907a38bc.jpg",
-   "published": "2026-12-13T17:45:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'Six Million Dollar Man' star Lee Majors dies",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/six-million-dollar-man-star-164920052.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/f5be037961738a28306b9d057bf27db53d704dbab5505ff5bc8bdb70d03e4fa1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fafp.com%2F77056a1f535ea7c10d9e83bd212dbf95.jpg_up.jpg",
-   "published": "2026-12-13T17:45:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Deen Castronovo, Longtime Journey Drummer, Dies at 62",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/deen-castronovo-longtime-journey-drummer-174227497.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/daca9f606cb1f045cd8659bb85c6616be982ce96de1fcc1764a1d7a83821795a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F6c5fdd1e585fffc1a8661cfd14eda443.png",
-   "published": "2026-12-13T17:42:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "TV actor Lee Majors dies aged 87",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/television-actor-lee-majors-dies-160737215.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/8c938503a26010859585c9c678c6fac0c729588fa9be013d94e8cbeafe74c15f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F273938ea710db92775e642b60cf0fc5b.jpg_up.jpg",
-   "published": "2026-12-13T17:41:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Deen Castronovo, Longtime Journey Drummer, Dies At 62",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/deen-castronovo-longtime-journey-drummer-174024350.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/dfa3786b8f33698caa64ed29b6423c611b6451096a5add0c272442c035f7dcc6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fa57a3c5cffaf103702a0a01ecf98ba48.jpg_up.jpg",
-   "published": "2026-12-13T17:40:24+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Lindsay Lohan Denies Calling Out Nicky Hilton Amid Lobster Salad Backlash",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/lindsay-lohan-denies-calling-nicky-173907722.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/829fc84cd274f7dfa7dff2ebf20113bb61b6e6de96f6377ecd0c2a1238c05687/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fin_touch_weekly_articles_766%2F2fb6b68922bdc8ff5b4a292d871fcc19.jpg",
-   "published": "2026-12-13T17:39:07+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lindsay Lohan Addresses Eyebrow-Raising Lobster Dinner Vlog Amid Nicky Hilton’s Salad Drama",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/lindsay-lohan-addresses-eyebrow-raising-173444476.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/bfc25a0e58994912314a43ae88bbe435d9497390f6526b3440f4e8f94c0a8be6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fbd7a27a698b000a297bc5dad7c747bf5.png",
-   "published": "2026-12-13T17:34:44+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "All About the Late Lee Majors’ 4 Children, Lee II, Nikki, Dane and Trey",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/lee-majors-4-children-lee-173443082.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/a24042dba507e294ccc440cf05ef9f2eab17b1f6d3348b012406699326f40a76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fa29ff64102ee9da66b7c833a6819b6f2.jpg",
-   "published": "2026-12-13T17:34:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lee Majors Found ‘Unconditional Love’ in 24-Year Marriage with Wife Faith Before His Death at 87 (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/lee-majors-found-unconditional-love-173200142.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/70a85266812d9779cafcea0ae14c24ea3dd900997b5509a90f4c5b4083edf837/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F0d1150b002b0a00b3f08fcf0fb868ee2.jpg",
-   "published": "2026-12-13T17:32:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Paramount’s 2-Part Crime Masterpiece Officially Loses Top Streaming Spot",
-   "url": "https://collider.com/dexter-resurrection-season-2-pulled-from-paramount-plus-top-10/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dexter-resurrection-season-2-michael-c-hall.jpg",
-   "published": "2026-12-13T17:30:12+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
