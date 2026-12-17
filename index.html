@@ -18,8 +18,12 @@ button{font:inherit;cursor:pointer}
 .chip.on{background:var(--accent2);border-color:var(--accent2);color:#fff}
 .chip.cat.on{background:var(--accent);border-color:var(--accent)}
 .sep{color:var(--muted)}
-.wrap{display:grid;grid-template-columns:minmax(0,1fr) 370px;gap:22px;padding:18px 24px;max-width:1500px;margin:auto}
-@media(max-width:980px){.wrap{grid-template-columns:1fr}aside{order:-1}}
+.wrap{display:grid;grid-template-columns:130px minmax(0,1fr) 370px;gap:22px;padding:18px 24px}
+.side{position:sticky;top:calc(var(--hh,84px) + 12px);align-self:start;display:flex;flex-direction:column;gap:10px}
+.mainbtn{width:100%;padding:12px 14px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--text);font-weight:700;font-size:15px;text-align:left}
+.mainbtn:hover{border-color:var(--accent2)}
+.mainbtn.on{background:var(--accent2);border-color:var(--accent2);color:#fff}
+.mainbtn.work.on{background:#f59f00;border-color:#f59f00;color:#1b1b1f}
 h2{margin:0 0 12px;font-size:16px;display:flex;align-items:center;gap:8px}
 .count{font-size:12px;font-weight:500;color:var(--muted)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(230px,1fr));gap:14px}
@@ -85,6 +89,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 .chip.work.on{background:#f59f00;border-color:#f59f00;color:#1b1b1f}
 .kwbtn{margin-right:8px;background:var(--accent2)!important}
 .sup{padding:6px 10px 8px;margin-bottom:4px;border-bottom:1px solid var(--line);color:var(--muted);font-size:12px}
+@media(max-width:980px){.wrap{grid-template-columns:minmax(0,1fr)}aside{order:-1}.side{order:-2;position:static;flex-direction:row}.mainbtn{text-align:center}}
 </style></head><body>
 <header>
   <div class="top">
@@ -97,6 +102,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
   <div class="row" id="filters"></div>
 </header>
 <div class="wrap">
+  <nav class="side" id="mainbtns" aria-label="Main views"></nav>
   <main>
     <h2><button class="btn kwbtn" id="kwbtn" hidden>🔑 Keyword <b id="kwn">0</b></button>Last 24 hours <span class="count" id="n24"></span></h2>
     <div class="grid" id="grid"></div>
@@ -145,7 +151,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 </div></div>
 <script>
 var FRESH_HOURS=3;
-var DATA=null,src="All",cat="All",mwCat="All";
+var DATA=null,src="All",mode="All",cat="All",mwCat="All";
 var MWCATS=["Death","Split","Wedding","Illness","Accident","Sudden"];
 function $(i){return document.getElementById(i)}
 var DONE={},IDX={},STORE_OK=true,pressing=false;
@@ -214,7 +220,7 @@ async function ghPutKw(L,repo,token){
 function nk(t){return String(t||"").toLowerCase().replace(/[^a-z0-9]+/g," ").trim()}
 function kwMatch(i){var L=readKw();if(!L.length)return false;var p="";try{p=decodeURIComponent(new URL(i.url).pathname)}catch(e){}
   var t=" "+nk(i.title+" "+p)+" ";return L.some(function(k){var n=nk(k);return n&&t.indexOf(" "+n+" ")>=0})}
-function pass(i){return !isDone(i)&&(src==="All"||i.source===src)&&(cat==="All"||(cat==="Work"?kwMatch(i):i.category===cat))&&(mwCat==="All"||hasMW(i,mwCat))}
+function pass(i){return !isDone(i)&&(src==="All"||i.source===src)&&(mode==="All"||kwMatch(i))&&(cat==="All"||i.category===cat)&&(mwCat==="All"||hasMW(i,mwCat))}
 function hasMW(i,c){return !!(i.mw&&i.mw.indexOf(c)>=0)}
 function isMW(i){return !!(i.mw&&i.mw.length)}
 function statRender(){var s=$("stat");s.textContent="";
@@ -228,18 +234,26 @@ document.addEventListener("click",function(){$("stat").hidden=true});
 document.addEventListener("keydown",function(e){if(e.key==="Escape")$("stat").hidden=true});
 function setHH(){document.documentElement.style.setProperty("--hh",document.querySelector("header").offsetHeight+"px")}
 window.addEventListener("resize",setHH);
+function mainRender(){
+  var box=$("mainbtns");box.textContent="";
+  var wn=DATA.items.filter(function(i){return !isDone(i)&&kwMatch(i)}).length;
+  [["All","All"],["Work","Work ("+wn+")"]].forEach(function(m){
+    var b=document.createElement("button");b.className="mainbtn"+(m[0]==="Work"?" work":"")+(mode===m[0]?" on":"");
+    b.textContent=m[1];b.setAttribute("aria-pressed",mode===m[0]);
+    b.onclick=function(){mode=m[0];cat="All";mwCat="All";render()};
+    box.appendChild(b)})}
 function render(){
   var f=$("filters");f.textContent="";
   f.appendChild(dropdown());
   var sp=document.createElement("span");sp.className="sep";sp.textContent="|";f.appendChild(sp);
-  ["All","Work","Celebrity","Music","Movies","TV","Streaming","Awards","Fashion"].forEach(function(c){
-    var lb=c;if(c==="Work"){var wn=DATA.items.filter(function(i){return !isDone(i)&&kwMatch(i)}).length;lb="Work ("+wn+")"}
-    f.appendChild(chip(lb,c==="Work"?"cat work":"cat",c===cat,function(){cat=c;render()}))});
+  ["Celebrity","Music","Movies","TV","Streaming","Awards","Fashion"].forEach(function(c){
+    f.appendChild(chip(c,"cat",c===cat,function(){cat=(cat===c?"All":c);render()}))});
   var sp2=document.createElement("span");sp2.className="sep";sp2.textContent="|";f.appendChild(sp2);
   MWCATS.forEach(function(c){
-    var n=DATA.items.filter(function(i){return !isDone(i)&&hasMW(i,c)}).length;
+    var n=DATA.items.filter(function(i){return !isDone(i)&&(mode==="All"||kwMatch(i))&&hasMW(i,c)}).length;
     f.appendChild(chip(c+" ("+n+")","cat mwc",c===mwCat,function(){mwCat=(mwCat===c?"All":c);render()}))});
-  prune();setHH();$("kwbtn").hidden=(cat!=="Work");$("kwn").textContent=readKw().length;
+  mainRender();
+  prune();setHH();$("kwbtn").hidden=(mode!=="Work");$("kwn").textContent=readKw().length;
   var vis=DATA.items.filter(pass);
   var H=3600000,age=function(i){return Date.now()-new Date(i.published)};
   var recent=vis.filter(function(i){return age(i)<=24*H});
@@ -253,7 +267,7 @@ function render(){
   statRender();
   $("n24").textContent="("+all.length+")";$("nfresh").textContent="last "+FRESH_HOURS+" h ("+fresh.length+")";
   var g=$("grid");g.textContent="";
-  if(!all.length){g.className="";var e=document.createElement("div");e.className="empty";e.textContent=(cat==="Work"&&!readKw().length)?"No keywords yet. Click Keyword and add names, separated by commas.":"No stories match these filters.";g.appendChild(e)}
+  if(!all.length){g.className="";var e=document.createElement("div");e.className="empty";e.textContent=(mode==="Work"&&!readKw().length)?"No keywords yet. Click Keyword and add names, separated by commas.":"No stories match these filters.";g.appendChild(e)}
   else{g.className="grid";all.forEach(function(i){
     var a=document.createElement("a");a.className="card";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
     a.appendChild(img(i.image,"im"));a.appendChild(tickBtn(i));
