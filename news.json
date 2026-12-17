@@ -1,15 +1,188 @@
 {
- "generated_at": "2026-12-17T06:50:39.897650+00:00",
+ "generated_at": "2026-12-17T07:55:14.113403+00:00",
  "date_us": "2026-12-17",
  "per_site": {
   "usmagazine.com": 17,
-  "news.meaww.com": 0,
-  "profiles.yahoo.com": 9,
+  "news.meaww.com": 2,
+  "profiles.yahoo.com": 10,
   "yahoo.com": 21,
-  "jang.com.pk": 4,
+  "jang.com.pk": 5,
   "collider.com": 10
  },
  "items": [
+  {
+   "title": "Maroon 5’s ‘Animals’ Roars Into YouTube’s Billion Views Club",
+   "url": "https://www.yahoo.com/entertainment/music/articles/maroon-5-animals-roars-youtube-073554114.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/34a891aec05ca04fd71060358783fdeca3c2ec3656b3ce74d396945f58e39213/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2Fe02dc698e53fb2b78e43184dc4e44fa2.jpg",
+   "published": "2026-12-17T07:35:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Princess Charlotte Pays Tribute to Late Queen Elizabeth With Special Jewelry From Her Great-Grandmother",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/princess-charlotte-pays-tribute-queen-072345788.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/f45fcc088e06621ea3126291c5db1a801b153e2216799efa072e374aa27682b7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparenting_patch_articles_990%2Fefd07db905008871aa36797a4449a536.jpg",
+   "published": "2026-12-17T07:23:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Fact Check: Did Tom Holland say ‘I’m glad I wasn’t part of ‘Avengers: Doomsday’?",
+   "url": "https://news.meaww.com/fact-check-did-tom-holland-say-im-glad-i-wasnt-part-of-the-movie-about-avengers-doomsday",
+   "source": "news.meaww.com",
+   "category": "Movies",
+   "image": "https://media.pubninja.com/articles/brand-6/covers/1797489743450_5ebc0369ade4.jpg",
+   "published": "2026-12-17T07:20:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jennifer Lopez Dances in Backless Jumpsuit While Gushing About Dream Life",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/jennifer-lopez-dances-backless-jumpsuit-071927990.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/551c0b535bbe5f92d3ac678e4296b22f3be7bf280baf85e430f20f0748fc9187/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmomtastic_536%2F0178421140459f2df03af0d6ab1a9984.jpg",
+   "published": "2026-12-17T07:19:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kate Middleton Doesn’t Want Prince Harry To Haunt Prince William’s Reign — Source",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/kate-middleton-doesn-t-want-071453582.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/14f5fd7087a489931c7ccee616cf4830c7ab6d5a15a4796056f71e08bbc7f4e2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F5158012bf7aafae2a50706a7f57f46cb.jpg",
+   "published": "2026-12-17T07:14:53+00:00",
+   "trending": true,
+   "trend_term": "prince",
+   "also": [],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "Livvy Dunne Does Her 2nd Workout of the Day in Vuori Micro Shorts",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/livvy-dunne-does-her-2nd-071311539.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/4caff86c0d07c92ff72869eb49df594badfe17b51c73fea23f6c5649c94dd7d2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F9944f097bd3fd8e0b9a44a736fb9921f",
+   "published": "2026-12-17T07:13:11+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'Mickey' singer Toni Basil, 83, celebrates major career moment with striking red-carpet appearance",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/mickey-singer-toni-basil-83-071236294.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/5fc49e6f9ff8e5c91a48bd3222f3de2f040f237d3e425fccfbe88c06cdfd178e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F8b1f864eb40e37ba7f2d1faef08c7ee3.jpg",
+   "published": "2026-12-17T07:12:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Megan Thee Stallion Spreads Cheer in Red-Hot Julian Mendez Couture Dress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/megan-thee-stallion-spreads-cheer-070930098.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/0f944a9f7d8a07daf72697bdda71196ba0a585c845cd9a35574cdf07501c5039/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F3a9c29c932f3bb45420052d4efd4c75c.jpg",
+   "published": "2026-12-17T07:09:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Megan Thee Stallion Spreads Cheer in Red-Hot Julian Mendez Couture Dress",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/megan-thee-stallion-spreads-cheer-070750633.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/35519230c15ca84b333a9edf1da7c8ba09f908d6d17f9ee81086988536da6563/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F7d1fffa6e5da071acf10617c5909c107.jpg",
+   "published": "2026-12-17T07:07:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Chris Noth Slams Cheating Allegation As A Bid For More Substack Subscribers",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/chris-noth-slams-cheating-allegation-070000602.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e937d4d528de8adf05abe4a6b6e2d8d93ac837f7a70a2e46ad9511be1f0edfb7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F1bfda7b489911fd1605c3adfa63c8bd0.jpg",
+   "published": "2026-12-17T07:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
+   "title": "Timothee Chalamet's football love affair: The story behind Dune star's obsession with the beautiful game",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/timothee-chalamets-football-love-affair-070000239.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/dc370fd51eeda7fa789184c450ca8637065de81be4de7fa64c5e094c09c86c14/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgoal_com_505%2Ffd01b0d1ce7a4ed639e2ca83939caa4d.jpg",
+   "published": "2026-12-17T07:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Joshua Jackson Opens Up About Holiday Co-Parenting and Raising Daughter Juno Between Two Homes",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/joshua-jackson-opens-holiday-co-065222928.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/a14badd856d5303b3c45c35c77feee4e33ad914461094bb170867c7399c0c38e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparenting_patch_articles_990%2F08ae97aa5a3a323a7ff3de28abf5deeb.jpg",
+   "published": "2026-12-17T06:52:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meghan Markle & Prince Harry’s Christmas Card Gets Bizarre ‘Jail-Style’ Label — Source",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-prince-harry-christmas-065026215.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/c454809693c686deb993d6a2763baeec3bbb52c04ead71dd05dd91cf1650fb3d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F61ca1bc3298702226c13d5374f0ea611.jpg",
+   "published": "2026-12-17T06:50:26+00:00",
+   "trending": true,
+   "trend_term": "prince",
+   "also": [],
+   "trend_score": 2000,
+   "mw": []
+  },
   {
    "title": "Adivi Sesh’s Agent Gopi Look in Spy Sequel ‘G2’ Unveiled by Emraan Hashmi, Wamiqa Gabbi",
    "url": "https://www.yahoo.com/entertainment/movies/articles/adivi-sesh-agent-gopi-look-063907843.html",
@@ -143,10 +316,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/261ef3c4fcc210d317c6d38ca63718bd381a12b11d018c60837be51422769138/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Fab6d4a73d2d53b91ea1e60cb26766621.jpg",
    "published": "2026-12-17T05:59:39+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -156,10 +329,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/3f567f2b55002a6c2ac2649d66b788cea4968b20e54df56eb071e3d06c5de6d8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcafemom_629%2F636617e59e5002fe026b704bcf45621d.jpg",
    "published": "2026-12-17T05:57:19+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -400,7 +573,7 @@
    "image": "https://s.yimg.com/lo/mysterio/api/cc6de0973c8b21089b1ac734831ac1fdc90c71a0d530df7756465c381a2c818c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F5aa5163fcfcb2466649d594cbda21f97.jpg_up.jpg",
    "published": "2026-12-17T04:21:00+00:00",
    "trending": true,
-   "trend_term": "sentry",
+   "trend_term": "ms marvel",
    "also": [],
    "trend_score": 100,
    "mw": []
@@ -451,10 +624,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/d18c602cbd1dab9568e43e1f49c2702754a62363c8fef7ce48250cc61876095b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparenting_patch_articles_990%2Ff300951f89dee08857641fcd8c1ca0eb.jpg",
    "published": "2026-12-17T04:11:27+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "Big move"
    ]
@@ -559,10 +732,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/4548a1cd27fa24c6fb254a7c187b5a85c2d5c0f6ec57be9e4f6f07bb8d9ab0db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Febe3ed5e8bcf058b09fabcaaed4cec65.jpg",
    "published": "2026-12-17T03:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -628,10 +801,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/1302190a533e848641a7c70f3e9d197d8b10727396ceb853bd08ed4f94441c05/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F28f8198901354b965ae24ee0d077bbc8.jpg",
    "published": "2026-12-17T03:00:07+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -842,10 +1015,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/c685f0095920a868b3c62844d4e2c420552fe4cee464a48685780b5e35d33201/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F27f569998e7cf25fd729d50b9cdcbdc0.jpg",
    "published": "2026-12-17T02:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -855,10 +1028,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/b2de8d8779b641656c7512f421a82d5439641042ae0cc690a05668261327d73a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2Fd75ddd197b5e6cf22a421f98a064a3d7.jpg",
    "published": "2026-12-17T01:57:43+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -868,10 +1041,10 @@
    "category": "Movies",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/avengers-secret-wars-logo.jpg",
    "published": "2026-12-17T01:45:12+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "ms marvel",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -948,10 +1121,12 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/593ee63b358b11a25687f9f91c4f7c64fee00fd9171984f3d42025854cc80549/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F5696f1f9e63221714489d59e0e3c99aa.jpg_up.jpg",
    "published": "2026-12-17T01:16:47+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "jang.com.pk"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1052,6 +1227,23 @@
    "mw": []
   },
   {
+   "title": "Brandi Glanville Gives Gnarly Health Update Amid Pulsating 'Lump' in Stomach",
+   "url": "https://www.usmagazine.com/celebrity-news/news/brandi-glanville-says-stomach-lump-has-moved-to-her-face/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-825323340-Brandi-Glanville-Says-Stomach-Lump-Has-Moved-to-Her-Face.jpg?crop=0px%2C61px%2C1333px%2C752px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-12-17T00:48:16+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
    "title": "Ina Garten Reveals She Turned Down “Gilmore Girls” Cameo After Learning Her Character Might Be Killed Off",
    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ina-garten-reveals-she-turned-004719970.html",
    "source": "yahoo.com",
@@ -1103,7 +1295,7 @@
    "image": "https://s.yimg.com/lo/mysterio/api/b4d298b713a7e5dada2db3706db09dfd44c1cbabf38eee4de52fd393d404f5d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fd5c74154c1439cbf6d49fa1314f87b72.jpg_up.jpg",
    "published": "2026-12-17T00:43:14+00:00",
    "trending": true,
-   "trend_term": "sentry",
+   "trend_term": "ms marvel",
    "also": [],
    "trend_score": 100,
    "mw": []
@@ -1672,10 +1864,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/846e8ba5fd32bd8b3f0d4ce2bba56a7e14201cb6fd8306e93abfff0687124d54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fc32c1d0b89150ca59adaf7e5ae6d2032.jpg",
    "published": "2026-12-16T22:15:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2068,10 +2260,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/06c7e52f8d79c19d6fb05eb527b7e7bacfa93bd4464c0d87758a6c5db90bfc48/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fdf50ed382650a3fd6d5f97ec85c5b72b.jpg",
    "published": "2026-12-16T21:08:14+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2440,10 +2632,10 @@
    "category": "Movies",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/sebastian-stan.jpg",
    "published": "2026-12-16T19:29:15+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "ms marvel",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -2466,10 +2658,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/d207e35b349810ddb28db5975f97e24d9373964ddff9401fc32e58d4584d1654/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fdba54dcdee8786d5c30b9e16f8bb1bad.jpg",
    "published": "2026-12-16T19:29:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2741,11 +2933,11 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/What-to-Watch-Before-Doomsday-MCDAVDO_WD064.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-16T18:51:05+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "ms marvel · covered by 2 sites",
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 2100,
    "mw": [
     "Big move"
    ]
@@ -3382,10 +3574,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/dcf7d3e394502ad4b03e5b714e4529d2d83a4fc0524b01d329a49f17e99c8c6c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstar_860%2Ff45f18bfedcd528593779d4c8fe3d28b.jpg",
    "published": "2026-12-16T17:05:23+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3868,9 +4060,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/da323b3b502ebac9417eebbe512000f9cbc3d178c23159f12a315eaafce74030/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F84a0aa8365e19de9f273d225bde06cb2.jpg",
    "published": "2026-12-16T15:27:25+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -4614,10 +4806,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/108ab84581f0f350a8b63ce8ee221f0213973c6c7b2ea5027e2bfd40ee171037/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Fd8790d396d79ff240b8a3a3f1b4006e2.jpg",
    "published": "2026-12-16T12:20:44+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -4684,9 +4876,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/c2885677d048b78bb9222e2682ada6cb3448d62ec9ce6e88bb426c4d84f252fb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F636eb7685ceeacd62ca95dc93fbb7704.jpg",
    "published": "2026-12-16T12:12:31+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5249,7 +5441,7 @@
    "image": "https://s.yimg.com/lo/mysterio/api/8ce743014064112fd94919265dc84ff4fc40321598ff6ee67d618ca4c7111572/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F4f62012da2e7f55fc7699ccc60b2e359.jpg",
    "published": "2026-12-16T09:24:36+00:00",
    "trending": true,
-   "trend_term": "sentry",
+   "trend_term": "ms marvel",
    "also": [],
    "trend_score": 100,
    "mw": [
@@ -5289,10 +5481,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/8e747ccae79345b96c56a1fe13e068e0ba3f9459cb5e1a37a4e97de2b4b0b072/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2Fba4b1ef8f010c85ccebacc1d53cd1765.jpg",
    "published": "2026-12-16T09:00:55+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5370,9 +5562,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/f94e162e91ddcdaed0f47a54e5811cb0f696fc638903233881d2ae3bd89440ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F81a676598eab8e201297faf2fdb2dc6d",
    "published": "2026-12-16T08:27:16+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5382,10 +5574,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/8a339cf4f93b408ccb500671ec6e46daac99c65438c1d690acdc7572a78d2314/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Fda2402e58d284e8db8a43112e6ac3c4d.jpg",
    "published": "2026-12-16T08:20:01+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5396,9 +5588,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/d33187869600fd0b32c1910b05135030ac5c40106b9057284943ecdfbc7ca526/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Ff7f732d96537506e403e3151b558af04.jpg",
    "published": "2026-12-16T08:19:23+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ]
@@ -5514,10 +5706,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/3177a7701cebd8fc05beb79ecc16d7e4a49c4be14aaa5914f6ce328f3f4c4b34/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F7cdc86cb8f7348d1ff899c4dc15c243b.jpg",
    "published": "2026-12-16T08:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5540,10 +5732,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/7a7151e1d79ea6966e2e909a74614fd15644821e6871a939568f9d56f76e9103/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F4ca37616fbd1379eb7ae49fd85732182.jpg",
    "published": "2026-12-16T07:08:35+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5567,9 +5759,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/3fb90f33824eb2619bd4fdd565db3572381cde6d89909d0b2b9bba106dbf1400/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F16c3f8bdd0563daa4750932d662a863c.jpg",
    "published": "2026-12-16T07:05:32+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5703,9 +5895,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/68585df2b16bed58e538e36954655a8a6b000bf2764b895415dd097b7daf8c54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F1192a1fbdb946d034a035c1fb467b636.jpg",
    "published": "2026-12-16T06:30:18+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5742,9 +5934,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/ef3bb9a7b96966e1b4bf89c6be25df11611881acc8e2c24bb2b4dd6c00ad5f32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2Fd1254f8b89dd6243fcb94c6910442640.jpg",
    "published": "2026-12-16T06:15:34+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -6338,9 +6530,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/eaaa72de10fa67f747dd6f4907ad1d11c1407c477c56a1d5544c61a9eaf314d5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F1a30500ac2374cd45540dd63cd3db94b.jpg",
    "published": "2026-12-16T02:52:27+00:00",
    "trending": true,
-   "trend_term": "anthony mackie",
+   "trend_term": "simu liu",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -6402,10 +6594,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/45a952601ffee24eff7396f1d04f07279b13a3e5103540ac850e69b24d9f13a2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F860ad445b096f963d01b6373239d54cb.jpg",
    "published": "2026-12-16T02:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -6649,9 +6841,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/84355abd176fc2b5b571e9dad1a6390c4fa5edad48a7697ff881ee73ce6b0fd1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fe__181%2F009c929a74bd94209abef75982f650f4.jpg",
    "published": "2026-12-16T01:31:49+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival",
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -6848,10 +7040,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/3177a7701cebd8fc05beb79ecc16d7e4a49c4be14aaa5914f6ce328f3f4c4b34/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F7cdc86cb8f7348d1ff899c4dc15c243b.jpg",
    "published": "2026-12-16T01:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "Big move"
    ]
@@ -7036,10 +7228,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/0c7e77c23866883da773e212b6f761d3851c457bedf13dbd9aab05995e4d9a04/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F575e8b8e6e520654d749c0a9ba3b1bb8.jpg",
    "published": "2026-12-15T23:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -7063,11 +7255,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/cf881784f39c369260aa8809b7700bb2532ef12ea3bf8dfe03a49d0241059d94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F590cd7d0fe76dad7aee1f3d8e4a53480.jpg",
    "published": "2026-12-15T23:19:22+00:00",
    "trending": true,
-   "trend_term": "kate middleton prince william arrival · covered by 2 sites",
+   "trend_term": "prince · covered by 2 sites",
    "also": [
     "jang.com.pk"
    ],
-   "trend_score": 2000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -7095,7 +7287,7 @@
    "image": "https://s.yimg.com/lo/mysterio/api/a2816326d90bedce87d776da53a49522772a75c0ab2ae574dbee684138eafc92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-badge-top-left-3_3028.png",
    "published": "2026-12-15T23:00:00+00:00",
    "trending": true,
-   "trend_term": "sentry",
+   "trend_term": "ms marvel",
    "also": [],
    "trend_score": 100,
    "mw": []
@@ -7320,11 +7512,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/88b20071b5b47b44613e04f44715ec4ceeceeebd6c9b6e690e312f7443ba1812/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F0f98df0180a9705ebb2aa9a056ffea5f.jpg",
    "published": "2026-12-15T22:00:00+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "prince · covered by 2 sites",
    "also": [
     "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -7334,10 +7526,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/2cbe09a11b8972ab5b324d68009b197d415e204f16d07bb0bcdfd2cfc10ef2bf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2Fd4f0d920bf59fb0c14b3c1c428d55c47.jpg",
    "published": "2026-12-15T22:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -7523,7 +7715,7 @@
    "image": "https://s.yimg.com/lo/mysterio/api/bfeaa02444ac95af49723c13d766e9d71d3cb3c151fc95c38bb7b31b46aa50a1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F7176829d9dfb9feb5c0e7130f7b638ba.jpg",
    "published": "2026-12-15T20:45:06+00:00",
    "trending": true,
-   "trend_term": "sentry",
+   "trend_term": "ms marvel",
    "also": [],
    "trend_score": 100,
    "mw": [
@@ -7640,9 +7832,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/dcfb4ec9d64dd0d035f1fee929530c083ff8263cdd4dbc3cc63bb55dd8dd294a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Ff9f5832b-962c-4526-affc-5ae8a0f78082",
    "published": "2026-12-15T20:39:11+00:00",
    "trending": true,
-   "trend_term": "robert downey jr.",
+   "trend_term": "ms marvel",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": []
   },
   {
@@ -7844,10 +8036,10 @@
    "category": "Celebrity",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-16/77760_121701_eng.jpg",
    "published": "2026-12-16T00:18:18+05:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "Death"
    ]
@@ -8746,10 +8938,10 @@
    "category": "Celebrity",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-15/77751_082938_eng.jpg",
    "published": "2026-12-15T20:11:42+05:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -8759,10 +8951,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/860529979fabc0987734447405efdc6daf73ffa1d926802ae81a0fef0792214d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F5a292b6c852546eb8d918dccb7ddfac6.jpg",
    "published": "2026-12-15T15:05:59+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -9121,10 +9313,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/7d6ea343bcc210fb26d7179506bf4488edd31985fba386157b742c74964a68f2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F325a89ab10025e18fe027863a45d8659.jpg",
    "published": "2026-12-15T13:01:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "prince · covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 4000,
    "mw": []
   },
   {
@@ -9543,9 +9737,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/16eedc0f1cb37158d8be9fee4f91e18b163d2d3ed2b7dcadc1c398a67fc27cf0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdoctor-doom_5839.png",
    "published": "2026-12-15T09:52:55+00:00",
    "trending": true,
-   "trend_term": "regal theaters",
+   "trend_term": "tobey maguire doomsday",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": [
     "Big move"
    ]
@@ -9666,10 +9860,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/f2e0db1fb1d8898d67e8b104028397f9a62aaa4b982dab4cef37107e0f621c2f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F67236df81ddffa66f4aaeabbe5b161cf.jpg",
    "published": "2026-12-15T09:16:38+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "prince",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -9706,7 +9900,7 @@
    "image": "https://s.yimg.com/lo/mysterio/api/a5a9414f1ebc09772ba48ce5b4aa6a8c00765ae54445ea0a087548cfb0fd41cb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F871a4b344c93bf78298fd563342ab1d7.jpg",
    "published": "2026-12-15T08:43:54+00:00",
    "trending": true,
-   "trend_term": "sentry",
+   "trend_term": "ms marvel",
    "also": [],
    "trend_score": 100,
    "mw": [
@@ -9729,196 +9923,6 @@
    "mw": [
     "Illness"
    ]
-  },
-  {
-   "title": "DMA’S Named Most-Played Artist on Australia’s Triple J in 2026",
-   "url": "https://www.yahoo.com/entertainment/music/articles/dma-named-most-played-artist-074231904.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/7726c1120c0cba417f0140f5b08915aa30de776e24f1262eaf124ec7d15626d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F7ff9c03f8fcbab3c550e18c653884e5c.jpg",
-   "published": "2026-12-15T07:42:31+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Ex-Prince Andrew’s Controversy Is Testing Royal Family’s Trust — Expert",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ex-prince-andrew-controversy-testing-072551620.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/3fc101fadffd9151fd2d4d3f2a363c88a88dddd6b94035e981d45ade45a5ab91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F9823731831cc2bee92816b933b033b8c",
-   "published": "2026-12-15T07:25:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Trinity Tatum’s Lily Phellera Dress Goes Sheer Down Below for ‘Avengers: Doomsday’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/trinity-tatum-lily-phellera-dress-071913472.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/61e547c046343b7896048305929056ec9f67b46e99e62c7e2a51cea8adca5f18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F1b4b166b624c03e8b29cd1611d4c63e8.jpg",
-   "published": "2026-12-15T07:19:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Barbara Palvin Snuggles Baby Girl in Her Arms in New Collaboration Post for Momcozy",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/barbara-palvin-snuggles-baby-girl-071452186.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/3cd188666243b8f271c54bed133b3be279909be7a594915bc9482589402170e9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcafemom_629%2F6ba8417e038127bf3350afd783825746.jpg",
-   "published": "2026-12-15T07:14:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Cameron Diaz Says Mothers ‘Don’t Celebrate Mothers Enough’ as She Opens Up About the Mental Load of Raising Three Kids",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/cameron-diaz-says-mothers-don-071349202.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/5c33598fad5e1a8e2b03936fffac20615ad71c6aec109ee0bcbb6632bc9f1444/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparenting_patch_articles_990%2F3160daa4714c981d3760280ce4907682.jpg",
-   "published": "2026-12-15T07:13:49+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Fact Check: Did Chris Hemsworth confirm ‘Avengers: Doomsday’ would be his final film as Thor?",
-   "url": "https://news.meaww.com/fact-check-did-chris-hemsworth-confirm-avengers-doomsday-would-be-his-final-film-as-thor",
-   "source": "news.meaww.com",
-   "category": "Movies",
-   "image": "https://media.pubninja.com/articles/brand-6/covers/1797316120207_4a800714659c.jpg",
-   "published": "2026-12-15T07:13:25+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Nick Gehlfuss Talks Bill’s Dark Turn On ‘CIA’; Remembers ‘Chicago Med’ Co-Star Marlyne Barrett",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/nick-gehlfuss-talks-bill-dark-070903553.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/862945c74836bc6c7c04e29567c0f94d0293c7bb090fc019d42d9362d9fba111/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fdfa3fffd5e5608aa78a9d99bba5e2df0.jpg",
-   "published": "2026-12-15T07:09:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Melania Trump’s High-Slit Akris Gown Has a Sheer Fringed Neckline",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/melania-trump-high-slit-akris-070019033.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/659f4569e3499617f7a908a1886cd1a9c58d381924391e818e5725c816dd2347/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2Ff054e9f491a14cb7005cde142aae4bb5",
-   "published": "2026-12-15T07:00:19+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Tenerife’s Animation Quirino Awards Launch Quirino Industria, Bringing Business and Professional Activities Under One Roof",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/tenerife-animation-quirino-awards-launch-070000477.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/792980c93dd4481e9a4b078477d457ff45fa5b38fa6bf99e93afed584d532670/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F6fcbbca17e649f797d6daaf604d875b3.jpg",
-   "published": "2026-12-15T07:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Sister remembers 'baby brother' David Alston, the young hero killed in Milwaukee mosque shooting",
-   "url": "https://news.meaww.com/sister-remembers-baby-brother-david-alston-the-young-hero-killed-in-milwaukee-mosque-shooting",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-6/covers/1797317768693_ad8371838259.jpg",
-   "published": "2026-12-15T06:58:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Accident"
-   ]
-  },
-  {
-   "title": "Usha Vance’s Plain Toccin Gown Packs an Unexpected High Slit for Dinner",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/usha-vance-plain-toccin-gown-065751679.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/2711ccb50f804d77560e3e851bb853be19641bebc93394edadc255920ca59dbc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F363412a858eeca2ae2b39e06ff6a6099.jpg",
-   "published": "2026-12-15T06:57:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Usha Vance’s Plain Toccin Gown Packs an Unexpected High Slit for Dinner",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/usha-vance-plain-toccin-gown-065546718.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/83bccfa776b878238960b4ed977ef88e3226c406d0bdf9ca2fc38e72c1a87de5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F9083eb3fa6a31f32705fc7de5b33bbea.jpg",
-   "published": "2026-12-15T06:55:46+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Shah Rukh Khan Unveils Action Packed Trailer for ‘King’",
-   "url": "https://www.yahoo.com/entertainment/movies/trailers/articles/shah-rukh-khan-unveils-action-065440340.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/27808b9003baf7af2c3b1526723d5bb176ed519b8daeb5a1d80a846091304869/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fea8aca3498101e6d9f9886a9161589f0.jpg_up.jpg",
-   "published": "2026-12-15T06:54:40+00:00",
-   "trending": true,
-   "trend_term": "covered by 3 sites",
-   "also": [
-    "collider.com",
-    "jang.com.pk"
-   ],
-   "trend_score": 3000,
-   "mw": []
-  },
-  {
-   "title": "Melania Trump’s High-Slit Akris Gown Has a Sheer Fringed Neckline",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/melania-trump-high-slit-akris-065405901.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/0fa6a4462d7aa63991c4427dd4694a68e19d19240bf40f5c14e6cc5f4b0489f3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F2f72f1ecfbd37b72f476593a7b74ed3d.jpg",
-   "published": "2026-12-15T06:54:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   }
  ]
 }
