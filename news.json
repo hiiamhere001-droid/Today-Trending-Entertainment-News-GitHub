@@ -1,15 +1,255 @@
 {
- "generated_at": "2026-12-17T21:34:41.894557+00:00",
+ "generated_at": "2026-12-17T22:31:11.888576+00:00",
  "date_us": "2026-12-17",
  "per_site": {
-  "usmagazine.com": 15,
+  "usmagazine.com": 17,
   "news.meaww.com": 2,
   "profiles.yahoo.com": 10,
-  "yahoo.com": 21,
+  "yahoo.com": 19,
   "jang.com.pk": 8,
-  "collider.com": 10
+  "collider.com": 8
  },
  "items": [
+  {
+   "title": "Hulu’s Forgotten 8-Part Miniseries Is a Perfect Binge From Start to Finish",
+   "url": "https://collider.com/fleishman-is-in-trouble-hulu-miniseries-perfect-binge/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/10/fleishman-is-in-trouble-adam-brody-01.jpg",
+   "published": "2026-12-17T22:27:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Star Trek: The Next Generation’ and ‘Deep Space Nine’ Producer Hans Beimler Dead at 73",
+   "url": "https://collider.com/star-trek-the-next-generation-deep-space-nine-producer-hans-beimler-dead-at-73/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/promotional-image-star-trek-deep-space-nine-faces-of-cast-around-space-station-paramount-pictures-cbs-studios.jpg",
+   "published": "2026-12-17T22:25:48+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Chip & Joanna Gaines Open Up About ‘Tough Times’ & Family Changes",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/chip-joanna-gaines-open-tough-222115894.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/c6cd984fae6cabd48a7f5c2690dbc75ed137696f518d731f3626d607996eb5b9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F7abcf7d7a195225ec94f7099226bc627.jpg",
+   "published": "2026-12-17T22:21:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meryl Streep’s Aslan casting sparks criticism, including petitions to have her replaced",
+   "url": "https://www.yahoo.com/entertainment/movies/article/meryl-streeps-aslan-casting-sparks-criticism-including-petitions-to-have-her-replaced-221949318.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/42b8b2944d92ec34a720c62f6a820f55d5bca26346f4bbcfd58d5615e645b145/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-narnia-aslan_0949.jpg",
+   "published": "2026-12-17T22:19:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Carol Burnett, 93, Shares Warm Embrace with Jamie Foxx, 59, During Rare Outing",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/carol-burnett-93-shares-warm-221944006.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/99563ec5d757eb264c35e6ddae9ffc5e17eb4e05fa7f565cb9d918558608f204/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F847f7db7b46bff8e5b9550f2b6291db1.jpg",
+   "published": "2026-12-17T22:19:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "6 Elite Sci-Fi Books That Defined the 1980s",
+   "url": "https://collider.com/sci-fi-books-defined-the-1980s/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/neuromancer-1984-book-cover-william-gibson.jpg",
+   "published": "2026-12-17T22:19:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Justin Timberlake’s Docuseries Director Reveals Why Britney Spears Wasn’t Interviewed",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-timberlake-docuseries-director-reveals-221822919.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/ec58a88b7d7e708141314469e8d2abba42e41e5152629d5f9dc7328ed87d9648/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstar_860%2Fd43060bfe01190f62d9faae70f9a6959.jpg",
+   "published": "2026-12-17T22:18:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'Survivor 51' winner Sharonda Cox made history. How will she spend her $1 million",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-51-winner-sharonda-cox-221817400.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/a85da8cf5180bbedbded0a4af56074f7e22af3ba4bd22bf373a42f705dc8e2ba/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F18f2a26bdf7039955d0fe6e22f32a8ed.jpg",
+   "published": "2026-12-17T22:18:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Václav Havel's Turning Point",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/v-clav-havels-turning-point-221547842.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/6c2e952a6deaa133b55626dfaf2ac49209a2edae6ab19c052552764658d8558e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freason_com_245%2F9c66c82ade28927e98614826296aa271.jpg",
+   "published": "2026-12-17T22:15:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "How CLOSE YOUR EYES Became One Of K-Pop’s Most Acclaimed New Groups",
+   "url": "https://www.yahoo.com/entertainment/music/articles/close-eyes-became-one-k-221545413.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/a338ebd6a76b7f887a39b0efde5a533e271ca26a96cadbccbefac61c5cd02d3e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fd838cd4a405fe82d5b1571774aa5639a.jpg_up.jpg",
+   "published": "2026-12-17T22:15:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Chris Noth Accuses Former Magazine Editor of Exaggerating Affair Story to Gain Subscribers",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/chris-noth-accuses-former-magazine-221520699.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/9598cc457333ddd4ca7fa9ca68ad39f745a2fdc7db52e23c04e9b6bab489174a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F6191ba42024880e888b0cf506f0efa3b.jpg",
+   "published": "2026-12-17T22:15:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Simu Liu Denies Rumors of an ‘Avengers: Doomsday’ Co-Star Everyone Hated: ‘Literally No One’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/simu-liu-denies-rumors-avengers-221509323.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/92597f842ddeda60669ba308aa4639477ca1f916551a07d909a7c44644e79ff5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F03bd46fbc9fad9cf0213ff443ff0173f.jpg",
+   "published": "2026-12-17T22:15:09+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "James Taylor speaks for the first time about the 'shocking news' that fire destroyed his home",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/james-taylor-speaks-first-time-221451495.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4c26c952f7a4a42751d8a5393a2a1ca1098da2e4d1e2bba603be53056351e051/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fap.org%2F7bfe4056ecd2722b484dc3dfed482a1a.jpg",
+   "published": "2026-12-17T22:14:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Donna Karan Showcases Artisanal Designs at Urban Zen Holiday Marketplace in New York",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/donna-karan-showcases-artisanal-designs-220720656.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/d3928b793cf42f899e6ac832194e2950ef0360388420e2202bb20dd22714f279/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F8c815121802348d63d704895950e5c6b.jpg",
+   "published": "2026-12-17T22:07:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Avengers: Doomsday stars’ joyously unhinged interviews might be more fun than the film itself",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/avengers-doomsday-stars-joyously-unhinged-215907888.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/a1309b97a37cf5b6246f15dc3a1668820e5f81d93a4f99c3d9745f566972ade9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2F283db51a4a2695997398312613f6e10a.jpg_up.jpg",
+   "published": "2026-12-17T21:59:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "All 6 Hunger Games Movies, Ranked by Violence",
+   "url": "https://collider.com/hunger-games-movies-ranked-violence/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/11/elizabeth-banks-and-jennifer-lawrence-in-the-hunger-games-mockingjay-part-2.jpg",
+   "published": "2026-12-17T21:57:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Apple TV’s Overlooked 7-Part Conspiracy Thriller Is the Perfect Weekend Binge",
+   "url": "https://collider.com/apple-tv-conspiracy-thriller-series-manhunt/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/03/manhunt-episode-3-anthony-boyle.jpg",
+   "published": "2026-12-17T21:48:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Disney’s Very Twisted ‘Riverdale’ Replacement Officially Starts Filming",
+   "url": "https://collider.com/disney-riverdale-replacement-afterlife-with-archie-filming-start/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/09/riverdale-cast.jpg",
+   "published": "2026-12-17T21:45:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Before 'Avengers: Doomsday,' Paul McCartney Wrote a Masterpiece Song About Magneto",
    "url": "https://collider.com/avengers-doomsday-paul-mccartney-magneto-song/",
@@ -1101,7 +1341,7 @@
    "trending": true,
    "trend_term": "regal cinemas",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1269,6 +1509,19 @@
    "mw": []
   },
   {
+   "title": "Savannah and Chase Chrisley’s Ups and Downs Through the Years",
+   "url": "https://www.usmagazine.com/entertainment/news/savannah-and-chase-chrisleys-ups-and-downs-through-the-year/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2025/09/GettyImages-1132852577-chase-savannah-chrisley.jpg",
+   "published": "2026-12-17T16:15:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Live Aid promoter Harvey Goldsmith dies aged 80",
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/live-aid-promoter-harvey-goldsmith-135957993.html",
    "source": "yahoo.com",
@@ -1364,6 +1617,24 @@
    "mw": []
   },
   {
+   "title": "Man Who Owned Wedding Venue With Wife Shot Her in the Head During Argument",
+   "url": "https://www.usmagazine.com/crime-news/news/man-who-owned-wedding-venue-shot-wife-during-argument/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/man-shot-wife-head.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-17T15:59:22+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding",
+    "Accident"
+   ]
+  },
+  {
    "title": "Danny DeVito Makes Rare Red Carpet Appearance with His Kids Lucy and Jacob at “Jumanji: Open World” Premiere",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/danny-devito-makes-rare-red-155901688.html",
    "source": "yahoo.com",
@@ -1383,6 +1654,19 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/9872937899721aee5ac85ffb3e984469c2d5ef9689055de76f40da1cdf329bc9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_guardian_765%2F8b8df8738476057903644e2c1764f081.jpg",
    "published": "2026-12-17T15:56:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kaia Gerber's Dating History Through the Years: Lewis Pullman and More",
+   "url": "https://www.usmagazine.com/celebrity-news/pictures/kaia-gerbers-dating-history-through-the-years-photos/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kaia-Gerber-Dating-History.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-17T15:55:50+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1552,6 +1836,21 @@
    "mw": []
   },
   {
+   "title": "Ina Garten Reveals She Turned Down ‘Gilmore Girls’ Cameo After Learning She Might Be Killed Off",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ina-garten-reveals-she-turned-152515456.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/3a9434dfc49af80628cda33fbe65f88a0eee09c3200ada69ee8c1dc3b2e782a3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F3ea4d6465cb648a8323ec89e8665ef21.jpg",
+   "published": "2026-12-17T15:25:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
    "title": "OnlyFans Model Responds to Rumors She’s Pregnant With Bucky Irving’s Baby",
    "url": "https://www.usmagazine.com/sports/news/onlyfans-julia-filippo-responds-to-bucky-irving-baby-rumors/",
    "source": "usmagazine.com",
@@ -1694,10 +1993,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/TCDOFCA_ZU017.jpg",
    "published": "2026-12-17T14:32:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -2226,12 +2527,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/IMG_7790.jpg",
    "published": "2026-12-17T12:55:01+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2241,12 +2540,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2278197320-Nikki-Glaser-Gets-Candid-About-Whether-She-Wants-to-Have-Kids.jpg?crop=164px%2C64px%2C1065px%2C602px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-17T12:46:37+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2628,12 +2925,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Benson-Boone-and-Girlfriend-Kyra-Pollard-Go-Instagram-Official-With-PDA-Photo-2.jpg",
    "published": "2026-12-17T11:02:25+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -3917,7 +4212,7 @@
    "trending": true,
    "trend_term": "doomsday end credit scenes",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -4537,10 +4832,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/dc161c3ff00e638f6f050b1310ca0fc866e22f390e14ff8d4c701cbb99ee4f8c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F1b652855c6c580837c1016f7be6f6f7b.jpg",
    "published": "2026-12-17T01:02:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Sudden"
    ]
@@ -8812,10 +9109,10 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/9a2fe4765a2abf4648c68b3dcc5de949f3ea7890b2fbeb4cbd34370cb32705ce/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F9244b16f85e5bb36c9302328a9ba3bb3.jpg_up.jpg",
    "published": "2026-12-16T09:30:28+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "agents of s.h.i.e.l.d.",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -10691,287 +10988,6 @@
    "also": [],
    "trend_score": 0,
    "mw": []
-  },
-  {
-   "title": "Gayle King’s Leather Jacket Makes Holiday Outfits Look Cooler",
-   "url": "https://www.usmagazine.com/stylish/news/gayle-king-leather-jacket-look-for-less/",
-   "source": "usmagazine.com",
-   "category": "Fashion",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/leather-jacket.png",
-   "published": "2026-12-15T22:30:23+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The 10 Highest-Rated Movies of 2026, According to Letterboxd",
-   "url": "https://collider.com/highest-rated-movies-2026-letterboxd/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-odyssey-2026-18.jpg",
-   "published": "2026-12-15T22:23:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Man Accused of Stealing Donations Raised for Baby Who Needs a Liver Transplant",
-   "url": "https://www.usmagazine.com/crime-news/news/man-allegedly-stole-money-raised-for-babys-liver-transplant/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/man-stole-donations-baby-kidney-transplant.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-15T22:20:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Freed Israeli Hostage Reveals Romance With Former CNN Anchor Alisyn Camerota",
-   "url": "https://www.usmagazine.com/celebrity-news/news/freed-israeli-hostage-reveals-romance-with-cnns-alisyn-camerota/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Freed-Israeli-Hostage-Reveals-Romance-With-CNN-Anchor-Alisyn-Camerota-After-On-Air-Interview.jpg?crop=0px%2C8px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
-   "published": "2026-12-15T22:17:03+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Oscar Shortlists Analysis: What the First Results From Academy Members Tell Us (and Don’t)",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/oscar-shortlists-analysis-first-results-221205435.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/4beed7b19d635923151713798f7088444c6fd280764e39529632311bf2748901/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2F969b4eaad68def889b66c06c01920f91.jpg",
-   "published": "2026-12-15T22:12:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "2027 Oscars Predictions in Every Category",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/2027-oscars-predictions-every-category-022722233.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/8e372e8023a7c9bcfc780fbda7128a84ed7512152d7d2882ecd708c35665be4a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F3013eef57138da19b15bbe74f80b8b01.jpg_up.jpg",
-   "published": "2026-12-15T22:10:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Baywatch's Shay Mitchell Gets Candid About Juggling Motherhood and Her Career",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/how-baywatchs-shay-mitchell-juggles-motherhood-her-career/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Baywatch-Star-Shay-Mitchell-Gets-Candid-About-Juggling-Motherhood-With-Her-Busy-Career-121026_BW_1920.jpg",
-   "published": "2026-12-15T22:09:01+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "“Little House” Star Patrick Labyorteaux Cries as He Shares His Shocking Adoption Story, and the Moment His Biological Mom Realized Who He Was",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/little-house-star-patrick-labyorteaux-220826500.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e0abb8b60d971cd93dbfe86ab358c01039b1e561e303a8c5b94f92036c9d8d09/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fba5907a0e04351915cb2a38d011c5eec.jpg",
-   "published": "2026-12-15T22:08:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Johnny Depp to Discuss Life and Career in Netflix Docuseries: ‘Nothing Was Off Limits’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/johnny-depp-discuss-life-career-220729118.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "image": "https://s.yimg.com/lo/mysterio/api/e559957c0bf3aa85a6fc4019a29d5d2ed24435a36300ec04c5f52a63a55c5168/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2Fac62e0cca9e81367fefe26376ece4ff0.jpg",
-   "published": "2026-12-15T22:07:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Survivor 51’: Jeff Probst on What the ‘Open Era’ Really Means, Lewis’ Coin Flip Controversy and Why ‘Women Are Voting Women Out’",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-51-jeff-probst-open-220726295.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/75950d60df4a5160a7a0e13a00d8030d7e4a9a71b1a2ebce76802cb17ce52917/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fc3285a404796cb8be808aa07e8099c7e.jpg",
-   "published": "2026-12-15T22:07:26+00:00",
-   "trending": true,
-   "trend_term": "survivor",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Little People Big World’s Roloff Family Farm Drama: Everything We Know",
-   "url": "https://www.usmagazine.com/celebrity-news/pictures/little-people-big-worlds-matt-roloffs-family-farm-ups-and-downs/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2022/05/Drama-Little-People-Big-Worlds-Matt-Roloffs-Family-Farm-Ups-Downs-5555531.jpg?crop=0px%2C72px%2C1024px%2C579px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-15T22:05:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split",
-    "Wedding",
-    "Big move"
-   ]
-  },
-  {
-   "title": "MrBeast on controversy over filming in Colosseum – We were 'very respectful'",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mrbeast-controversy-over-filming-colosseum-220233719.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/63424cceff4b97ee3da05845f678190812622f9b9ce53c3bee20be529d203ece/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Fc8a9968565e09b21e49131418eefa3c4.jpg",
-   "published": "2026-12-15T22:02:33+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Harry and Meghan share Christmas card with Archie and Lilibet at their home",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/harry-meghan-share-christmas-card-220125032.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/46d4bab70b32387aca0ff2677328f8013100d4d96e5ccc8a30110f9ba939598c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F03e14161e331dd0f3ace9ca807b9cc96.jpg",
-   "published": "2026-12-15T22:01:25+00:00",
-   "trending": true,
-   "trend_term": "prince",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "HBO Max’s Harry Potter Spin-Off Is Back in the Top 10 Just in Time for the New Series",
-   "url": "https://collider.com/harry-potter-wizards-of-baking-hbo-max-top-10-season-3/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/arabella-stanton-hermione-dominic-mclaughlin-harry-alastair-stout-ron-walk-down-hallway-hogwarts-in-robes-harry-potter-hbo.jpg",
-   "published": "2026-12-15T22:00:12+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "‘The View’ Sides With Justin Timberlake Over Britney Spears’ Breakup: ‘Do Not Blame Him At All’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/view-sides-justin-timberlake-over-220000864.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/c07972b247024b85eeaf2419315f746364c186e7f2c555e71de9b25ec6d34d54/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fb2697f9308fb1ac026004975375dc7f4.jpg_up.jpg",
-   "published": "2026-12-15T22:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "Meghan Markle and Prince Harry Reveal Christmas Card with Rare New Photo of Prince Archie and Princess Lilibet",
-   "url": "https://www.yahoo.com/entertainment/articles/meghan-markle-prince-harry-reveal-220000177.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/88b20071b5b47b44613e04f44715ec4ceeceeebd6c9b6e690e312f7443ba1812/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F0f98df0180a9705ebb2aa9a056ffea5f.jpg",
-   "published": "2026-12-15T22:00:00+00:00",
-   "trending": true,
-   "trend_term": "prince · covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Prince Harry and Meghan Markle pose with Archie and Lilibet inside new UK home for sweet Christmas card photo",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-markle-pose-220000991.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/2cbe09a11b8972ab5b324d68009b197d415e204f16d07bb0bcdfd2cfc10ef2bf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2Fd4f0d920bf59fb0c14b3c1c428d55c47.jpg",
-   "published": "2026-12-15T22:00:00+00:00",
-   "trending": true,
-   "trend_term": "prince",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Justin Timberlake Was ‘Still Angry’ When Talking About Britney Spears in New Doc, Director Says",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-still-angry-talking-215953231.html",
-   "source": "profiles.yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/9864032707b84f390a9848f38c894636dd67c4efba5c3d45d3baf33d17946703/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Ffc6fa38a91eecae3ab6569f09cb3a060.jpg",
-   "published": "2026-12-15T21:59:53+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Chris Evans Reveals How Welcoming Baby Daughter with Wife Alba Baptista Affected How He Approached His “Avengers” Role",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/chris-evans-reveals-welcoming-baby-215904417.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/8d4706d77d94943fbaffea61d048fe150b8bffbac05fe9b83f83ba1074334ef1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F7b215ad24e16e57c2573a590e1c1cc26.jpg",
-   "published": "2026-12-15T21:59:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jacob Roloff Reacts to Portion of Roloff Farms Being Sold for $2.45 Million",
-   "url": "https://www.usmagazine.com/celebrity-news/news/jacob-roloff-reacts-to-portion-of-roloff-farms-being-sold/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jacob-Roloff-Reacts-to-Portion-of-LPBW-Roloff-Farms-Being-Sold-for-245-Million-Hangout.jpg",
-   "published": "2026-12-15T21:45:54+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
   }
  ]
 }
