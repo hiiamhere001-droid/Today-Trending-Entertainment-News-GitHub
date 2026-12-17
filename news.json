@@ -1,15 +1,244 @@
 {
- "generated_at": "2026-12-17T03:36:48.591008+00:00",
+ "generated_at": "2026-12-17T04:42:03.271862+00:00",
  "date_us": "2026-12-16",
  "per_site": {
-  "usmagazine.com": 17,
-  "news.meaww.com": 3,
-  "profiles.yahoo.com": 10,
+  "usmagazine.com": 18,
+  "news.meaww.com": 2,
+  "profiles.yahoo.com": 11,
   "yahoo.com": 21,
   "jang.com.pk": 4,
-  "collider.com": 8
+  "collider.com": 9
  },
  "items": [
+  {
+   "title": "Emily VanCamp and Josh Bowman Celebrate Their 8th Wedding Anniversary with Romantic Exchange: ‘It’s Always Been You’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/emily-vancamp-josh-bowman-celebrate-042514219.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e234c562b2f4ca48789d1c8b7ecef9215484e855de46d472052936002baee65c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F2ecdf3b6d593f0a83a64660dfb4f0c1a.jpg",
+   "published": "2026-12-17T04:25:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Tom Holland’s Fred Astaire Biopic Delayed Due to Script; ‘Everybody’s Still Working On It,’ Says Sony CEO",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/tom-holland-fred-astaire-biopic-042155683.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/bc27eb9af3338414b725b800f3d7e311fc2fa316163a36a5e601741c6efbdfae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F292ec873a326f229423a186f9e64d328.jpg",
+   "published": "2026-12-17T04:21:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘I’m going to rip their heads off’: ‘Survivor 52’ trailer sinks its teeth into venomous game play with new castaways, return of ‘Open Era’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-expands-2-hour-episodes-213000262.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/3a61e4db502f3aa4c8d3a46d4082827cd5afda2df8456c0d268b3a95c63cdf69/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgold_derby_993%2F446b7420ec1c8405474393bdb3b976ce.jpg",
+   "published": "2026-12-17T04:21:00+00:00",
+   "trending": true,
+   "trend_term": "survivor 52 cast",
+   "also": [],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "Marvel’s ‘Avengers: Doomsday’ Rollout Is An Entertaining Disaster",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-avengers-doomsday-rollout-entertaining-042100083.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/cc6de0973c8b21089b1ac734831ac1fdc90c71a0d530df7756465c381a2c818c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F5aa5163fcfcb2466649d594cbda21f97.jpg_up.jpg",
+   "published": "2026-12-17T04:21:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "People Who've Met Celebs Are Revealing What They're Actually Like",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/people-whove-met-celebs-revealing-041602315.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/00d1e591f0269223e886812b3a8467310e74fda7b8103f11166a427e7e4660e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F2d1c9a0a8e82d9f80d627f35b83a04ef.jpg",
+   "published": "2026-12-17T04:16:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "FX's 7-Episode Thriller Miniseries From 'The OA' Creators Is the Perfect Winter Binge",
+   "url": "https://collider.com/murder-at-the-end-of-the-world-fx-thriller-perfect-winter-binge/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/12/a-murder-at-the-end-of-the-world-brit-marling-03.jpg",
+   "published": "2026-12-17T04:15:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "“Survivor” Crowns Newest Winner as Season 51 Ends",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-crowns-newest-winner-season-041501791.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/f576e79a1e279cad7b0b8aaa9d77a2c69a9b079fc1a491453634ec3cb30c1827/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Ffd497c40ca178b62647ad8f2853b7031.jpg",
+   "published": "2026-12-17T04:15:01+00:00",
+   "trending": true,
+   "trend_term": "survivor 52 cast",
+   "also": [],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "Prince Harry Reportedly Disagrees With Meghan Markle’s Plans for Archie and Lilibet, Leaving Duchess ‘Disappointed’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-reportedly-disagrees-meghan-041127082.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d18c602cbd1dab9568e43e1f49c2702754a62363c8fef7ce48250cc61876095b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparenting_patch_articles_990%2Ff300951f89dee08857641fcd8c1ca0eb.jpg",
+   "published": "2026-12-17T04:11:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "The Werewolf Movie That Took Its Best Idea From Aliens",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/werewolf-movie-took-best-idea-040546212.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/3d41f6f1e90b11dc8ab8a64c9becb7ff09d0cdafc8ea46c97fb841e9b85cbdc8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgiant_freakin_robot_articles_628%2Fc958446ea0812ba0ca358613e9074e18.jpg",
+   "published": "2026-12-17T04:05:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "Sonic the Hedgehog Needs To Change Its Formula When It Comes to Jim Carrey",
+   "url": "https://collider.com/sonic-the-hedgehog-4-trailer-jim-carrey-dr-robotnik-villain-again/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/sonic-the-hedgehog-4-1.jpg",
+   "published": "2026-12-17T04:03:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jennie’s New Documentary Takes Fans Behind the Scenes of Her 2026 Festival Run",
+   "url": "https://www.yahoo.com/entertainment/music/festivals/articles/jennie-documentary-takes-fans-behind-040215317.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/a54f102e440a061cd560a15f5049ca7d59623af600924a929e444a5558df69ef/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2Fa33c839e618708495dbd56a46d5449ae.jpg",
+   "published": "2026-12-17T04:02:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Survivor 52’ First Look Revealed Following Season 51 Finale On CBS",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/survivor-52-first-look-revealed-040209521.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/d4ab9e9cd1ba611c8f53478be956ec8a158fdd3161301dcc51e50f4216ee5159/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2Fe192fd454ff85962206b7903024673c2.jpg",
+   "published": "2026-12-17T04:02:09+00:00",
+   "trending": true,
+   "trend_term": "survivor 52 cast",
+   "also": [],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "5 High Fantasy Shows From the 2010s That Are Perfect From Start to Finish",
+   "url": "https://collider.com/high-fantasy-shows-2010s-perfect-start-to-finish/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/01/collage-maker-07-jan-2023-12-44-pm.jpg",
+   "published": "2026-12-17T04:01:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Adam Driver Claims Lena Dunham Never Asked Him To Return To ‘Girls’ Revival",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/adam-driver-claims-lena-dunham-040000036.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d241191bcbd752dc5d1b0a661e6bc4ef8fc10b56e2e156e175fb3c2418ce9c2a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F4769d9c958bbc00b2de45c3a6262df9a.png_up.jpg",
+   "published": "2026-12-17T04:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Patrick Stewart’s Sci-Fi Masterpiece Is a Streaming Hit Decades After Its Debut",
+   "url": "https://collider.com/star-trek-the-next-generation-best-series-streaming-hit/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/patrick-stewart.jpg",
+   "published": "2026-12-17T03:59:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Prince William’s ‘Guard Goes Up’ At One Podcast Question, Body Language Expert Claims",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-guard-goes-one-033000383.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4548a1cd27fa24c6fb254a7c187b5a85c2d5c0f6ec57be9e4f6f07bb8d9ab0db/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Febe3ed5e8bcf058b09fabcaaed4cec65.jpg",
+   "published": "2026-12-17T03:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Jumanji: Open World’ Red Carpet: Dwayne Johnson, Nick Jonas, Kevin Hart & More",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/jumanji-open-world-red-carpet-032854034.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/8c3eb8d0bc7c88d47089f65451d2569d0b1185f1105ca554d9157db2aba2fa39/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F4751e3dcf4783a9c24dc6da2a062c3e6.jpg",
+   "published": "2026-12-17T03:28:54+00:00",
+   "trending": true,
+   "trend_term": "dwayne johnson",
+   "also": [],
+   "trend_score": 200,
+   "mw": [
+    "Big move"
+   ]
+  },
   {
    "title": "19 Hilarious Celeb Replies From Ask Me Anything Posts You Have To See",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/19-hilarious-celeb-replies-ask-031602312.html",
@@ -1107,6 +1336,55 @@
    "mw": []
   },
   {
+   "title": "New Details Emerge on Search for Travis Turner, Marshals Reveal 'Sightings'",
+   "url": "https://www.usmagazine.com/sports/news/u-s-marshals-reveal-multiple-travis-turner-sightings/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/03/District-of-Missing-Football-Coach-Has-History-of-Staff-Charged-With-Sex-Crimes.jpeg?crop=0px%2C108px%2C1365px%2C772px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-16T21:50:17+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Girl, 13, and Dad Killed by His Girlfriend in Horrific Murder-Suicide: What to Know About Case",
+   "url": "https://www.yahoo.com/news/us/articles/girl-13-dad-killed-girlfriend-214716486.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/45315073e9f3d674be395dc90e90ddd17d6b924af12d4a5e7e9de3f5bed58561/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F5c1713fd6997da1d6709f861f9ba1141.jpg",
+   "published": "2026-12-16T21:47:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Duggars React to Former IBLP Leader Bill Gothard's Death: Jill, Jinger and More",
+   "url": "https://www.usmagazine.com/celebrity-news/news/duggars-react-to-bill-gothards-death-jill-jinger-and-more/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Duggars-React-to-Bill-Gothard-Death.jpg",
+   "published": "2026-12-16T21:41:57+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
    "title": "Michelle Obama and Barack Obama say Gen Z is making dating too complicated",
    "url": "https://www.yahoo.com/entertainment/celebrity/article/michelle-obama-and-barack-obama-say-gen-z-is-making-dating-too-complicated-212932855.html",
    "source": "yahoo.com",
@@ -1169,10 +1447,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Angelina-Jolie-and-Brad-Pitt-Daughter-Shiloh-Begs-for-Privacy-in-1st-Comment-GettyImages-1354144021.jpg",
    "published": "2026-12-16T21:27:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1328,12 +1608,11 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kaia-Gerber-and-Lewis-Pullman-Split.png?crop=0px%2C16px%2C2000px%2C1130px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-16T20:57:54+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 2 sites",
    "also": [
-    "news.meaww.com",
-    "yahoo.com"
+    "news.meaww.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": [
     "Split",
     "Big move"
@@ -1634,12 +1913,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Autumn-Paeglis-Man-Accused-of-Killing-Girlfriend-as-Her-6-Year-Old-Daughter-Tried-to-Stop-Him.jpg?crop=0px%2C0px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-16T19:39:08+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Death",
     "Sudden"
@@ -1704,12 +1981,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/father-son-identified-metrolink-murder-suicide-.jpg?crop=0px%2C20px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-16T19:26:43+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -2952,10 +3227,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/d8d78842d84a5f10db7129c23ead4c857b677d68208d5cea1dcd4d51c1bb227d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F3a576f4656902f3834af5a79fd878163.jpg",
    "published": "2026-12-16T16:16:01+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "dwayne johnson",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Split",
     "Accident"
@@ -7491,10 +7766,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/6acb59effdac142d25cfd7f167a583059ad2105551c8f05ea2291b9959b44d25/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fd34cb5d1c5f7ad726bbd177a5ff55507.jpg",
    "published": "2026-12-15T17:43:01+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death"
    ]
@@ -9338,131 +9615,6 @@
    "mw": [
     "Death"
    ]
-  },
-  {
-   "title": "Christina Aguilera Shares Rare Photo of Family Outing With 12-Year-Old Daughter Summer and Fiancé Matthew Rutler at Hockey Game",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/christina-aguilera-shares-rare-photo-044015050.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/04e03ecfc049502ecf55f471895f06750b2ce9a559a2c1ca0aae348564afe0fc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fparenting_patch_articles_990%2F0c2a4163693f04772204315736decf6e.jpg",
-   "published": "2026-12-15T04:40:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Justin Timberlake documentary leaves viewers baffled: ‘Who thought this was going to be good for his public image?!’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-documentary-leaves-viewers-160259670.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e3d21f2939b80cc2cabc56b7f15a55c92378b08befdee45fb7f06a7a2f850c76/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2F8fe593d3722e72a5fd5df76a8920898f.jpg",
-   "published": "2026-12-15T04:35:53+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Vico Escorcia Announces She’s Leaving “Days of Our Lives ”After 2 Seasons, Calls It ‘A Transformative Experience’",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/vico-escorcia-announces-she-leaving-043525014.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/2c5ac8674f74d4cb60bd360a6812802f4de23b500eeb9908f8c71103abd8e242/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F759f3475d5f30be1ad11d57e2afb4e9c.jpg",
-   "published": "2026-12-15T04:35:25+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "‘Bridgerton’ Star Nicola Coughlan Makes Rare Confession About Her Age-Gap Romance",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/bridgerton-star-nicola-coughlan-makes-043000376.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/9b599fd7513672a38eaa6d9a589d7fdaa82cc2dc4674c67e21707b9c9f71872f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F938b32563ccc8fbad7f7549ee96e7e88.jpg",
-   "published": "2026-12-15T04:30:00+00:00",
-   "trending": true,
-   "trend_term": "nicola coughlan · covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Harry Potter Meets ‘Buffy’ in Netflix’s Most-Watched Show of All Time",
-   "url": "https://collider.com/wednesday-netflix-most-watched-harry-potter-meets-buffy/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-hbo-series-1.jpeg",
-   "published": "2026-12-15T04:16:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The 10 Best Road Movies of All Time, Ranked",
-   "url": "https://collider.com/best-road-movies-all-time-ranked/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/little-miss-sunshine-2006.jpg",
-   "published": "2026-12-15T04:11:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Marvel Posts Tribute to Patrick Stewart: ‘With Love and Gratitude, Your Students’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/marvel-posts-tribute-patrick-stewart-040509889.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/fba29a9143bc8bca79df6b570621ef7e95685d32b191a31380edb5c3dee90529/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2Fa239b58a1f6ecc07b2d9f4e4f81007c8.jpg",
-   "published": "2026-12-15T04:05:09+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "‘The Voice’ Crowns a New Winner: Find Out Who Won Season 30",
-   "url": "https://www.usmagazine.com/entertainment/news/the-voice-crowns-a-new-winner-find-out-who-won-season-30/",
-   "source": "usmagazine.com",
-   "category": "TV",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/the-voice-season-30-judges.jpg?crop=0px%2C188px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-15T04:02:12+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Brad Paisley revives 2007 cricket prank as he sends Taylor Swift hilarious 37th birthday wish",
-   "url": "https://news.meaww.com/brad-paisley-revives-2007-cricket-prank-as-he-sends-taylor-swift-hilarious-37th-birthday-wish",
-   "source": "news.meaww.com",
-   "category": "Celebrity",
-   "image": "https://media.pubninja.com/articles/brand-5/covers/1797304296511_91c6825cc88e.jpg",
-   "published": "2026-12-15T03:47:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   }
  ]
 }
