@@ -1,15 +1,209 @@
 {
- "generated_at": "2026-12-18T01:50:28.518845+00:00",
+ "generated_at": "2026-12-18T02:42:12.978913+00:00",
  "date_us": "2026-12-17",
  "per_site": {
-  "usmagazine.com": 19,
-  "news.meaww.com": 2,
-  "profiles.yahoo.com": 11,
+  "usmagazine.com": 16,
+  "news.meaww.com": 3,
+  "profiles.yahoo.com": 10,
   "yahoo.com": 20,
   "jang.com.pk": 8,
   "collider.com": 10
  },
  "items": [
+  {
+   "title": "Every White Boy Of The Month From This Year",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/every-white-boy-month-023102820.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/655d24b9853031c57104351a0e39b10ba295eacc1d4e9e0173cbf659b0edfb60/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2Fee256ed11ff9767a28e13c3decd54230.jpg",
+   "published": "2026-12-18T02:31:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Father Who Lost His Son in a Hockey Team Bus Crash May Cancel Netflix Over ‘The Sticks’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/father-lost-son-hockey-team-023026400.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/74140f40fbcc605830939fe67f6252fe3d59630602b5ba7958a132ab7f55b67a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F499ce5f70ac2fed99cf325cfc8e9c948.jpg",
+   "published": "2026-12-18T02:30:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "Forget ‘Landman,’ Billy Bob Thornton’s 98-Minute Crime Thriller Officially Resurrects on Streaming",
+   "url": "https://collider.com/billy-bob-thornton-faster-streaming-success-paramount-plus-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/billy-bob-thornton.jpg",
+   "published": "2026-12-18T02:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Clive Owen Reveals His ‘Big Fear’ About Playing JonBenét Ramsey’s Father",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/clive-owen-reveals-big-fear-023000996.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/973699be127a247c7290d9252932a5e97c96fccdcf0cacaafad1736d7f5fea12/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F87db123b65d2fb5a3e42b733176918c4.jpg",
+   "published": "2026-12-18T02:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Justin Timberlake Felt ‘Abandoned’ After Wife Jessica Biel Took on TV Role That Kept Her from Joining Him on His World Tour",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-felt-abandoned-wife-023000258.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/9fa9784e86f9480c316ae42790340b4cb768bda44202e3340de2875636bbb9cd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F5f202bc00e2166b8c96345ab6817cfc4.jpg",
+   "published": "2026-12-18T02:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding",
+    "Big move"
+   ]
+  },
+  {
+   "title": "Woman accused of shooting at Rihanna’s home sought advice from ChatGPT, court records show",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/woman-accused-shooting-rihanna-home-021912878.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/350958271b164497b4cfcf72e2e844be9a07f1d3ff4fdb0a431603e6b4b1ea62/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_guardian_765%2F71d41e8158ff8fdf71ca0390a811e9bc.jpg",
+   "published": "2026-12-18T02:19:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "Alix Earle Slams ‘Frosting Gate’ After Birthday Party Photos Spark Debate Online: ‘Y’all Should Really Feel Silly’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/alix-earle-slams-frosting-gate-021801176.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/3efebe2f49b2dce858abcb2b6a429e233ff7d7744cd4f45e47db5ea985e6f632/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Ff5ef77228c8c1ed1ab5bdb2454743fc0.jpg",
+   "published": "2026-12-18T02:18:01+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Rainn Wilson Says 'The Office' Paid His Student Debt and Got Him a House",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/rainn-wilson-says-office-paid-021556914.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/de22d14f82084e9c45b7e47195c8f46c45d6b3f038a31fce9c6a1f52500ff5d8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F2ad98a1a789dc5faef7cec68ebcfe15d.jpg",
+   "published": "2026-12-18T02:15:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "2026-27 Premiere Dates For New & Returning Series On Broadcast, Streaming & Cable",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/2026-premiere-dates-returning-series-170000967.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/b9544869f582b915ee86616ef428ffc2ca9b84df2886b02ccb046628fce0e7d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F892f10f444fc0fae4067647480c520d6.jpg",
+   "published": "2026-12-18T02:15:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ronen Rubinstein Is Officially Coming to ‘9-1-1: Nashville’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/ronen-rubinstein-officially-coming-9-021517974.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/379ae919c1868520c06ee6a296646d9e91037aec668bf23b933c34ebc28f8391/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F75f39c966d1c5c1352b5b6cd5178f242.jpg",
+   "published": "2026-12-18T02:15:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "BREAKING: Pat Vegas, Founder of Redbone, Has Died",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/breaking-pat-vegas-founder-redbone-020456557.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/c9373b7ed6da584eb40b05d6eed80cd136f6759d98864e69a8632401a4923253/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fnative_news_online_articles_488%2Ffa6ac1e2e7a30f3694c514430c4ba44c.png_up.jpg",
+   "published": "2026-12-18T02:04:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Justin Timberlake says he was abused as a child. Why his story matters",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-says-abused-child-020343109.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/f1d6a34efd1687c91b85ecc38489b1d4352ce257177707cc706fbf3bcc5b97a9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcnn_articles_875%2F71f5e5ec88fbfbd56ddee84d1c3b5ca4.jpg_up.jpg",
+   "published": "2026-12-18T02:03:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "HBO Max’s 5-Season Period Drama Makes ‘Downton Abbey’ Feel Small",
+   "url": "https://collider.com/hbo-max-downton-abbey-replacement-the-vow-la-promesa-series/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/la-promesa-3.jpg",
+   "published": "2026-12-18T02:03:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kit Harington Addresses Jon Snow’s Potential ‘Game of Thrones’ Return After Scrapped Spin-Off Plans",
+   "url": "https://collider.com/game-of-thrones-jon-snow-return-kit-harington-comments/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2022/10/gameofthrones-1.jpg",
+   "published": "2026-12-18T02:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Elton John lights up the stage at rare concert for Spotify Billions Club",
    "url": "https://www.yahoo.com/entertainment/music/concerts/articles/elton-john-lights-stage-rare-014028419.html",
@@ -216,12 +410,10 @@
    "category": "Movies",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/the-batman-robert-pattinson.jpg",
    "published": "2026-12-18T00:37:01+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Big move"
    ]
@@ -418,10 +610,10 @@
    "category": "Celebrity",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-lord-of-the-rings-return-of-the-king-aragorn.jpg",
    "published": "2026-12-18T00:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "kate winslet",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -1180,6 +1372,19 @@
    "mw": []
   },
   {
+   "title": "Jinger Duggar Clarifies False Story About Being Beaten by Husband Jeremy",
+   "url": "https://www.usmagazine.com/celebrity-news/news/jinger-duggar-recalls-false-story-about-alleged-abuse/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jinger-Duggar-Recalls-False-Abuse-Story-From-Jeremy-Honeymoon.jpg?crop=0px%2C141px%2C1500px%2C847px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-17T20:23:48+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "'Doomsday' star Simu Liu spills on wife's favorite Avenger | Exclusive",
    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/doomsday-star-simu-liu-spills-201828629.html",
    "source": "yahoo.com",
@@ -1199,6 +1404,35 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/off-campus.jpg",
    "published": "2026-12-17T20:18:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Skeletal Remains Found in Shallow Grave 50 Years Ago Identified as Missing Mom",
+   "url": "https://www.usmagazine.com/crime-news/news/remains-found-in-shallow-grave-identified-as-missing-mother/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Woman-Found-Buried-in-Shallow-Grave-50-Years-Ago-Now-Identified-.jpg?crop=0px%2C27px%2C1000px%2C565px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-17T20:17:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Ellen Pompeo's New Role Revealed After Reduced 'Grey's Anatomy' Appearances",
+   "url": "https://www.usmagazine.com/entertainment/news/ellen-pompeo-books-new-role-after-reduced-greys-appearances/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/10/175545_0237.jpg?crop=0px%2C97px%2C3000px%2C1696px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-17T20:16:01+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1251,6 +1485,19 @@
    "category": "Awards",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/2026-screen-awards-nominations.jpg",
    "published": "2026-12-17T20:13:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Thomas Markle's Lawyers Agree to Order Restricting Child Porn Material Access",
+   "url": "https://www.usmagazine.com/celebrity-news/news/thomas-markles-lawyers-agree-to-joint-protective-order/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Thomas-Markles-Lawyers-Agree-to-Joint-Protective-Order-Restricting-Access-to-Child-Porn-Materials2.jpg",
+   "published": "2026-12-17T20:12:25+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -1338,6 +1585,23 @@
    ]
   },
   {
+   "title": "Inside Pregnant 'DWTS' Pro Witney Carson's Tropical Family Christmas Getaway",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/inside-pregnant-dwts-pro-witney-carsons-christmas-getaway/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Witney-Carson-Christmas-Vacation-2.jpeg",
+   "published": "2026-12-17T20:00:51+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
    "title": "Star Trek Officially Sets Release Date for New 6-Movie 4K Collection",
    "url": "https://collider.com/star-trek-the-original-motion-picture-collection-4k-release/",
    "source": "collider.com",
@@ -1388,6 +1652,55 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Jenny Mollen Shares Coparenting Update Amid Jason Biggs Separation",
+   "url": "https://www.usmagazine.com/celebrity-moms/news/jenny-mollen-gives-update-on-coparenting-with-ex-jason-biggs/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Jason-Biggs-and-Jenny-Mollen-Coparenting-UpdateGettyImages-1164271019.jpg?crop=0px%2C109px%2C2000px%2C1131px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-12-17T19:51:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
+   "title": "Celebrity Deaths of 2026: Michael Durrell and More Stars Who Died This Year",
+   "url": "https://www.usmagazine.com/celebrity-news/pictures/celebrity-deaths-of-2026-grateful-deads-bob-weir-and-more-stars-we-lost/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Beverly-Hills-90210-and-Matlock-Actor-Michael-Durrell-Dead-at-Age-87-1.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-17T19:45:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "U.S. Marshal Makes New Revelation About Missing Coach Travis Turner’s Phone",
+   "url": "https://www.usmagazine.com/sports/news/u-s-marshal-makes-new-revelation-about-travis-turners-phone/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2025/12/High-School-Football-Coach-Travis-Turner-Goes-Missing-Amid-Child-Porn-Investigation-Timeline-2.jpg?crop=0px%2C102px%2C1453px%2C820px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-12-17T19:38:10+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ]
   },
   {
    "title": "Live Aid music promoter Harvey Goldsmith dies aged 80",
@@ -1501,6 +1814,21 @@
    "mw": []
   },
   {
+   "title": "Influencer, 26, Reveals Horrific Burns After 3-Hour Session in Tanning Bed",
+   "url": "https://www.usmagazine.com/celebrity-body/news/influencer-reveals-horrific-burns-after-3-hour-tanning-session/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Influencer-26-Reveals-Horrific-Burns-After-3-Hour-Session-in-Tanning-Bed-My-Skin-Was-Stinging.jpg",
+   "published": "2026-12-17T19:25:18+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
    "title": "Joy Behar, 84, makes decision on future at The View after prolonged absence",
    "url": "https://www.yahoo.com/entertainment/tv/articles/joy-behar-84-makes-decision-192052211.html",
    "source": "yahoo.com",
@@ -1526,6 +1854,23 @@
    "trend_score": 0,
    "mw": [
     "Sudden"
+   ]
+  },
+  {
+   "title": "Husband Sentenced for Killing Ballerina Wife Remembered as a 'Bright Light'",
+   "url": "https://www.usmagazine.com/crime-news/news/husband-sentenced-for-shooting-ballerina-wife-colleen-hoopes/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Man-Sentenced-for-Shooting-Ballerina-Wife-to-Death-at-Arizona-Home-1.jpg",
+   "published": "2026-12-17T19:20:50+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
    ]
   },
   {
@@ -1561,10 +1906,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/the-view-whoopi-goldberg.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-17T19:18:36+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1668,12 +2015,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2211659879-boy-dies-grandparents-vehicle-hit.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-17T18:46:05+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -1685,12 +2030,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Dan-Ewing-GettyImages-132043054.jpg?crop=0px%2C2px%2C1333px%2C752px&resize=1000%2C563&quality=55&strip=all",
    "published": "2026-12-17T18:30:41+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -1702,12 +2045,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Love-Is-Blind-Jax-Reveals-the-Moment-She-Was-Ready-to-Date-Stew-Again-After-Calling-Off-Engagement-Love_Is_Blind_n_S11_E4_00_52_48_08R.jpg",
    "published": "2026-12-17T18:30:34+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Wedding"
    ]
@@ -1916,6 +2257,19 @@
    "category": "Celebrity",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/the-hound-of-the-baskervilles-book.jpg",
    "published": "2026-12-17T18:08:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'Avengers: Doomsday' director invites fans to debate amid mixed reviews: 'Get angry Argue'",
+   "url": "https://jang.com.pk/en/77816-avengers-doomsday-director-invites-fans-to-debate-amid-mixed-reviews-get-angry-argue-news",
+   "source": "jang.com.pk",
+   "category": "Movies",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-17/77816_110243_eng.jpg",
+   "published": "2026-12-17T23:04:42+05:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -3479,10 +3833,10 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/093971fd078e58e826d7a831c3916eb48c4da12b0808b3c91246a64a44e3ecc7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-new-harry-potter_8326.jpg",
    "published": "2026-12-17T13:00:00+00:00",
-   "trending": true,
-   "trend_term": "harry potter tv series",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -4271,7 +4625,7 @@
    "also": [
     "collider.com"
    ],
-   "trend_score": 2500,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -5417,7 +5771,7 @@
    "trending": true,
    "trend_term": "harry potter tv series",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Big move"
    ]
@@ -5527,7 +5881,7 @@
    "trending": true,
    "trend_term": "hilary duff",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -7249,7 +7603,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 2500,
+   "trend_score": 2000,
    "mw": [
     "Accident"
    ]
@@ -7978,10 +8332,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/4d6b3165b78ed4a84bcb492bce8933087909920254f06c627776e64f51973c8f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F9dcc6e58c57fc3c7baf42908ccc456de.jpg",
    "published": "2026-12-16T17:35:38+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "regina king son",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": [
     "Death"
    ]
@@ -10155,7 +10509,7 @@
    "trending": true,
    "trend_term": "harry potter tv series",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -10664,11 +11018,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/aa4c8d3547dbe29598fb25c70349f6d309abd54f05f4dc165ee5e38b9626c072/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fbd280d2531712a27596d4abee5417b4c.jpg",
    "published": "2026-12-16T06:02:27+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "regina king son · covered by 2 sites",
    "also": [
     "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -11211,239 +11565,6 @@
    "published": "2026-12-16T02:50:30+00:00",
    "trending": true,
    "trend_term": "cnn",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Chris Hemsworth keeps Elsa Pataky close at the Avengers: Doomsday premiere",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/chris-hemsworth-keeps-elsa-pataky-023823063.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/e67520c4975a4d3bd197dc1492750a80894d06d16d2752bd7f9e696d47e7c877/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2Fb06ccea1b96e9c032ddaa490aa681c0d.jpg",
-   "published": "2026-12-16T02:38:23+00:00",
-   "trending": true,
-   "trend_term": "elsa pataky",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jamie Lee Curtis told Oliver Hudson to ‘push the belly out’ during “Scream Queens ”sex scene",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jamie-lee-curtis-told-oliver-023224920.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/09f37b005886e477f41241d447f9464134171f6f121d64f8b51367b4c2281bb8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F0cfbb8f6005fb8881c22d7582d5795e3.jpg",
-   "published": "2026-12-16T02:32:24+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "26 Famous Faces Who Looked Completely Different Before Their \"Signature Looks”",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/26-famous-faces-looked-completely-023102640.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/83611225b880e3a6a6e06c179d737a81509990ed4ff93374606b44a064b7e912/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F49091586c453bb9afe2cf2f427e94d83.jpg",
-   "published": "2026-12-16T02:31:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Prince William’s Growing Royal Role May Stop Short Of Christmas Tradition, Former Butler Says",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-william-growing-royal-role-023000586.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/45a952601ffee24eff7396f1d04f07279b13a3e5103540ac850e69b24d9f13a2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F860ad445b096f963d01b6373239d54cb.jpg",
-   "published": "2026-12-16T02:30:00+00:00",
-   "trending": true,
-   "trend_term": "prince",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Bill Cosby Must Appear for Deposition in Sexual Assault Lawsuit by Jan. 11, Judge Rules",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/bill-cosby-must-appear-deposition-022425757.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/9d02ad5ebfb79ebdb12a963a1e2ec03263eeef5436ba1c336c35c2ea956511a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F66d94081c2a5ec7d222aa944d068eede.jpg",
-   "published": "2026-12-16T02:24:25+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Taylor Sheridan Can Deliver a Masterclass in Westerns by Remaking This Classic",
-   "url": "https://collider.com/taylor-sheridan-james-stewart-western-winchester-73/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/taylor-sheridan-1.jpg",
-   "published": "2026-12-16T02:12:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "In 1969, the Monkees appeared on The Johnny Cash Show and played a stunning, original country song",
-   "url": "https://www.yahoo.com/entertainment/music/articles/1969-monkees-appeared-johnny-cash-021123593.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/b10f9ee111f340e18764d785319f9261ef350e15730abef140932cae68ff69e1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2Fb8d66d342882e698da09b13a8c10000a.jpg_up.jpg",
-   "published": "2026-12-16T02:11:23+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Hipster guy’s surprise ranking for each of Snoopy’s relatives became a viral phenomenon",
-   "url": "https://www.yahoo.com/entertainment/articles/hipster-guy-surprise-ranking-snoopy-021045599.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e8c970c54cbe919ce6aa22bbc00659c3c9e6b02a39c05c33a09bca56b1596dd0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2F538a21423d00bc72922b150c20c0dd60.jpg_up.jpg",
-   "published": "2026-12-16T02:10:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Young people recreated the iconic ‘Peanuts’ dance, bringing wholesome joy to all ages",
-   "url": "https://www.yahoo.com/entertainment/articles/young-people-recreated-iconic-peanuts-020955917.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/73ec3fc53ae8fcd8660d4132ff8d4a7f5fb82cdcfc63ef0950120c1959f25d3b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fupworthy_219%2Ff9ad54893d996a11e88e9eb61702df2a.jpg_up.jpg",
-   "published": "2026-12-16T02:09:55+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Avengers: Doomsday’ Reviews: Here’s What Critics Are Saying",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-reviews-critics-saying-020737106.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/a5288f0a514f484fca849940507b882403a93b5ecd4fc6c754d4b49b20765ead/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2F780a7a7d7adcc4488ee2d96776b280b1.jpg",
-   "published": "2026-12-16T02:07:37+00:00",
-   "trending": true,
-   "trend_term": "regal theaters · covered by 2 sites",
-   "also": [
-    "jang.com.pk"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Jennifer Lawrence Breaks Silence on Eye-Surgery Rumors",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jennifer-lawrence-breaks-silence-eye-020040582.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/9e7f389a16e35e1012513de685d613e040857780714d55a854d091c7dada664d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2Ff3254e770da71b5f6d3ce6c6b8494524.jpg",
-   "published": "2026-12-16T02:00:40+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "David Bowie to Receive Inaugural Global Limelight Award on What Would Have Been His 80th Birthday",
-   "url": "https://www.yahoo.com/entertainment/music/articles/david-bowie-receive-inaugural-global-020033539.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/27cd3f5a0db59a2f3971ee9ea757b8ca726105f4480fef001fdca425da470cc1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F90c2f9d081fb2ec88af26935c06cfd5b.jpg",
-   "published": "2026-12-16T02:00:33+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Removed From 1,800 Theaters, Sam Rockwell’s Spy Thriller Officially Hits Major Box Office Milestone",
-   "url": "https://collider.com/wild-horse-nine-box-office-50-million-removed-from-1800-theaters/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/wild_horse_nine.jpg",
-   "published": "2026-12-16T02:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Accident"
-   ]
-  },
-  {
-   "title": "Netflix Is Officially Removing Stephen King’s Best Horror Series",
-   "url": "https://collider.com/stephen-king-castle-rock-leaving-netflix-december-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/10/netflix2.jpg",
-   "published": "2026-12-16T02:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Billie Eilish Cuts Her Hair Even Shorter Two Months After Debuting Shaggy Bob",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/billie-eilish-cuts-her-hair-015720704.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/1d53abb92ca92d92259c1a2aeb7cc827d2951cf832193c9659dbe3d3035436fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F6e0904ac7575b78d4ba7b93c433ad718.jpg",
-   "published": "2026-12-16T01:57:20+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "10 Best Apple TV Series of 2026, Ranked",
-   "url": "https://collider.com/best-apple-tv-shows-2026-ranked/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/widow-s-bay-matthew-rhys.jpg",
-   "published": "2026-12-16T01:55:12+00:00",
-   "trending": true,
-   "trend_term": "npr",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "10 Essential Gwyneth Paltrow Movies, Ranked",
-   "url": "https://collider.com/gwyneth-paltrow-movies-essential-ranked/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/emma.jpg",
-   "published": "2026-12-16T01:51:12+00:00",
-   "trending": false,
-   "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": []
