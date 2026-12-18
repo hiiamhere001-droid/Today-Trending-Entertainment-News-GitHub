@@ -1,15 +1,251 @@
 {
- "generated_at": "2026-12-18T04:43:48.449791+00:00",
- "date_us": "2026-12-17",
+ "generated_at": "2026-12-18T05:39:03.461067+00:00",
+ "date_us": "2026-12-18",
  "per_site": {
   "usmagazine.com": 18,
-  "news.meaww.com": 4,
+  "news.meaww.com": 6,
   "profiles.yahoo.com": 10,
   "yahoo.com": 20,
-  "jang.com.pk": 7,
-  "collider.com": 10
+  "jang.com.pk": 6,
+  "collider.com": 9
  },
  "items": [
+  {
+   "title": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor",
+   "url": "https://www.yahoo.com/entertainment/articles/melissa-mccarthy-brian-falcone-daughters-053151819.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/b02c1f4ae376d9a89541bff9cf609a536e2231d02769440ae58105e7cb4a5c82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Ffc7501fee85bc01b7512c4bd9757b41d.jpg",
+   "published": "2026-12-18T05:31:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/kimmel-claims-maga-fever-finally-053058559.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/2371e37d6e6b7e26e58f219e9ac0008c617b494bccb0d5d2ee574dede18f3e0b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F6e4661c9d4f372520eb06bcaacbc3d98.jpg",
+   "published": "2026-12-18T05:30:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "5 Years Later, Florence Pugh’s 133-Minute Spy Thriller Is Still an Action Masterclass",
+   "url": "https://collider.com/florence-pugh-doomsday-dune-black-widow-thriller-marvel-streaming-disney-plus-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/avengers-doomsday-yelena-belova-florence-pugh-1.jpeg",
+   "published": "2026-12-18T05:28:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "14 Years Ago, This Star Wars Scene Made Internet History for the Wrong Reason",
+   "url": "https://collider.com/star-wars-attack-of-the-clones-movie-internet-history/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/11/attack-of-the-clones-1.jpg",
+   "published": "2026-12-18T05:15:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "12 Most Powerful Gods in 'Percy Jackson and the Olympians,' Ranked",
+   "url": "https://collider.com/percy-jackson-and-the-olympians-gods-most-powerful-ranked/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/percy-jackson-season-3-artemis-hunters.jpeg",
+   "published": "2026-12-18T05:07:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Melissa McCarthy’s Jenny Packham Gown Brings Burgundy Sparkle to Golden Eve",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/melissa-mccarthy-jenny-packham-gown-050506601.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/cceee1347ae730c7e742a46fb7b4f4c03c410b1436ffc9e0f21bfd1503512c5e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2Fd5fea4526e7764ea9dbb56100668743d.jpg",
+   "published": "2026-12-18T05:05:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Matt Damon’s Near-Perfect 119-Minute Action Thriller Is Officially Being Cut From Netflix",
+   "url": "https://collider.com/matt-damon-perfect-action-thriller-bourne-identity-leaving-netflix/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bourne-identity.jpg",
+   "published": "2026-12-18T05:04:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Who's hosting the 'SNL' Christmas episode? Here's the jolly lineup",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/whos-hosting-snl-christmas-episode-050156179.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/227dc2a22202ecc43bcc9760494dc95ce260b38bbc4679bcdd7634fa1518929b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_enquirer_natl_articles_358%2Fbeb7900e1e022dccae96b9cba551c241.jpg",
+   "published": "2026-12-18T05:01:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ferrari Pre-Fall 2027: Staying in Context",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ferrari-pre-fall-2027-staying-050100921.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/b8a7546064bfcdd367f0d15df1231ab20695dfc8e50197052cf644ad5510bd19/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwwd_409%2F318a0bbaee048cb90f595c60e9ae7d3b.jpg",
+   "published": "2026-12-18T05:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "A Complete Accounting of Everyone Who Dies in Avengers: Doomsday",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/complete-accounting-everyone-dies-avengers-050005112.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/7b1d47916fc5184f600bcc6d1e8a151aca41e9038d238c33ac711577ad5a0d86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftime_72%2F06ba7ecfc780a7ac00c1cd1298ed129f.jpg",
+   "published": "2026-12-18T05:00:05+00:00",
+   "trending": true,
+   "trend_term": "loki",
+   "also": [],
+   "trend_score": 500,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Madonna enlists dance music visionary Kaytradana for new 'School' remix: listen",
+   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/madonna-enlists-dance-music-visionary-050002396.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/25af250cb7c75b511e62f14a7c429fb3eac28b2c45539d8f0bd0d5379fd28fed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fout_articles_481%2F28eb45f31b0b24e9cd7fa13dd17a02d3.png_up.jpg",
+   "published": "2026-12-18T05:00:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Nick Cannon’s Netflix Family Show Is a Real-Life Horror Film",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/nick-cannon-netflix-family-show-050000073.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/e7ac931f3623f5c55653367de05f6bc1eff3f59ce240247a0eaa1b577d2b7340/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2Ffc6abd1d34c7a7d11482ad874e7a6ea1.jpg",
+   "published": "2026-12-18T05:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The Brilliant and All-But-Forgotten Sci-Fi Movie That Nailed The “Last Person Alive” Trope 40 Years Ago",
+   "url": "https://collider.com/quiet-earth-last-person-alive-movie/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/05/the-quiet-earth-bruno-lawrence.jpg",
+   "published": "2026-12-18T04:57:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Megan Fox Shuts Down Michele Morrone Dating Rumors, Says She’s Celibate",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/megan-fox-shuts-down-michele-045000747.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/95b70f76b24661d73ca61ada90d914b96227ab5e3bbdc0d6e7085390228c57b7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Fb66f5051dc6d1d9824413f0d15e1c885.jpg",
+   "published": "2026-12-18T04:50:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "12 Years Later, Anne Hathaway’s Apple TV Sci-Fi Masterclass Is Officially a Streaming Hit",
+   "url": "https://collider.com/anne-hathaway-interstellar-apple-tv-streaming-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-end-of-oak-street.jpg",
+   "published": "2026-12-18T04:48:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jean-Claude Van Damme’s Forgotten Martial Arts Movie Surges on Streaming 38 Years Later",
+   "url": "https://collider.com/bloodsport-jean-claude-van-damme-martial-arts-cult-classic-tubi/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/jean-claude-van-damme.jpg",
+   "published": "2026-12-18T04:48:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Wishes Pour in From Erin Andrews, Charissa Thompson & More as Pregnant Brittany Mahomes Makes Public Appearance With Taylor Swift",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/wishes-pour-erin-andrews-charissa-044342122.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/65823f447aeffc4b897404a716b41f2833e078437bd4b37d38d6facd83df2bd1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fessentiallysports_articles_591%2Fd41d2ed45c066f95a2643eb58c454ec8.jpg",
+   "published": "2026-12-18T04:43:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Why Bradley Cooper Almost Quit Hollywood For Good",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/why-bradley-cooper-almost-quit-043500015.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/20850868c43e7306d42b413ab00913554ce0720844bc23f7de57577085ada79e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flooper_828%2F21a8230eb96bae78291d70757ae92db9.jpg_up.jpg",
+   "published": "2026-12-18T04:35:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Justin Timberlake Doc Director Explains Why Britney Spears Wasn’t Included",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-timberlake-doc-director-explains-043000312.html",
@@ -17,6 +253,19 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/9713bd7504ffc8270f23d20ad332eead893dbca4e765201747e5e12a335cf44d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F270ac1eb2476d5df1d8bf6d1279395e6.jpg",
    "published": "2026-12-18T04:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Justin Timberlake Drops Bombshell About Childhood Horror",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/justin-timberlake-drops-bombshell-childhood-042942970.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/df99cd5199e237c246856de92dafc90d67a19b484b95edca241fc0a93826fece/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2F8c16150f23fcb25e044f39b39aa7258a.jpg",
+   "published": "2026-12-18T04:29:42+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -614,21 +863,6 @@
    ]
   },
   {
-   "title": "Gypsy Rose Blanchard’s Summer Throwback Draws Criticism 11 Weeks After Ken Urker’s Death",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/gypsy-rose-blanchard-summer-throwback-013000451.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e2f4db68c7b5a4abc5cf231b29600d8415575afc6aea6fafd029f309493c3c52/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fd2d1166d4c4174753e386a0269c97151.jpg",
-   "published": "2026-12-18T01:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
    "title": "The Wild Comment Emily Blunt Made When She Talked With Tom Cruise About Doing Edge Of Tomorrow 2",
    "url": "https://www.yahoo.com/entertainment/movies/articles/wild-emily-blunt-made-she-013000840.html",
    "source": "yahoo.com",
@@ -674,10 +908,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/617ddc41544a7235d6c222ea3ac680e7828cca2c1dea714e12467b110828c3f4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_huffington_post_584%2F499c5ab14e5b7d25c0de744fd30b5c14.jpg",
    "published": "2026-12-18T01:16:06+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "simu liu",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -998,7 +1232,7 @@
    "trending": true,
    "trend_term": "patrick stewart",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": [
     "Death"
    ]
@@ -1167,6 +1401,23 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Gypsy Rose Blanchard Defends Posting Summer Bikini Pics After Ex Ken's Death",
+   "url": "https://www.usmagazine.com/celebrity-news/news/gypsy-rose-blanchard-defends-posting-bikini-pics-after-kens-death/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/gypsy-rose-blanchard-bikini.jpg?crop=0px%2C422px%2C1500px%2C848px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2026-12-17T22:50:11+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ]
   },
   {
    "title": "The 10 Most Essential Romance Movies of the Last 100 Years, Ranked",
@@ -1374,10 +1625,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/92597f842ddeda60669ba308aa4639477ca1f916551a07d909a7c44644e79ff5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F03bd46fbc9fad9cf0213ff443ff0173f.jpg",
    "published": "2026-12-17T22:15:09+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "simu liu",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -1402,10 +1653,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Whitney-Purvis-Is-Pregnant-Amid-20-Year-Prison-Sentence--e1797543422585.jpg?crop=0px%2C22px%2C1280px%2C723px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-17T22:13:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1415,10 +1668,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/tara-engagement.jpg",
    "published": "2026-12-17T22:10:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Wedding"
@@ -1488,11 +1743,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Mark-Zuckerberg-IG.jpg?crop=0px%2C334px%2C2000px%2C1131px&resize=1000%2C563&quality=74&strip=all",
    "published": "2026-12-17T21:50:56+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "news.meaww.com",
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -1759,12 +2015,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/mom-arrested-dirty-children-filthy-home.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-17T20:53:20+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -1815,12 +2069,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Bug-Hall-Baby.jpg",
    "published": "2026-12-17T20:43:14+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1845,12 +2097,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Tiffani-Thiessen-Laughs-Off-Raunchy-Viral-Cocktail-Video-With-Cheeky-New-Holiday-Drink-Post-Martini.jpg",
    "published": "2026-12-17T20:40:10+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -1905,10 +2155,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/521f8aa6a42ebe42322e5ac5d9285ecca1424afe9643990617ee9840a3c1e504/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F5d2fa30aa207f3d76cb8c064602ab265.jpg",
    "published": "2026-12-17T20:18:28+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "simu liu",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -2665,10 +2915,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/d960542fcfd657732698a522bb44451cb384b85a8898e21a899463da924b14c4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2F66e1ec2400b7a10298b6914e55e4c143.jpg",
    "published": "2026-12-17T18:19:01+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "anya taylor-joy",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": [
     "Big move"
    ]
@@ -3029,10 +3279,10 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/0b098c34717c3a819d128c839e3e9e7ed08dce2790063bd81a306e3b2c09ee13/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffootwear_news_642%2F87c118240cc288b2a9f6c85aad83d1a0.jpg",
    "published": "2026-12-17T17:03:49+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "anya taylor-joy",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3226,7 +3476,7 @@
    "trending": true,
    "trend_term": "super bowl 2027",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -3559,10 +3809,10 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/f1c0a0717ea513bea8e279f96594d9bce06601f5c8ef271282bcb67602e8a3f4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F2cf095cd6f14638998d2841fe9694e93.jpg",
    "published": "2026-12-17T15:49:57+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "indio falconer downey",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -3713,7 +3963,7 @@
    "trending": true,
    "trend_term": "super bowl 2027",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -3851,7 +4101,7 @@
    "trending": true,
    "trend_term": "super bowl 2027",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -4013,10 +4263,10 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/e4313b9a1c9dff773246c75781f6453d857ac3d2b80983eee30db20c0c73f08d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-mcdavdo-wd051_1281.jpg",
    "published": "2026-12-17T14:09:51+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "loki",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -4422,11 +4672,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/df887ea84cf284cb88e2229d09bfea8c0eef6d8c5e6eb70b373463d14d72d76c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F70723861aca8953a73d19514923d3554.jpg",
    "published": "2026-12-17T12:31:08+00:00",
    "trending": true,
-   "trend_term": "thunderbolts · covered by 2 sites",
+   "trend_term": "loki · covered by 2 sites",
    "also": [
     "collider.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 2500,
    "mw": []
   },
   {
@@ -5624,7 +5874,7 @@
    "trending": true,
    "trend_term": "timothee chalamet",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -5691,7 +5941,7 @@
    "trending": true,
    "trend_term": "patrick stewart",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -6043,9 +6293,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/cc6de0973c8b21089b1ac734831ac1fdc90c71a0d530df7756465c381a2c818c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F5aa5163fcfcb2466649d594cbda21f97.jpg_up.jpg",
    "published": "2026-12-17T04:21:00+00:00",
    "trending": true,
-   "trend_term": "patrick stewart",
+   "trend_term": "loki",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -6179,7 +6429,7 @@
    "trending": true,
    "trend_term": "patrick stewart",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -6814,9 +7064,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/b4d298b713a7e5dada2db3706db09dfd44c1cbabf38eee4de52fd393d404f5d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fd5c74154c1439cbf6d49fa1314f87b72.jpg_up.jpg",
    "published": "2026-12-17T00:43:14+00:00",
    "trending": true,
-   "trend_term": "captain marvel",
+   "trend_term": "loki",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -7295,10 +7545,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Heidi-Klum-and-Nicky-Hilton.png?crop=0px%2C29px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-16T22:25:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -7737,7 +7989,7 @@
    "trending": true,
    "trend_term": "patrick stewart",
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -8103,7 +8355,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 2200,
+   "trend_score": 2000,
    "mw": [
     "Accident"
    ]
@@ -8464,12 +8716,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/What-to-Watch-Before-Doomsday-MCDAVDO_WD064.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-16T18:51:05+00:00",
    "trending": true,
-   "trend_term": "when is secret wars coming out · covered by 3 sites",
+   "trend_term": "next marvel movie after doomsday · covered by 3 sites",
    "also": [
     "collider.com",
     "yahoo.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 3200,
    "mw": [
     "Big move"
    ]
@@ -9762,9 +10014,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/81a6b5f512cf91ab35a4f6d113baa77899c2b925e86be6d5585d870f10642805/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fed6ef35e1ea8f8b9c17bd66bba2b607a.jpg_up.jpg",
    "published": "2026-12-16T14:32:49+00:00",
    "trending": true,
-   "trend_term": "thunderbolts",
+   "trend_term": "next marvel movie after doomsday",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -10957,9 +11209,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/8ce743014064112fd94919265dc84ff4fc40321598ff6ee67d618ca4c7111572/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F4f62012da2e7f55fc7699ccc60b2e359.jpg",
    "published": "2026-12-16T09:24:36+00:00",
    "trending": true,
-   "trend_term": "captain marvel",
+   "trend_term": "next marvel movie after doomsday",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Big move"
    ]
@@ -11013,7 +11265,7 @@
    "trending": true,
    "trend_term": "arabella stanton",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -11265,10 +11517,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/cecb707fc424d4f45d4105efb596d3ff0377c18a8c7e2b559a6c22d4c8289b8f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2F3a6ee06c157f54704fbf3d434632ff3d.jpg",
    "published": "2026-12-16T07:06:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -11446,7 +11700,7 @@
    "trending": true,
    "trend_term": "vanessa kirby",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -11571,177 +11825,6 @@
    "mw": [
     "Death"
    ]
-  },
-  {
-   "title": "'Reacher' Meets 'The Grinch' in Alan Ritchson's Prime Video Masterclass",
-   "url": "https://collider.com/alan-ritchson-arnold-schwarzeneggers-man-with-the-bag-prime-video-hit-streaming-december-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-man-with-the-bag.jpg",
-   "published": "2026-12-16T05:34:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Avengers: Doomsday’ Star Robert Downey Jr. Issues ‘Dunesday’ Warning to Timothée Chalamet: ‘Your Days Are Numbered’",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-star-robert-downey-052817831.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/080182d0515acf704d6b94dbf73a4bebfcab0666f225f1b478c703967dd7b852/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fdc7d1e1875ee13108de774c06ffb69ca.jpg",
-   "published": "2026-12-16T05:28:17+00:00",
-   "trending": true,
-   "trend_term": "robert downey jr.",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "9 Saddest 'Far Side' Comic Strips of All Time, Ranked",
-   "url": "https://collider.com/far-side-comic-strips-saddest-ranked/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/far-side.jpg",
-   "published": "2026-12-16T05:27:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Influencer Sentenced to 4 Years in Prison for Grand Theft After Targeting Wealthy Men and Women on Dating Apps",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/influencer-sentenced-4-years-prison-052656843.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/613055d3d3907e7de27c7f8724e46c29765d46898cf649aea10ed2d071fc1f70/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F38f074605e3e76e8583fe74e43c1b5d1.jpg",
-   "published": "2026-12-16T05:26:56+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Jason Momoa says he refused to help son prepare for audition for Dune: Part Three",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jason-momoa-says-refused-help-182059090.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/2c7323f514a57a3a0c1e08d73928d96c1d18b78cede9672385e9dc0477d58026/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fee0fa516e4d34ee2f47aa795feacc803.jpg",
-   "published": "2026-12-16T05:21:16+00:00",
-   "trending": true,
-   "trend_term": "jason momoa",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "The Definitive Way To Experience This Classic Masterpiece Is as an Audiobook",
-   "url": "https://collider.com/the-odyssey-audiobook-ian-mckellen-best-version/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-odyssey-audiobook.jpg",
-   "published": "2026-12-16T05:07:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Identity of H3 Podcast’s Ethan Klein’s Mistress Allegedly Confirmed, ‘Sexual’ Affair Detailed",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/identity-h3-podcast-ethan-klein-050634933.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/cf05ed7c18b6986bdbeb456820cc4cda5147f5c5e5cfc47cb32fb29c9a08c2e7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fc578431448b2e7d3803fd29d5add1cbb.jpg",
-   "published": "2026-12-16T05:06:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "SAG-AFTRA Members Ratify 2026 Netflix Agreements for Increased Residuals",
-   "url": "https://www.yahoo.com/entertainment/articles/sag-aftra-members-ratify-2026-050159120.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "image": "https://s.yimg.com/lo/mysterio/api/13183cb04108eb647cf6d48f0e515260662a3d6a45fc9e74eed3bcf2e6c4b8ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F2a8a46ff337b21932f8a8d131ffe3682.jpg_up.jpg",
-   "published": "2026-12-16T05:01:59+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kid Cudi's 'Visions in the Night' Album: Everything You Need to Know",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/kid-cudis-visions-night-album-050044795.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/14b7362a3fc67c2c601e836386786848fb9e98b2398e0a47e9fd44aab42d540d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2Ffb4b99025655346a57f8df6b7caa1011.jpg",
-   "published": "2026-12-16T05:00:44+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Justin Timberlake Finally Addresses Britney Spears’ Abortion Claims",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/justin-timberlake-finally-addresses-britney-050000806.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/cc1b5a1720e1c88f32d09516db3d71a5cf54c6fcc7da1291acf36c4a676a91d3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F675c58a45d2efd76bc3bf7d936cfdcda.jpg",
-   "published": "2026-12-16T05:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Timothy Busfield's attorney responds as prosecutors refile charges",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/timothy-busfields-attorney-responds-prosecutors-045612108.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/a004cbcf474d0acdd5d28c7c5f77137f54890f6a6bc461242926386d6bee3fbc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2Fc28f46b4c7a8300007df589c478bc5cf.jpg",
-   "published": "2026-12-16T04:56:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jamie Dornan Says Body Dysmorphia Has ‘Plagued Me’ for ‘My Whole Adult Life,’ But Now Realizes ‘It Doesn’t Matter’: ‘I’m Not Losing Out on Jobs for Being Too Skinny’ or ‘Too Fat’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jamie-dornan-says-body-dysmorphia-044907620.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/3bc1b051947199bd8b5b3998acc31f0b0c942099b8fe2b0aa8680ef29f51d564/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F9dc40c80bc532c9bb69f190d7b811091.jpg",
-   "published": "2026-12-16T04:49:07+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "We Officially Ranked the 10 Best Sci-Fi Movies of All Time",
-   "url": "https://collider.com/best-sci-fi-movies-ranked/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/alien-1979.jpeg",
-   "published": "2026-12-16T04:48:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
   }
  ]
 }
