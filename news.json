@@ -1,15 +1,238 @@
 {
- "generated_at": "2026-12-19T13:37:29.225238+00:00",
+ "generated_at": "2026-12-19T14:28:41.303060+00:00",
  "date_us": "2026-12-19",
  "per_site": {
-  "usmagazine.com": 18,
+  "usmagazine.com": 17,
   "news.meaww.com": 4,
-  "profiles.yahoo.com": 11,
+  "profiles.yahoo.com": 13,
   "yahoo.com": 21,
   "jang.com.pk": 5,
   "collider.com": 8
  },
  "items": [
+  {
+   "title": "5 Fascinating Facts About The First-Ever Oscars",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/5-fascinating-facts-first-ever-141500892.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/531e84bb4ac8401815c09f5d655e1ac3331dac226e4f8359165628e56d6ee376/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fslashfilm_articles_873%2Fe0a9261ec43ec90314955e2751e83edc.jpg",
+   "published": "2026-12-19T14:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "There’s A Wild Doomsday Theory About Ant-Man and Cassie’s Phone Call That I’m Actually Buying",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/wild-doomsday-theory-ant-man-140553609.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/15612753be34ee82f95c8485f13948c19eadb8328b343187c7debac1f97c6093/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2F4aa6d121adbfc520826a39f657a6e696.jpg",
+   "published": "2026-12-19T14:05:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'Lord of the Rings: The Fellowship of the Ring' turns 25",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/lord-rings-fellowship-ring-turns-140551520.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/ff1c62bd715894a11dc794b3e4bb268711105ab442418cb3fa81f6c11f89d90b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2F31c1fe1b722b9c76e48c3698ac04bac4.jpg_up.jpg",
+   "published": "2026-12-19T14:05:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "5 Thriller Shows That Are Even Better Than the Books, Ranked",
+   "url": "https://collider.com/thriller-shows-better-than-books-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/hugh-laurie-in-the-night-manager.jpg",
+   "published": "2026-12-19T14:02:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "What to watch on TV this holiday break, from classics to new favorites",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/watch-tv-holiday-break-classics-140130672.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/43356ef3579548343d7d63ef129412953608c2b7b4d7d7c5cee34946602b0acf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Fba6b6f15d3f82a0a60878de7f0baaf14.jpg",
+   "published": "2026-12-19T14:01:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Chris Harrison Reveals His Holiday Plans With Wife Lauren Zima",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/chris-harrison-reveals-holiday-plans-140029789.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/1f4797aeb59992f1b1019584ef1743311e66baa29bd53f71ef8f106ee135df14/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F99874656a380a5646ea4e3e9476ac8ba.jpg",
+   "published": "2026-12-19T14:00:29+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘The Incredibles’ Director’s New Sci-Fi Detective Movie Is Officially a Netflix Streaming Hit",
+   "url": "https://collider.com/netflix-ray-gunn-brad-bird-animated-sci-fi-movie-streaming-debut/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ray-gunn-sam-rockwell-2.jpg",
+   "published": "2026-12-19T14:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meghan’s Alleged Response to Claims She’s ‘Trying to Copy’ Kate Revealed: ‘That’s Just Spiteful Garbage’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-alleged-response-claims-she-140000126.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4784d48378266fa6a6a0a6fe5769bdcbf56f08dc97f79d231e99ddb9d1d03143/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstylecaster_935%2Ff3562029e0ddc9ed11d99df5af18d1da.jpg",
+   "published": "2026-12-19T14:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "28 Memes And Jokes That Anyone Can Relate To",
+   "url": "https://www.yahoo.com/entertainment/articles/28-memes-jokes-anyone-140000254.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e775e7fbd4c3b0ac40c5c7778cccc1451f1152d044faed0b35d2c334e1b03b8c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fknow_your_meme_909%2Fc458fa486d0cc0c8469b2a1d59f7c390.jpg",
+   "published": "2026-12-19T14:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Matthew McConaughey and His Daughter Vida, 16, Reveal Their ‘Unwritten Family Rule’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/matthew-mcconaughey-daughter-vida-16-140000653.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/57f3e6fe0f978054ae1348cc6fbfab630fba7cbe0e3fbd5746647fd3f557f0fd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F5df4cbb269630a055676b9e2f0ff818e.jpg",
+   "published": "2026-12-19T14:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "How a Two-Line Audition Led Jamie Roy to His Leading Man Turn in ‘Outlander: Blood of My Blood’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/two-line-audition-led-jamie-140000153.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/73f88c1adb50bd999be5c3843c6b3598d373378878e8a9a1aba2a03196f3804a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2F903b10ea6cbce3cc9a1c6623a33c3cd1.jpg",
+   "published": "2026-12-19T14:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "8 Classic Adventure Books That Are Still Perfect From Start to Finish",
+   "url": "https://collider.com/classic-adventure-books-perfect-start-to-finish/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-hobbit-book-cover-1.avif",
+   "published": "2026-12-19T13:46:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Harrison Ford’s Big-Budget Sci-Fi Adaptation Is Being Cut From Free Streaming",
+   "url": "https://collider.com/harrison-ford-sci-fi-enders-game-leaving-tubi-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/harrison-ford-enders-game-still.jpg",
+   "published": "2026-12-19T13:45:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "This American Pickers Collector Had A Change Of Heart And Sold Two Shirts For $260",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/american-pickers-collector-had-change-134500333.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/a2ad51a0365caff639ef443b101f2abdd7d92ffa8c541476c7b552ef0651036a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flooper_828%2F938b2f03acfa8c5da16e84a59dbec6a2.jpg",
+   "published": "2026-12-19T13:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Christina Haack shows off sculpted abs in bikini",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/christina-haack-shows-off-sculpted-134048746.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/9df942928a14e6e75f4b2b357b73b6ad2b0693be03ce16cd47e47d04b0b9a55e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F5c5d514a1aaba3b5986715d209f25ca0.jpg",
+   "published": "2026-12-19T13:40:48+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "He’s Visited North Korea, Iraq and Syria — Now Travel YouTuber Simon Wilson Reveals Why Fatherhood Changed the Risks He Takes (Exclusive)",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/visited-north-korea-iraq-syria-134000987.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/9969955cbeb5127a1c09d8ea5b015fd11ebab213718d1aef6f4276681348afca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fc92d55c02bd21a03f4fac46e27cb63c5.jpg",
+   "published": "2026-12-19T13:40:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ryan Seacrest, 51, Wows Fans With Workout Results in Head-Turning New Photos",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ryan-seacrest-51-wows-fans-133731718.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/6ccdd53cbddc49100ea5bcb5937e48157b0be039ea08e0b79fbf66e8fdc89fad/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcloser_weekly_articles_556%2F4978c44ebc255d986f5e65a4e2c68dc9.jpg",
+   "published": "2026-12-19T13:37:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
   {
    "title": "Prince William confirms Australia as Earthshot 2027 host in official announcement",
    "url": "https://jang.com.pk/en/77899-prince-william-confirms-australia-as-earthshot-2027-host-in-official-announcement-news",
@@ -457,10 +680,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/fc1864849321e10112d26c5c78d564f916554cd619b75eab3b0e47576469321e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2F2168ad1b44c9eeea8e19873a02f8ecf4.jpg",
    "published": "2026-12-19T11:48:58+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "jang.com.pk"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Sudden"
    ]
@@ -1245,10 +1470,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Ryan-Seacrest-Shows-Off-Chiseled-Physique-in-Sizzling-Snaps.jpg",
    "published": "2026-12-19T07:01:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -4272,10 +4499,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/morning-joe-willie-geist.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-18T18:10:37+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "wcco-tv",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 100,
    "mw": [
     "Big move"
    ]
@@ -4421,7 +4648,7 @@
    "trending": true,
    "trend_term": "will there be a season 5 of tulsa king?",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -6355,7 +6582,7 @@
    "trending": true,
    "trend_term": "christina haack",
    "also": [],
-   "trend_score": 100,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -11862,179 +12089,6 @@
     "usmagazine.com"
    ],
    "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "How Jimmy Kimmel's New Contract Times Out With Donald Trump’s Presidency",
-   "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/jimmy-kimmels-contract-times-donald-142715137.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/0a9c7cefb943c213f30e17a5c1b7314828b8ee4e2384b21b3bf53344ca5aac92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2Fb2071121fc9bd52552bdf1a0daa76427.jpg",
-   "published": "2026-12-17T14:27:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Dolly Parton to Receive Posthumous Tom Hanks Caregiver Champion Award For Her Career-Long Dedication to Military Veterans",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dolly-parton-receive-posthumous-tom-142256993.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/798b59d7e48252b88415979fdd37719c7227b27de0189ee335e82778078ec4d9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F54d04c16783f317d7f799dc9647bf7c6.jpg",
-   "published": "2026-12-17T14:22:56+00:00",
-   "trending": true,
-   "trend_term": "tom hanks · covered by 2 sites",
-   "also": [
-    "news.meaww.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death",
-    "Illness"
-   ]
-  },
-  {
-   "title": "Apple TV’s ‘Bosch’ Meets ‘Mindhunter’ Crime Thriller Officially Renewed for Season 2",
-   "url": "https://collider.com/nocturne-season-2-renewed-apple-tv/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/nocturne-rory-culkin.jpg",
-   "published": "2026-12-17T14:21:36+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Monica Barbaro Says She Had to ‘Suss Out’ Whether Real-Life “Artificial ”Counterpart Mira Murati Was ‘Trustworthy’ While Playing Her",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/monica-barbaro-says-she-had-141952505.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/81c50dc93ad38e8df1b2ebfacd8a041e514f78fcfdee3eb51c310f6781703f61/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F89cb6e1729b2bb094eac2bf05352e101.jpg",
-   "published": "2026-12-17T14:19:52+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Stars — They're Just Like Us!",
-   "url": "https://www.usmagazine.com/celebrity-news/pictures/stars-theyre-just-like-us-20131610/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/STLJU-Nick-Jonas.jpg?w=800&h=450&crop=1&quality=86&strip=all",
-   "published": "2026-12-17T14:07:09+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘The Siders 16: Ohio House of Horrors’ Sheds Light on Elizabeth and Gary Siders Jr.’s Marriage",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/siders-16-ohio-house-horrors-140050726.html",
-   "source": "profiles.yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/8f9a6aa3c4af189ad103b6c222abd4660a20290edb24b4b1b43ef3a0afdbfa6a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fc05994e72bcc771cb59b9f759fd3d00f.jpg",
-   "published": "2026-12-17T14:00:50+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Erin Andrews, 48, says she's 'not having any luck' having baby No. 2",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/erin-andrews-48-says-shes-134656978.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/f3254725ec351bfdbde6bffb6325dae8cb42b1bbda860488d0149993e224f80e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F638c656943221ae2861d75228dd00faf.jpg",
-   "published": "2026-12-17T13:46:56+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Who Is Taylor Searels? What to Know About Shane Gillis' New Girlfriend",
-   "url": "https://www.usmagazine.com/celebrity-news/news/who-is-taylor-searels-what-to-know-about-shane-gillis-girlfriend/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2190876800.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-17T13:45:10+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "US, Canadian box office roared back in 2026 as media underwent transformation",
-   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/2026-box-office-roared-back-111515622.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/cd1f2b8c9f404cd2c5087898d7bd9d42e8487c6ae219a22d123fa215fedf46c8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freuters.com%2F8e70c125c2d1b4ac0caa136338d0f40e.jpg_up.jpg",
-   "published": "2026-12-17T13:44:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "‘Avengers: Doomsday’ Is The 21st-Best MCU Movie By IMDB Reviews",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/avengers-doomsday-21st-best-mcu-133845854.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/d7c58704b64b714e53ae2d22604d4edf3de4dbbb498549945f32490b1daa417f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F255b1118aa71dc8e620db50d953343de.jpg_up.jpg",
-   "published": "2026-12-17T13:38:45+00:00",
-   "trending": true,
-   "trend_term": "joseph quinn",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Leonardo DiCaprio Narrating Doc About Chief Raoni With Angelina Jolie on Board as Executive Producer",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/leonardo-dicaprio-narrating-doc-chief-133842622.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/7363c2cfa748eb8eb5cb8343011a5061199cd0dbfe7c90abacd578e6af3bc2ac/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F2afd55c1360f32f14ab2fe9b6301bad2.jpg_up.jpg",
-   "published": "2026-12-17T13:38:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "A Quiet Place 3 Star Got A ‘Rude Awakening’ On Set (But The Reason Makes Me Pumped For The Film)",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/quiet-place-3-star-got-133841846.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/94f22cae39244c8e252779c21d8b568f8ff1ecc858708cf526b87a0694172837/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2Fe4cb8e36d0b779fd9e52cf14335f76f1.jpg",
-   "published": "2026-12-17T13:38:41+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
    "mw": []
   }
  ]
