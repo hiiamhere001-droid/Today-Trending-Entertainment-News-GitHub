@@ -1,15 +1,191 @@
 {
- "generated_at": "2026-12-20T05:31:18.312421+00:00",
+ "generated_at": "2026-12-20T06:46:03.933524+00:00",
  "date_us": "2026-12-20",
  "per_site": {
-  "usmagazine.com": 17,
-  "news.meaww.com": 3,
-  "profiles.yahoo.com": 9,
-  "yahoo.com": 15,
-  "jang.com.pk": 10,
+  "usmagazine.com": 15,
+  "news.meaww.com": 4,
+  "profiles.yahoo.com": 8,
+  "yahoo.com": 17,
+  "jang.com.pk": 9,
   "collider.com": 10
  },
  "items": [
+  {
+   "title": "Historic hall 'perfect spooky setting for film'",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/historic-hall-perfect-spooky-setting-062826775.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/a30dddf2b11f227e1fa2174f79585dd0446c1243a9e5c3f3b254a6904d222ba3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fc1a14f13e2b221e8fb07efb40348cbd4.jpg",
+   "published": "2026-12-20T06:28:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding",
+    "Big move"
+   ]
+  },
+  {
+   "title": "SNL’s Tucker Carlson Rages at ‘Anti-Capitalist Person of Color’: The Grinch",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-tucker-carlson-rages-anti-062445083.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/d6ac182e3e279a78de8890aaa2316f46483f68f5b216d86ea859e7b9ba0a097a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Frollingstone.com%2F189b39bf19f7a2e5a9046b4ebabb5865.png_up.jpg",
+   "published": "2026-12-20T06:24:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Timothée Chalamet addresses ballet controversy, Oscar loss on 'SNL'",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/timoth-e-chalamet-addresses-ballet-062018820.html",
+   "source": "yahoo.com",
+   "category": "Awards",
+   "image": "https://s.yimg.com/lo/mysterio/api/da09f1f67dd3d8834d953253ceb976a134f75e9ed8db409e024e6b047d56509f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F9787985c5fe598d066b61f03504b46db.jpg",
+   "published": "2026-12-20T06:20:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Illustrator says stage RSC adaptation is 'surreal'",
+   "url": "https://www.yahoo.com/entertainment/articles/illustrator-says-stage-rsc-adaptation-061902976.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/c59d5066dd94c1674eced0e7d74fb7e8c1e06268253fece7726ab445550fcecf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F3546fee5bff8385c1fa633e66ad91b6f.jpg",
+   "published": "2026-12-20T06:19:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Timothée Chalamet Drops F-Bomb on ‘SNL’ With Impassioned Plea for Guardrails on AI: ‘We Don’t All Want To F–king Die’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/timoth-e-chalamet-drops-f-061330850.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/87250b1fcde20c2d894c8f396f9d801fbb132198fd79d1ab9c809214ddc87f86/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F7fa0c5c6eefe62c2eba727c83e538300.jpg",
+   "published": "2026-12-20T06:13:30+00:00",
+   "trending": true,
+   "trend_term": "timothee chalamet snl",
+   "also": [],
+   "trend_score": 200,
+   "mw": []
+  },
+  {
+   "title": "Timothée Chalamet Delivers Passionate Anti-AI Speech During ‘SNL’ Goodnights: ‘We Don’t All Want to F—ing Die’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/timoth-e-chalamet-delivers-passionate-060743613.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/316c38c4fe178b35f40a68cbaf91758aeb6a55acb92181b9fcca3292561496da/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F336d6e83a6aabb4281fa84bb268ee32c.jpg",
+   "published": "2026-12-20T06:07:43+00:00",
+   "trending": true,
+   "trend_term": "timothee chalamet snl",
+   "also": [],
+   "trend_score": 200,
+   "mw": []
+  },
+  {
+   "title": "‘SNL’s’ Michael Che Nails Donald Trump With Brutal ‘Stroke’ Joke",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-michael-che-nails-donald-060718359.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/e7389348ed3a31f144ad61f912a7faaba365e93edddd79e026134f111fc7fa68/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2F928f804431c65647a1f3fa865c8424f1.jpg",
+   "published": "2026-12-20T06:07:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
+   ]
+  },
+  {
+   "title": "7 Years Later, Sydney Sweeney’s 90-Minute Drama Is Still Her Masterclass Performance",
+   "url": "https://collider.com/sydney-sweeney-clementine-romantic-drama-watch-on-tubi/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/img_0750.jpg",
+   "published": "2026-12-20T06:07:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Michael Che Tricks Colin Jost Into Taking Shot On ‘SNL’s Final Weekend Update Of 2026: “Don’t Tell The FCC”",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/michael-che-tricks-colin-jost-060012359.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/e739083d5a608f8d9561fb6d6e3c7b32a3a9c09dd10006cf89d6e4091fb5fa71/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F8c7f6b79b0ff8c286ddba8a29a5fa10e.png",
+   "published": "2026-12-20T06:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Denise Richards' daughter Lola Sheen tells of unexpected moment that saved her life: 'Didn’t think I would make it to 19'",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/denise-richards-daughter-lola-sheen-055206852.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/c02bc8fee663d6a3616ac0026cd84fc889395d0bdcd6f83bf6fedc5d45fe5d18/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2Fa7f3ff7e78ba533f6863ee8d96509b1c.jpg",
+   "published": "2026-12-20T05:52:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Yelawolf on ‘45,’ Creative Freedom and the Art of Not Saying Too Much",
+   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/yelawolf-45-creative-freedom-art-054842680.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/3ba5d423710d26992b300de5f2f15eb06ee9bef297fbf38a2727377c9fb67f2d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F1d57341b7c04f1a5c03630df9fd7c281.png",
+   "published": "2026-12-20T05:48:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "JoJo Siwa performs her breakup song ‘Choose UR Fighter’ after Chris Hughes split",
+   "url": "https://news.meaww.com/jojo-siwa-performs-her-breakup-song-choose-ur-fighter-after-chris-hughes-split",
+   "source": "news.meaww.com",
+   "category": "Music",
+   "image": "https://media.pubninja.com/articles/brand-5/covers/1797742898573_a6ea39c8c764.jpg",
+   "published": "2026-12-20T05:47:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
+   "title": "Katherine Schwarzenegger tells fans to stop asking about baby No. 4 with Chris Pratt",
+   "url": "https://news.meaww.com/katherine-schwarzenegger-tells-fans-to-stop-asking-about-baby-no-4-with-chris-pratt",
+   "source": "news.meaww.com",
+   "category": "Celebrity",
+   "image": "https://media.pubninja.com/articles/brand-5/covers/1797742763395_dea879843475.jpg",
+   "published": "2026-12-20T05:43:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Timothée Chalamet’s ‘SNL’ Monologue Crashed by Michael B. Jordan, Tina Fey and Jason Momoa; ‘Dune’ Star Recaps Getting ‘Feelings Hurt at The Oscars’",
    "url": "https://www.yahoo.com/entertainment/tv/articles/timoth-e-chalamet-snl-monologue-051252104.html",
@@ -35,7 +211,7 @@
    "trending": true,
    "trend_term": "howard lutnick",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -67,6 +243,19 @@
    ]
   },
   {
+   "title": "Kelly Ripa's daughter Lola stuns in bold low-cut top in jaw-dropping new photos as fans react: 'Hello gorgeous'",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/kelly-ripas-daughter-lola-stuns-045713408.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/ad308e6a55afa9709cf0bfe5ee098cad1081b5e8942883c65be3282c15eafa94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2Fc814d9bebd4d50ad143b3e6d2cabd559.jpg",
+   "published": "2026-12-20T04:57:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Timothée Chalamet Addresses Opera, Ballet Controversy in Buzzy ‘SNL’ Monologue as Michael B. Jordan, Tina Fey and Jason Momoa Make Cameos",
    "url": "https://www.yahoo.com/entertainment/tv/articles/timoth-e-chalamet-addresses-opera-045358691.html",
    "source": "yahoo.com",
@@ -89,7 +278,7 @@
    "trending": true,
    "trend_term": "howard lutnick",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -190,10 +379,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/04928c46a3ddd14647fe5e607975c8460956ec8ee925eef5369aa7b6a537bbd0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2Fc0e1bd0ea479b667f0acde50ead30310.jpg",
    "published": "2026-12-20T04:00:00+00:00",
-   "trending": true,
-   "trend_term": "deadpool",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Death",
     "Big move"
@@ -855,6 +1044,22 @@
    "mw": []
   },
   {
+   "title": "Rae Sremmurd's DJ Jay Sremm Shot in Tupelo, Has Emergency Surgery",
+   "url": "https://www.usmagazine.com/celebrity-news/news/rae-sremmurds-dj-jay-sremm-shot-in-tupelo-report/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Rae-Sremmurds-DJ-Jay-Sremm-Shot-in-Tupelo-e1797726017772.jpg?crop=186px%2C406px%2C946px%2C535px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2026-12-20T00:30:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness",
+    "Sudden"
+   ]
+  },
+  {
    "title": "Chris Evans’ Dystopian Sci-Fi Masterpiece Is Leaving Free Streaming",
    "url": "https://collider.com/chris-evans-snowpiercer-leaving-tubi-january-2027/",
    "source": "collider.com",
@@ -1298,7 +1503,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1308,10 +1513,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2025/06/calee-lutes.jpg",
    "published": "2026-12-19T22:26:59+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ]
@@ -1534,7 +1741,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1811,10 +2018,10 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/fbba276e17a2197962def3b23fe812253410889d358ffadcc2fe945b7423bdc0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fad44f66e61b2d5c463f0ef6208d41af3.jpg_up.jpg",
    "published": "2026-12-19T20:39:04+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "batman 2 casting johansson pattinson",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1995,12 +2202,11 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Carey-Hart-and-Kids.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-12-19T20:00:19+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 2 sites",
    "also": [
-    "news.meaww.com",
-    "yahoo.com"
+    "news.meaww.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": [
     "Split"
    ]
@@ -2084,7 +2290,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2554,7 +2760,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2890,10 +3096,10 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/6933723072dac96c015b1dc4be89e9292db90347ce54b4068ff5322efb61d6fb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fb34d664da7b1d59a43ee3708548cacaf.jpg",
    "published": "2026-12-19T16:39:13+00:00",
-   "trending": true,
-   "trend_term": "deadpool",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -3797,10 +4003,10 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/7712d5aec233782f6edd96c2078a4175c96fce4a5d6cb1cf5280f6a22274e56f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F012fd16d29b1f2b0a98336aaa848c5c5.jpg_up.jpg",
    "published": "2026-12-19T13:14:33+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "did tobey maguire survive in doomsday",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": []
   },
   {
@@ -5243,10 +5449,10 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/hell-or-high-water-1.jpg",
    "published": "2026-12-19T04:59:12+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "sicario",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": []
   },
   {
@@ -5540,7 +5746,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -5706,7 +5912,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -6292,7 +6498,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -6520,10 +6726,10 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/f9a4a25bda4ad727ffd4d95e081231c46aec9c41ca8d61e9ced6d17973d65e10/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fc90d999679b141c51fbd871c94fe3c79.jpg_up.jpg",
    "published": "2026-12-18T23:12:49+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "did tobey maguire survive in doomsday",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 1000,
    "mw": [
     "Death"
    ]
@@ -7916,7 +8122,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -8227,9 +8433,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/d0d7d60bd12c1b29053d47b30e63f26e8a392e618ce799e66b6b87f39a8044c9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2Fc193ad1674c9a8d1d343a80710c19a6f.jpg_up.jpg",
    "published": "2026-12-18T17:25:02+00:00",
    "trending": true,
-   "trend_term": "marvel avengers doomsday post credits",
+   "trend_term": "doomsday post credit scene how many",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -8641,7 +8847,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Sudden",
     "Big move"
@@ -8711,7 +8917,7 @@
    "trending": true,
    "trend_term": "deadpool",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -9146,7 +9352,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 2500,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -10004,9 +10210,9 @@
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-robert-downey-jr.jpg",
    "published": "2026-12-18T11:01:12+00:00",
    "trending": true,
-   "trend_term": "marvel avengers doomsday post credits",
+   "trend_term": "doomsday post credit scene how many",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 5000,
    "mw": []
   },
   {
@@ -10643,11 +10849,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/6b96ad063105b83d51d7276aafec599e2ef1f845225ac8361e4c2766171aa94c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Favengers-doomsday_1505.png",
    "published": "2026-12-18T08:35:59+00:00",
    "trending": true,
-   "trend_term": "deadpool · covered by 2 sites",
+   "trend_term": "did tobey maguire survive in doomsday · covered by 2 sites",
    "also": [
     "collider.com"
    ],
-   "trend_score": 2500,
+   "trend_score": 3000,
    "mw": [
     "Death"
    ]
@@ -11011,210 +11217,6 @@
    "category": "Celebrity",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-18/77834_115112_eng.jpg",
    "published": "2026-12-18T11:51:10+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Anya Taylor-Joy Goes High Priestess in Seriously Bold Miss Sohee Dress",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/anya-taylor-joy-goes-high-062717488.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/2157b1f798e6804dcf64981e7cdf77420e7922f96bce832e9a889c1ce086f100/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F58e0ad2dd2a585913e530872e604e2fe.jpg",
-   "published": "2026-12-18T06:27:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Fact Check: NO Evidence Over 6 Million Avengers: Doomsday Tickets Refunded in Last 24 Hours -- Marvel Movie Predicted to Shatter Box Office Records",
-   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/fact-check-no-evidence-over-062246782.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/83f14f7d4ec8e7b3e0b10a2cf79671ec5dde1e1685720a257f7a0648a97c986d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flead_stories_560%2F23b6f049ba51b99bd08bd44a81c6aab7.jpg",
-   "published": "2026-12-18T06:22:46+00:00",
-   "trending": true,
-   "trend_term": "deadpool · covered by 2 sites",
-   "also": [
-    "collider.com"
-   ],
-   "trend_score": 2500,
-   "mw": []
-  },
-  {
-   "title": "Samuel L. Jackson Reveals Sylvester Stallone’s Unusual Tulsa King Script Habit",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/samuel-l-jackson-reveals-sylvester-062214096.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/320392ab4921c6f42dedca7a562ec74d5c40b7512f6c063c56f66140f9ac1a91/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmandatory_995%2Fc89c40b21a9eb8c8303270cc98bf51b2.jpg",
-   "published": "2026-12-18T06:22:14+00:00",
-   "trending": true,
-   "trend_term": "sylvester stallone",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Shakira’s sons Milan and Sasha make their first solo red carpet debut at ‘Avengers: Doomsday’ premiere",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/shakira-sons-milan-sasha-first-060630710.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/c7271682a0abd72c6f5848566a3a110ce413f23fb1cc42e20ac25009e70d73fa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2Ff8bab477e28e3b1dc161585805ac9d90.jpg",
-   "published": "2026-12-18T06:06:30+00:00",
-   "trending": true,
-   "trend_term": "ac milan",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Ella Bright Gives Zip-up Denim Dress a Miu Miu Upgrade for Spotify Event",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ella-bright-gives-zip-denim-060251670.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/d599861cf69743b29fcf6215385afc4a47db80f3969c371fc6f3524d90fdf215/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F7c9c24b40263ed693815f349279b82dd.jpg",
-   "published": "2026-12-18T06:02:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Ella Bright Gives Zip-up Denim Dress a Miu Miu Upgrade for Spotify Event",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/ella-bright-gives-zip-denim-060229847.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/219bae0bd1581803a678d78c70358cde4e3545e05ffdb2060650382da87db830/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2Fc5a6d41b2834cc270fbc9537720222c7",
-   "published": "2026-12-18T06:02:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Niecy Nash-Betts Recalls Her Mother’s Shooting and How She Survived",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/niecy-nash-betts-recalls-her-060217738.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/6a00ee8d0f58ac5f5af70c378048e145a34a2f1b8c51272a21c89f171a2ef53a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F9a476a3a282c87405b1a09d877eabffd.jpg",
-   "published": "2026-12-18T06:02:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Accident"
-   ]
-  },
-  {
-   "title": "Heidi Klum’s Tony Ward Gown Goes Sheer Down Below at Golden Eve",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-tony-ward-gown-060211125.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/f6ebc6732c15ed1893bb7dfd01bb1a43284641ee9508c2543822e6a0606bc2b5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Freality_tea_694%2F17a28ddb949625ca715a7cb3674b5fe9",
-   "published": "2026-12-18T06:02:11+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Queen Elizabeth pauses Christmas Day schedule to help Duchess Sophie with fashion mishap",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/queen-elizabeth-pauses-christmas-day-060200065.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/fd6a5798ee492e6333fe6a934651cb48ab25106f76f2d53918e88f127ef37d2b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhello_us_861%2Fce0a9f556b5e67f05f77b6893dafe5e6.jpg",
-   "published": "2026-12-18T06:02:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jessica Biel ‘Went Down a Dark Hole’ When Justin Timberlake Scored ‘Social Network’ Acting Gig",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jessica-biel-went-down-dark-060036777.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/58101dce405a300f1d900d01124c367ee22c5c5ad5ff660bde1244074e71050c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fef4b71cc2a6b29411aa0c88a38bc39e0.jpg",
-   "published": "2026-12-18T06:00:36+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Heidi Klum’s Tony Ward Gown Goes Sheer Down Below at Golden Eve",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-tony-ward-gown-055840016.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/980763a4e385d9cacec009d3bb52e84288ea6ef0548c5995533e0600e6801d57/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_fashion_spot_348%2F68ec053784d6168a83ebe801f1229628",
-   "published": "2026-12-18T05:58:40+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jennette McCurdy quietly weds beau Ari Katcher in LA after decade of dating",
-   "url": "https://jang.com.pk/en/77829-jennette-mccurdy-quietly-weds-beau-ari-katcher-in-la-after-decade-of-dating-news",
-   "source": "jang.com.pk",
-   "category": "Celebrity",
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-18/77829_105807_eng.jpg",
-   "published": "2026-12-18T10:55:04+05:00",
-   "trending": true,
-   "trend_term": "covered by 3 sites",
-   "also": [
-    "usmagazine.com",
-    "yahoo.com"
-   ],
-   "trend_score": 3000,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "8 Unwatchable Fantasy Movies That Were Once Considered Masterpieces",
-   "url": "https://collider.com/unwatchable-fantasy-movies-once-masterpieces/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/07/willow.jpg",
-   "published": "2026-12-18T05:51:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Melissa McCarthy and Brian Falcone’s Daughters Make Rare Red Carpet Appearance to Support Mom’s New Honor",
-   "url": "https://www.yahoo.com/entertainment/articles/melissa-mccarthy-brian-falcone-daughters-053151819.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/b02c1f4ae376d9a89541bff9cf609a536e2231d02769440ae58105e7cb4a5c82/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Ffc7501fee85bc01b7512c4bd9757b41d.jpg",
-   "published": "2026-12-18T05:31:51+00:00",
-   "trending": true,
-   "trend_term": "melissa mccarthy",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Kimmel Claims ‘MAGA Fever Has Finally Broken’ After GOP Overrides Trump’s Veto",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/kimmel-claims-maga-fever-finally-053058559.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/2371e37d6e6b7e26e58f219e9ac0008c617b494bccb0d5d2ee574dede18f3e0b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F6e4661c9d4f372520eb06bcaacbc3d98.jpg",
-   "published": "2026-12-18T05:30:58+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
