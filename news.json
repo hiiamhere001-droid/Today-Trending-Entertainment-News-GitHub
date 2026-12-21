@@ -1,9 +1,9 @@
 {
- "generated_at": "2026-12-21T19:41:16.833822+00:00",
+ "generated_at": "2026-12-21T20:36:15.032683+00:00",
  "date_us": "2026-12-21",
  "per_site": {
-  "usmagazine.com": 15,
-  "news.meaww.com": 4,
+  "usmagazine.com": 16,
+  "news.meaww.com": 3,
   "profiles.yahoo.com": 8,
   "yahoo.com": 20,
   "jang.com.pk": 4,
@@ -11,12 +11,12 @@
  },
  "items": [
   {
-   "title": "Removed From 1,200 Theaters, New Hunger Games Officially Passes Blockbuster Box-Office Milestone",
-   "url": "https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-300-million-removed-from-1200-theaters/",
+   "title": "‘Dune: Part Three’ Officially Surpasses James Cameron’s ‘Avatar’ at the Domestic Opening Weekend Box Office",
+   "url": "https://collider.com/dune-part-three-box-office-quadruple-ridley-scott-sci-fi-flop-dog-stars/",
    "source": "collider.com",
    "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/hunger-games-sunrise-on-the-reaping-joseph-zada.jpg",
-   "published": "2026-12-21T19:40:13+00:00",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dune_-part-three-2026-1.jpg",
+   "published": "2026-12-21T20:30:12+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -29,7 +29,7 @@
    "source": "yahoo.com",
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/1818fef72e77ee9bfc4cd37493193792625b1261b0a337386f7e186ce786e235/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fa1e63cf07011e3bc532e11dc476f96ed.jpg",
-   "published": "2026-12-21T19:36:57+00:00",
+   "published": "2026-12-21T20:30:03+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -39,12 +39,40 @@
    ]
   },
   {
-   "title": "Frankie Valli, lead singer of the Four Seasons, dies at 92",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/article/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-082240101.html",
+   "title": "‘Avengers: Doomsday’ Nearly Matches the Entire Domestic Debut of ‘Dune 3’ With 1 Format",
+   "url": "https://collider.com/avengers-doomsday-infinity-vision-box-office-dune-part-three/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/doomsday-2.jpg",
+   "published": "2026-12-21T20:28:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meghan Markle reunites with friends right after her return to California",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/meghan-markle-reunites-friends-her-202424590.html",
    "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/97c9904703a86372f4f4dd4d0c59fb3de9cf2a4eda255f6954815dd2f4ee79fc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ffrankie-valli_4335.png",
-   "published": "2026-12-21T19:33:46+00:00",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/103a24b5b564dee039896b6807ccdc707ae5554ea1bd33907f28d958de8929ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2Fa7dd2d1d42e06dd88210f03b0c8291b2.jpg",
+   "published": "2026-12-21T20:24:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Frankie Valli’s Cause Of Death Revealed",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frankie-valli-cause-death-revealed-202418755.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/edcf181170358853626987a83431dbfcf258e3f2c9b31ebfc94e4ccf65d0f906/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F402b443cde5e4ec4cdd283cfbb5bca80.jpg",
+   "published": "2026-12-21T20:24:18+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -52,6 +80,207 @@
    "mw": [
     "Death"
    ]
+  },
+  {
+   "title": "Jennie Garth and Her 3 Daughters, Luca, Lola and Fiona, Dress Up in Holiday Style for Rare Family Outing in Los Angeles",
+   "url": "https://www.yahoo.com/entertainment/articles/jennie-garth-her-3-daughters-202406075.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/7b79b36b2ed393a44f69c84af2f50ae9a69c27662d4beaad81d99ee32ba3d376/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F071fdb618abfc1c461f5e1973366ad21.jpg",
+   "published": "2026-12-21T20:24:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Banksy artwork covered by wooden box with portable toilet next to it",
+   "url": "https://www.yahoo.com/entertainment/articles/banksy-artwork-covered-wooden-box-193758558.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/431c35b575f34f7434cf4d56e15536f381ad5ed8284494af3a1ab63f53fe54e0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Ffac31aa36f057a3779013fe7acca06fe.jpg",
+   "published": "2026-12-21T20:21:30+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Julianne Hough Is Done Shape-Shifting for Other People: ‘I Don’t Need Everybody to Like Everything That I Do’ (Exclusive)",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/julianne-hough-done-shape-shifting-202124679.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/703759c1deae653ff834630824d99f10d1408037306fb3b11963588264d5c398/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fe2e34bbf94c51f5e27e4e2b0ffb82ff9.jpg",
+   "published": "2026-12-21T20:21:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Why There’s No ‘Call the Midwife’ Christmas Special in 2026",
+   "url": "https://www.yahoo.com/entertainment/tv/renewed-canceled/articles/why-no-call-midwife-christmas-202100405.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/582cb5d7d1628a246bd7f14e56c8a5d45546538f47d46cd3b3f530e6c7d2fef7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fb44a570e7ca082c98e2e2443cd177e29.jpg",
+   "published": "2026-12-21T20:21:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "See Rare Photos of Frankie Valli and His Children Over the Years",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/see-rare-photos-frankie-valli-202046173.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/97bf2e467f2892e3cfcaed799d0f9c88a14b4f14b618701cfc7c31cdcfd25983/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fc91ecdcb94709ff2d9d09a6963f9924f.jpg",
+   "published": "2026-12-21T20:20:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "3 Best Movies on Netflix This Week (Dec 21-25)",
+   "url": "https://collider.com/best-netflix-movies-watch-week-december-21-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ray-gunn-sam-rockwell-2.jpg",
+   "published": "2026-12-21T20:19:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jack Black’s Family: All About His Wife & Sons",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jack-black-family-wife-sons-201905222.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/c50f912a1e7dc9e8aa34a9469f2b7c9572fded3bb343d3ef1bf8ba2ce3f4dfa7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2Fb2a13c905662b339a133af1df33c4ee3.jpg",
+   "published": "2026-12-21T20:19:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Lance Henriksen, Star of ‘Aliens,’ ‘The Terminator’ and ‘Millennium,’ Dies at 86",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/lance-henriksen-star-aliens-terminator-201510134.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/849bfb2fb1022659e1d1ae8da16d2b403b3231382a16e3ad9cf7c788f31c16e8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Feab3ad7e6394f99b0c46f85ef153d268.jpg",
+   "published": "2026-12-21T20:15:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Who Was Your Best Dressed Of The Year?",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/best-dressed-200837165.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/b59ca5656555e3f3980878fcd617aa08c54c15c66a7c7ba176afc87bdee31c07/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2Fa47a8ab0459f68dbed092b72ddbdf5cf.jpg_up.jpg",
+   "published": "2026-12-21T20:08:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Carmen Electra is ready to return to the franchise that made her famous — if she gets the call",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/carmen-electra-ready-return-franchise-200518477.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/78b015a7dc07137a8ef349fdf58cf264865c2a4b05e4ab9e0389f4397bef4dc5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F77accc44bca7ce76b1afd30126e03693.jpg",
+   "published": "2026-12-21T20:05:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "In Just 3 Days, ‘Avengers: Doomsday’ Officially Outgrosses 23 MCU Movies Domestically",
+   "url": "https://collider.com/avengers-doomsday-overtakes-23-mcu-movies-box-office-opening-weekend/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers-doomsday-robert-downey-jr.jpg",
+   "published": "2026-12-21T20:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "7 of the Greatest HBO Shows That Take Less Than 8 Hours To Binge",
+   "url": "https://collider.com/best-short-hbo-shows-8-hours-binge-series/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/the-penguin-cristin-millioti-sofia-1.jpeg",
+   "published": "2026-12-21T19:56:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Frankie Valli, lead singer of the Four Seasons, dead at 92 from pneumonia due to respiratory failure",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/article/frankie-valli-lead-singer-of-the-four-seasons-dies-at-92-082240101.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/97c9904703a86372f4f4dd4d0c59fb3de9cf2a4eda255f6954815dd2f4ee79fc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Ffrankie-valli_4335.png",
+   "published": "2026-12-21T19:43:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Marvel Studios Officially Confirms ‘Avengers: Doomsday’ Character Fates Via Ominous Social Media Update",
+   "url": "https://collider.com/avengers-doomsday-character-fates-confirmed-battleworld/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/avengers_doomsday.jpg",
+   "published": "2026-12-21T19:41:57+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Removed From 1,200 Theaters, New Hunger Games Officially Passes Blockbuster Box-Office Milestone",
+   "url": "https://collider.com/hunger-games-sunrise-on-the-reaping-box-office-300-million-removed-from-1200-theaters/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/hunger-games-sunrise-on-the-reaping-joseph-zada.jpg",
+   "published": "2026-12-21T19:40:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "Whitney Leavitt Pokes Fun at Broadway Backlash with ‘She Can’t Sing’ T-Shirt as She Celebrates New Times Square Billboard",
@@ -1017,10 +1246,10 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/cf0959aec8ae556c67ebc6bd680ecdba9e105168efbe4f4749331f3edbad47fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-brecken-merrill_0508.jpg",
    "published": "2026-12-21T15:25:36+00:00",
-   "trending": true,
-   "trend_term": "marshals",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 1000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1186,6 +1415,21 @@
    ]
   },
   {
+   "title": "RHOBH's Sutton Stracke, Denise Richards and More Support Boz After Her Fall",
+   "url": "https://www.usmagazine.com/celebrity-news/news/rhobh-stars-and-more-support-bozoma-saint-john-after-fall/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/3Up-Images-68.jpg?crop=0px%2C90px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
+   "published": "2026-12-21T14:29:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
    "title": "Frankie Valli Dies at 92 After Finding Love Again at 89 With Wife Jackie Jacobs",
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frankie-valli-dies-92-finding-142748949.html",
    "source": "yahoo.com",
@@ -1240,6 +1484,22 @@
    "trend_score": 0,
    "mw": [
     "Death"
+   ]
+  },
+  {
+   "title": "Was Frankie Valli Married Before His Death? Everything to Know About Wife Jackie Jacobs",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/frankie-valli-married-death-everything-134725802.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/378fbfd2a0e299a74261dd5feeaf3016b1c2e1895bff977ca36c430ac2e82d13/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F41f77838954a6016862768701f982e96.jpg",
+   "published": "2026-12-21T13:47:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Wedding"
    ]
   },
   {
@@ -2516,7 +2776,7 @@
    "trending": true,
    "trend_term": "brittany mahomes",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2606,10 +2866,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/ad88c615c71736d8a7fae676177794a3eae9bea13534be4db65f3dce0809a713/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fc7863116c9e88c012f1d2e616f4ade12.jpg",
    "published": "2026-12-21T06:25:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death"
    ]
@@ -3512,7 +3774,7 @@
    "trending": true,
    "trend_term": "brittany mahomes",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -3890,7 +4152,7 @@
    "trending": true,
    "trend_term": "brittany mahomes",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -4711,10 +4973,10 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/18c71d8ad4f88a79c466128733810645fae98925fee47aaccb29f71e7b3aab67/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2Ff62216b7f9643876aa986f478cc1a468.jpg",
    "published": "2026-12-20T20:24:55+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "survivor 52",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -9536,234 +9798,6 @@
    "published": "2026-12-19T20:39:04+00:00",
    "trending": true,
    "trend_term": "scarlett johansson",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Forget 'The Boys,' Netflix's 6-Episode Superhero Thriller Is Officially Returning for Season 2",
-   "url": "https://collider.com/supacell-season-2-return-netflix-superhero-thriller/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/supacell-netflix.jpg",
-   "published": "2026-12-19T20:27:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Influencer Babies of 2026: Emilie Kiser, More Who Gave Birth This Year",
-   "url": "https://www.usmagazine.com/celebrity-moms/pictures/influencer-babies-of-2026-stars-who-gave-birth-this-year/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Emilie-Kiser-Baby-Update.jpg?crop=0px%2C717px%2C1500px%2C847px&resize=1000%2C563&quality=40&strip=all",
-   "published": "2026-12-19T20:24:57+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "10 Opening Quotes That Changed Literature Forever",
-   "url": "https://collider.com/opening-quotes-changed-literature-forever/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/anna-karenina-book.jpg",
-   "published": "2026-12-19T20:17:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'Chicago Med' Star Marlyne Barrett Accused Husband of Infidelity and Abuse Before Her Death",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/chicago-med-star-marlyne-barrett-201550374.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/47b0e822f37e8491fbec3c30398a7bad29ce4fe60a19372250de1f63807bec1b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F7d5af6c1a3a53dd0106e02751b8791ab.jpg",
-   "published": "2026-12-19T20:15:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Split"
-   ]
-  },
-  {
-   "title": "Chevy Chase Misses ‘Christmas Vacation’ Screening After Last-Minute Health Issue",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/chevy-chase-misses-christmas-vacation-201545056.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/970b547fbfc930f762136bb30c8988be862dacc3fc5b8a478166ec528f122d15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F6d30e8b0370b5ab59aab401884d19c5c.png",
-   "published": "2026-12-19T20:15:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Emilie Kiser and Husband Brady Kiser Welcome 3rd Baby 2 Years After Son Trigg’s Death",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/emilie-kiser-husband-brady-kiser-201318213.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/d15c06dd63aaf44ae3d53290518c49a1478df66771a0e6292457fdbf8011fe16/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fc0be7d4e680bfa342b88894b1d2abd2c.jpg",
-   "published": "2026-12-19T20:13:18+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Emilie Kiser and Husband Brady Welcome Their Third Baby, Less Than 2 Years After Death of 3-Year-Old Son Trigg",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/emilie-kiser-husband-brady-welcome-201153810.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/6355eabfd5d4fa6c8969f55c2c67544bdbdeba2bc776fcbdf352ac407a092520/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F7f0bd962e37e9c5f95c1bc00f1f503cc.jpg",
-   "published": "2026-12-19T20:11:53+00:00",
-   "trending": true,
-   "trend_term": "covered by 3 sites",
-   "also": [
-    "jang.com.pk",
-    "usmagazine.com"
-   ],
-   "trend_score": 3000,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Lily Collins’ Husband Defends Her After She Pulled Out of ‘Emily in Paris’ Event With JD Vance",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/lily-collins-husband-defends-her-200809093.html",
-   "source": "profiles.yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/5a55f0af258f4c74c51ac9c121f2f10d3fec766fe7dfc4ecdebdf6c72f8b7fa8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F38ef249b0f3d8300bed97173eb32ba26.jpg",
-   "published": "2026-12-19T20:08:09+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Charli xcx Goes From Rock Chick to Gothic Romantic for Seth Meyers",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/charli-xcx-goes-rock-chick-200154874.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/f1a257781e1fc64863850f605ee7046c1190ebff007c414526ac87bf62cdb8d2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fred_carpet_fashion_awards_237%2Fff8f3731fbaf906022ca208ee4a00a83.jpg",
-   "published": "2026-12-19T20:01:54+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Will There Be an ‘In a Holidaze’ Sequel? Director Spills",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/holidaze-sequel-director-spills-200027684.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/38867d54b7f7ed2288b1e61c284e9597b27c91170c278e32246455d322fb4c9f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F7b9ef6251106234cdaebfb0b3baf9764.jpg",
-   "published": "2026-12-19T20:00:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "'SNL' reveals host, musical guest ahead of Christmas show. Guess who?",
-   "url": "https://www.yahoo.com/entertainment/tv/articles/snl-reveals-host-musical-guest-200025201.html",
-   "source": "yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/aa5984e7d94d716ea87f44ae4d5d312a6c40534a0a56332626d61f0ee1280262/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Fcfa4f834add67da5e635b58e71cc504f.jpg_up.jpg",
-   "published": "2026-12-19T20:00:25+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Harry Styles’ Ex Camille Rowe Marries Greek Shipping Heir Theo Niarchos in Paris",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/harry-styles-ex-camille-rowe-200024870.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/29df13162c735a58aa57782f0b0aa76a6a3287489cce8bc06193f9dc6a123d69/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F658c258926415f10270c814d4d929e15.jpg",
-   "published": "2026-12-19T20:00:24+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ]
-  },
-  {
-   "title": "Carey Hart Debuts Massive Skull Tattoo With Tribute to His Kids Amid Divorce",
-   "url": "https://www.usmagazine.com/stylish/news/carey-hart-gets-tattoo-with-tribute-to-kids-amid-pink-split/",
-   "source": "usmagazine.com",
-   "category": "Fashion",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Carey-Hart-and-Kids.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
-   "published": "2026-12-19T20:00:19+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "‘NCIS’ Is Officially Returning in 2027 With a Very Big Twist",
-   "url": "https://collider.com/ncis-franchise-2027-cbs-comeback/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/3244749_ncor_s3_0302b2-1.jpg",
-   "published": "2026-12-19T20:00:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Nick Cannon Relives Heartbreaking Day He Learned Son Zen Died At 5 Months",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/nick-cannon-relives-heartbreaking-day-200000267.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/1d1d012eff5b17d0fd14ceda395b8c81fcabeb9775c1d2f04921b5221325619a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F016bd095a990d2b08955c7c6a6942dda.jpg",
-   "published": "2026-12-19T20:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Heidi Klum, 53, Shimmers in a Plunging, Semi-Sheer Gown Dripping in Crystals and Optical Illusion Heels",
-   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/heidi-klum-53-shimmers-plunging-195055636.html",
-   "source": "yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/5574095d94119245707c76a4c31b00bbd9506de4c2ce43334ba0a32e4307157e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Finstyle_846%2F68218ebf6703da00f02932aceacb9bb3.jpg",
-   "published": "2026-12-19T19:50:55+00:00",
-   "trending": false,
-   "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": []
