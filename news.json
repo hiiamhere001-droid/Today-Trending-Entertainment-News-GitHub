@@ -1,15 +1,281 @@
 {
- "generated_at": "2026-12-25T17:11:55.023724+00:00",
+ "generated_at": "2026-12-25T22:39:31.645444+00:00",
  "date_us": "2026-12-25",
  "per_site": {
-  "usmagazine.com": 19,
+  "usmagazine.com": 17,
   "news.meaww.com": 4,
-  "profiles.yahoo.com": 11,
-  "yahoo.com": 20,
-  "jang.com.pk": 4,
-  "collider.com": 10
+  "profiles.yahoo.com": 10,
+  "yahoo.com": 18,
+  "jang.com.pk": 6,
+  "collider.com": 8
  },
  "items": [
+  {
+   "title": "The 20 Best Classic Rock Songs, Ranked Once and for All",
+   "url": "https://collider.com/best-classic-rock-songs/",
+   "source": "collider.com",
+   "category": "Music",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/queen-john-freddie-brian-roger.jpg",
+   "published": "2026-12-25T22:31:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "TikToker Says Fans Blaming Justin Timberlake for Britney Spears’ Treatment Are Forgetting Who Read the Tabloids",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/tiktoker-says-fans-blaming-justin-223038573.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4453c7db25d92392def781410c3506f65dbd1fb3a9da9b3b0f3c2e10a1ce694d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Ff746c138e5cdeb58cc345d990f283057.jpg",
+   "published": "2026-12-25T22:30:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Mick Jagger Reportedly Gets Cold Feet Over Marrying Much-Younger Fiancée After 13 Years: ‘Playing Around With Melanie’s Heart’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/mick-jagger-reportedly-gets-cold-223000624.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/826c7833c81d6d565ec3822a177301aeb77c2fa3e13d98e58b7ef6c2482d39ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F2c5a75c1fc80006e045930dbe4c8364b.jpg",
+   "published": "2026-12-25T22:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "38 Memes for Christmas Procrastinators Who Leave Everything Until the Last Minute",
+   "url": "https://www.yahoo.com/entertainment/articles/38-memes-christmas-procrastinators-leave-222300230.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/4bf613fb509abae09851f57adf45370ae325e89c23939dd0c34bb360dc331d77/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcracked_901%2F2656c31015210a48af23e204401ca0f2.jpg",
+   "published": "2026-12-25T22:23:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "43 Weekly 'Star Wars' Memes for Fans, Skywalkers and Incredibly Shiny Robots",
+   "url": "https://www.yahoo.com/entertainment/articles/43-weekly-star-wars-memes-222200430.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/28967c01105ad5ea0272a3a018705e1134e32ebcc4ba6f4679815cda0d8c425f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcracked_901%2F987882c612b6d192df7f9516c67cdac4.jpg",
+   "published": "2026-12-25T22:22:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Selma Blair Celebrates Christmas Eve with Son Arthur 2 Months After Plane Incident",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/selma-blair-celebrates-christmas-eve-222151406.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/5a41c80dd055f6061e98df25b95acd090ce8561bee42e548334fe9a1a6593f37/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fae37a2fa91e12519c06d6135825b1660.jpg",
+   "published": "2026-12-25T22:21:51+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "31 Memes About Christmas Decoration to Hang on Your Tree",
+   "url": "https://www.yahoo.com/entertainment/articles/31-memes-christmas-decoration-hang-222100399.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/bbeef29ffa51d9ccaa401e9f2481b58df710a584362717b0d337dfbf6f767df2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcracked_901%2Fc3e84c35458cff8704f307f33b129a4d.jpg",
+   "published": "2026-12-25T22:21:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The Frisco King Cast Has Ideas For Another Tulsa King Spinoff (And So Do I)",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/frisco-king-cast-ideas-another-222000140.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/7f613490e32111dfa663b06cc5d3c8ee2041388129c8794188472b4c14515f2e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2F5ed034d88c34fd8af812d18beedcc9fa.jpg",
+   "published": "2026-12-25T22:20:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Martha Stewart Reveals Her Biggest Catering Mishap Ever (and It Was for a Major Celebrity!)",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/martha-stewart-reveals-her-biggest-222000102.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/0dc28ef2e56db563c2ff386c83004f8872fc7efaec945300376f1cbd28a73f05/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fc3fd2bf077a2d9cadd814af884c8cbcf.jpg",
+   "published": "2026-12-25T22:20:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Catholic Podcaster Says Bad Christian Movies ‘Deserve to Fail’ After Watching Kirk Cameron’s ‘Saving Christmas’",
+   "url": "https://www.yahoo.com/entertainment/articles/catholic-podcaster-says-bad-christian-221654510.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/4cf36141409d58426ea9276aa69c4a86e1838cf76d85c7b4411d4906a1337085/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fc8b0f79005a0277e142e991d6c44941b.jpg",
+   "published": "2026-12-25T22:16:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Cherry Pie’ Star Bobbie Jean Brown Says Some People Were ‘Repulsed’ After She Found Jesus",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/cherry-pie-star-bobbie-jean-221535055.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/067d7f318e9749c7c4f4096fa45825fe645cc87f82b951dfafc60d1b60cfe10b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F4dc08c880ee37772750a45f440e615f1.jpg",
+   "published": "2026-12-25T22:15:35+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Clint Eastwood’s daughter Francesca pays tribute to ‘best dad in the world’ in sweet Christmas post",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-daughter-francesca-pays-220102632.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/8e8a7d06a03cb546ad2b27b99d6dc08bf6af64f410f6886271454ec5ce288918/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2Ffd4ed45d8ec2dd3f7cbbe031891d6100.jpg",
+   "published": "2026-12-25T22:01:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "The 10 Best Neo-Westerns of All Time, Ranked",
+   "url": "https://collider.com/best-neo-westerns-all-time-ranked/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/no-country-for-old-men-2007.jpg",
+   "published": "2026-12-25T21:50:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "We Officially Ranked the 8 Best Sci-Fi Movies of the 2000s",
+   "url": "https://collider.com/best-sci-fi-movies-2000s/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/08/avatar-2009-3.jpg",
+   "published": "2026-12-25T21:05:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Netflix’s 8-Part Sci-Fi Thriller Makes ‘Stranger Things’ Feel Small",
+   "url": "https://collider.com/stranger-things-replacement-the-boroughs-netflix-sci-fi-thriller/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-boroughs-alfre-woodard.jpg",
+   "published": "2026-12-25T20:54:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Harry Potter’s Newest Voldemort Actor Officially Revealed After HBO Premiere",
+   "url": "https://collider.com/harry-potter-voldemort-casting-video/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/02/harry-potter-voldemort-bellatrix-1.jpg",
+   "published": "2026-12-25T20:37:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Greatest High Fantasy Books of the Last 100 Years, Ranked",
+   "url": "https://collider.com/best-high-fantasy-books-last-100-years-ranked/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/assassin-s-apprentice-book.jpg",
+   "published": "2026-12-25T20:29:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Best Sci-Fi Shows That Aren't Adapted From Books, Ranked",
+   "url": "https://collider.com/best-sci-fi-shows-not-based-on-books-ranked/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/john-turturro-adam-scott-britt-lower-and-zach-cherry-in-severance-2022.jpg",
+   "published": "2026-12-25T20:08:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Taylor Sheridan’s ‘Mayor of Kingstown’ Officially Ends in Less Than 4 Weeks",
+   "url": "https://collider.com/mayor-of-kingstown-series-finale-countdown/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/taylor-sheridan-1-1.jpg",
+   "published": "2026-12-25T20:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meghan Markle breaks silence after skipping royal family's Sandringham outing",
+   "url": "https://jang.com.pk/en/78250-meghan-markle-breaks-silence-after-skipping-royal-familys-sandringham-outing-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-25/78250_114107_eng.jpg",
+   "published": "2026-12-25T23:36:32+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "3 Best Oscar Contenders To Watch on Netflix This Weekend (December 26-27)",
    "url": "https://collider.com/best-netflix-movies-oscar-contenders-watch-weekend-december-26-2026/",
@@ -20,7 +286,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -181,7 +447,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -265,6 +531,19 @@
    "mw": []
   },
   {
+   "title": "‘Harry Potter’ Stars: Where Are They Now?",
+   "url": "https://www.yahoo.com/entertainment/slideshows/harry-potter-stars-where-now-144337645.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d3f81171e62833b6ac786d8e59701c484afedf54db417eb241d12d446b1bd727/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F53f4d099956c542518046664bacc4234.jpg",
+   "published": "2026-12-25T16:03:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Marvel Is Giving the Fantastic Four a Wild New Makeover",
    "url": "https://collider.com/marvel-fantastic-four-makeover-incursions-1-comic-book/",
    "source": "collider.com",
@@ -278,6 +557,21 @@
    "mw": []
   },
   {
+   "title": "Why Did King Charles' Wife Camilla Pull Out of Royal Christmas Events?",
+   "url": "https://www.usmagazine.com/celebrity-news/news/why-king-charles-wife-camilla-pulled-out-of-2026-christmas-events/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2310735233.jpg",
+   "published": "2026-12-25T15:58:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
    "title": "‘The Walking Dead: The Ones Who Live’ Returns to Netflix Next Month",
    "url": "https://collider.com/the-walking-dead-the-ones-who-live-netflix-return-january-2027/",
    "source": "collider.com",
@@ -287,9 +581,71 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": [
     "Death"
+   ]
+  },
+  {
+   "title": "Miami Heat Dancer Breaks Silence After Collapsing During Halftime Performance",
+   "url": "https://www.usmagazine.com/sports/news/miami-heat-dancer-kamalia-soleil-breaks-her-silence-after-collapse/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Miami-Heat-Offers-Update-on-Dancer-e1798090802732.jpg",
+   "published": "2026-12-25T15:42:57+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Taylor Sheridan and Wife Nicole Muirbrook's Relationship Timeline",
+   "url": "https://www.usmagazine.com/celebrity-news/news/taylor-sheridan-wife-nicole-muirbrooks-relationship-timeline/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2239272011.jpg",
+   "published": "2026-12-25T15:31:08+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Julie Chen Moonves Recalls Decision to Publicly Share Her Faith Journey",
+   "url": "https://www.usmagazine.com/celebrity-news/news/why-julie-chen-moonves-publicly-shares-her-faith-journey/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/julie-chen-moonves-book.jpg",
+   "published": "2026-12-25T15:30:08+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": []
+  },
+  {
+   "title": "Big Time Rush's Carlos PenaVega 'Wasn't Invited' to James Maslow's Wedding",
+   "url": "https://www.usmagazine.com/celebrity-news/news/big-time-rushs-carlos-penavega-reveals-james-maslow-wedding-snub/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1851010977.jpg?crop=0px%2C0px%2C3687px%2C2085px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-12-25T15:02:29+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding"
    ]
   },
   {
@@ -299,11 +655,56 @@
    "category": "TV",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-25/78238_073959_eng.jpg",
    "published": "2026-12-25T19:40:11+05:00",
-   "trending": true,
-   "trend_term": "netflix",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "RHOBH's Bozoma Saint John Returns to L.A. After Near-Fatal Honeymoon Fall",
+   "url": "https://www.usmagazine.com/celebrity-news/news/rhobhs-bozoma-saint-john-returns-to-l-a-after-near-fatal-fall/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2266187990.jpg?crop=0px%2C122px%2C3333px%2C1884px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-25T14:34:11+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "‘Other Bennet Sister’ Stars Reveal What Would Make Them Want to Reprise Their Roles Again",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/other-bennet-sister-stars-reveal-143138452.html",
+   "source": "profiles.yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/c3e1681b3d134b06005d13863de31633fd22bdb1a6e9403f6eec51e585d5c6ed/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fc7184cc4618949bd04bb9adf5de766d8.jpg",
+   "published": "2026-12-25T14:31:38+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Who Is ‘Emily in Paris’ Newcomer Alexis Michalik? What to Know Ahead of Series Finale",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/emily-paris-newcomer-alexis-michalik-143050839.html",
+   "source": "profiles.yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/f4ba110b3d76bd4afd4ac011a7a1c7686acd42c2273aa898d50d5757939785aa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fe852c65f1957f5b28d3af4733726ae61.jpg",
+   "published": "2026-12-25T14:30:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
   },
   {
    "title": "Princess Leonor, Infanta Sofía dazzle in holiday colours in new video with parents",
@@ -319,16 +720,42 @@
    "mw": []
   },
   {
+   "title": "King Charles Leads Royals at 2026 Christmas Church Service: Who Attended?",
+   "url": "https://www.usmagazine.com/celebrity-news/news/king-charles-and-more-royals-attend-2026-christmas-service/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2310735233.jpg?crop=0px%2C0px%2C5000px%2C2827px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-25T14:09:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'Bridgerton' Season 5 Makes Major Release Change After Gender Swap Twist",
+   "url": "https://www.usmagazine.com/entertainment/news/bridgerton-season-5-has-release-change-after-gender-swap-twist/",
+   "source": "usmagazine.com",
+   "category": "TV",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/BRIDGERTON_Unit_06189R.jpg",
+   "published": "2026-12-25T13:00:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "New movies to watch this weekend: See 'Jumanji: Open World' and 'Werwulf' in theaters, rent or buy 'Club Kid,' stream 'The Further Mis-Adventures of Cliff Booth' on Netflix",
    "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-jumanji-open-world-and-werwulf-in-theaters-rent-or-buy-club-kid-stream-the-further-mis-adventures-of-cliff-booth-on-netflix-120000733.html",
    "source": "yahoo.com",
    "category": "Streaming",
    "image": "https://s.yimg.com/lo/mysterio/api/82c51a27a1c515a8a0936aac22cb051bcee95c0cd2550e8ef5cde2f80b72bb92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-badge-top-left-14_4914.png",
    "published": "2026-12-25T12:00:00+00:00",
-   "trending": true,
-   "trend_term": "netflix",
+   "trending": false,
+   "trend_term": null,
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -351,10 +778,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/805d0742e7094fe4a0b9a6e3e9f5420a1e7fe0de03a7c9bf8e0ae92da7c52ae9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F7af821275f515d2107f351f2e1e39451.jpg",
    "published": "2026-12-25T11:25:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "jang.com.pk"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -364,10 +793,12 @@
    "category": "Celebrity",
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-25/78225_041625_eng.jpg",
    "published": "2026-12-25T16:16:22+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -383,6 +814,23 @@
    "trend_score": 0,
    "mw": [
     "Split"
+   ]
+  },
+  {
+   "title": "Scott Eastwood Shares Rare Childhood Photo with Dad Clint Eastwood as He Pays Heartfelt Tribute Following His Death",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/scott-eastwood-shares-rare-childhood-100021499.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/9bbd69bd6daaa1f1e1b1aa35abb9725b65ba5308feb56fecca475824c4f3dda9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Ffaf7071cea074405b241ff0237dd8b20.jpg",
+   "published": "2026-12-25T10:00:21+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
    ]
   },
   {
@@ -505,7 +953,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -639,7 +1087,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -652,7 +1100,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": [
     "Big move"
    ]
@@ -719,7 +1167,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -883,7 +1331,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -974,7 +1422,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": [
     "Big move"
    ]
@@ -1019,33 +1467,29 @@
    "mw": []
   },
   {
-   "title": "Meet the New 'Summer House' Season 11 Cast Members — And See Who's Single",
-   "url": "https://www.usmagazine.com/entertainment/news/meet-the-new-summer-house-cast-members-joining-season-11/",
-   "source": "usmagazine.com",
-   "category": "TV",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Davia-Esther-Summer-House-Season-11-Credit-Bravo.jpg",
-   "published": "2026-12-25T01:00:03+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
    "title": "Chevy Chase's Family Shares Rare Health Update on Christmas Eve",
    "url": "https://www.usmagazine.com/celebrity-news/news/chevy-chases-family-shares-health-update-on-christmas-eve/",
    "source": "usmagazine.com",
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1192233878-Chevy-Chases-Family-Shares-Rare-Health-Update-on-Christmas-Eve-e1798160039990.jpg?crop=410px%2C0px%2C1135px%2C641px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-25T01:00:03+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Meet the New 'Summer House' Season 11 Cast Members — And See Who's Single",
+   "url": "https://www.usmagazine.com/entertainment/news/meet-the-new-summer-house-cast-members-joining-season-11/",
+   "source": "usmagazine.com",
+   "category": "TV",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Davia-Esther-Summer-House-Season-11-Credit-Bravo.jpg",
+   "published": "2026-12-25T01:00:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1073,7 +1517,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1157,12 +1601,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/535e799bb5e418d91a2adfd9544f9c5412c7e962b192c8772cf4ec4d90e8b43c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fazcentral-the-arizona-republic%2Fd398db91ecb4e78b5fda313bfd6002f2.jpg",
    "published": "2026-12-24T22:39:47+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -1464,7 +1906,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": [
     "Accident",
     "Sudden"
@@ -1480,7 +1922,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1568,16 +2010,16 @@
    ]
   },
   {
-   "title": "Mike Vrabel Hasn’t Bought Wife Jen Any Christmas Gifts After Russini Scandal",
-   "url": "https://www.usmagazine.com/sports/news/mike-vrabel-admits-he-hasnt-bought-wife-jen-christmas-gifts/",
-   "source": "usmagazine.com",
+   "title": "Mike Vrabel Admits He Hasn’t Bought Wife Jen Any Christmas Gifts in Dianna Russini Scandal Aftermath",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/mike-vrabel-admits-hasn-t-200548872.html",
+   "source": "profiles.yahoo.com",
    "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2193737837.jpg-mike-vrabel-jen-vrabel-robert-kraft.jpg?crop=242px%2C29px%2C1598px%2C903px&resize=1000%2C563&quality=86&strip=all",
+   "image": "https://s.yimg.com/lo/mysterio/api/224661f27d77b3789e36487e852a9f8b3af54178d89df8d2477096b1f1b385b5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F03b88577d780ff95a05166b054d190b8.jpg",
    "published": "2026-12-24T20:05:48+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "yahoo.com"
+    "usmagazine.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -1652,7 +2094,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": [
     "Sudden"
    ]
@@ -1778,7 +2220,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 12000,
+   "trend_score": 2000,
    "mw": [
     "Sudden"
    ]
@@ -1994,7 +2436,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": [
     "Accident",
     "Sudden"
@@ -2315,7 +2757,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": [
     "Big move"
    ]
@@ -2360,7 +2802,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 12000,
+   "trend_score": 2000,
    "mw": [
     "Sudden"
    ]
@@ -2390,7 +2832,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -2467,10 +2909,12 @@
    "category": "TV",
    "image": "https://s.yimg.com/lo/mysterio/api/96504cfe7ca36f6f525e5f55419746948d9ddc84852fd8c4430412e22ffa86c1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flily-collins_6264.png",
    "published": "2026-12-24T12:43:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Big move"
    ]
@@ -2826,10 +3270,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Miami-Heat-Offers-Update-on-Dancer-e1798090802732.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-24T05:56:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Illness",
     "Sudden"
@@ -2858,7 +3304,7 @@
    "trending": true,
    "trend_term": "netflix",
    "also": [],
-   "trend_score": 10000,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -3224,10 +3670,12 @@
    "category": "TV",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/the-other-bennet-sister-4.jpg",
    "published": "2026-12-24T00:24:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3409,658 +3857,6 @@
    "also": [],
    "trend_score": 0,
    "mw": []
-  },
-  {
-   "title": "Nathan Fillion’s ‘The Rookie’ Season 9 Officially Finds Its Tim Bradford Replacement",
-   "url": "https://collider.com/the-rookie-season-9-dule-hill-tim-bradford-replacement/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/the-rookie-nolan.jpg",
-   "published": "2026-12-23T22:34:44+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Daycare Owner Was Allegedly Cooking as Pet Raccoon Mauled 4-Month-Old Baby",
-   "url": "https://www.usmagazine.com/crime-news/news/daycare-owner-was-allegedly-cooking-as-raccoon-killed-baby/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Daycare-Owner-Was-Allegedly-Distracted-and-Cooking-as-Raccoon-Killed-Baby-Girl-1.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
-   "published": "2026-12-23T22:34:21+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "news.meaww.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "The 6 Simplest Magic Systems in Fantasy Books",
-   "url": "https://collider.com/fantasy-books-simplest-magic-systems/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/harry-potter-and-the-philosopher-s-stone-book-cover.jpg",
-   "published": "2026-12-23T22:24:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lizzo Shares Bloody Footage From Recent Hair Transplant Surgery",
-   "url": "https://www.usmagazine.com/stylish/news/lizzo-had-hair-transplant-surgery-amid-alopecia-battle/",
-   "source": "usmagazine.com",
-   "category": "Fashion",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Lizzo.png?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-23T22:22:25+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "Robert Carradine Family Reaches Wrongful Death Settlement After Actor's Death",
-   "url": "https://www.usmagazine.com/celebrity-news/news/robert-carradines-family-files-lawsuit-alleging-wrongful-death-he-didnt-want-to-die-court-docs/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/08/GettyImages-2245228885-robert-carradine.jpg?crop=0px%2C137px%2C1333px%2C752px&resize=1000%2C563&quality=70&strip=all",
-   "published": "2026-12-23T22:15:46+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "WNBA Star Brittney Griner's Estranged Wife Accuses Her of 'Cheating'",
-   "url": "https://www.usmagazine.com/celebrity-news/news/brittney-griners-estranged-wife-accuses-her-of-cheating/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-1486941429-brittney-griner.jpg?crop=0px%2C96px%2C1333px%2C752px&resize=1000%2C563&quality=70&strip=all",
-   "published": "2026-12-23T22:12:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ]
-  },
-  {
-   "title": "Ex of Woman Who Vanished After 2011 TV Appearance Denied Bond in Murder Case",
-   "url": "https://www.usmagazine.com/crime-news/news/dale-smith-jr-denied-bond-over-murder-of-michelle-parker/",
-   "source": "usmagazine.com",
-   "category": "TV",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Michelle-Parker-Mom-Reacts-to-Dale-Smith-Jr-Arrest-for-Her-Dale-Smith-Jr-Denied-Bond-Over-Murder-of-Michelle-Parker.jpg?crop=2px%2C371px%2C1996px%2C1127px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-23T21:33:24+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Pat McAfee Reacts to Travis Kelce and Patrick Mahomes' Steakhouse Drama",
-   "url": "https://www.usmagazine.com/sports/news/pat-mcafee-reacts-to-kelce-and-mahomes-steakhouse-drama/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Pat-McAfee-Reacts-to-Not-Getting-a-Table-at-Travis-Kelce-and-Patrick-Mahomes-Kansas-City-Steakhouse.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=70&strip=all",
-   "published": "2026-12-23T21:15:29+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "16 and Pregnant’s Whitney Confirms Pregnancy in Prison, Reveals Father of Child",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/16-and-pregnants-whitney-purvis-confirms-pregnancy-in-prison/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Whitney-Purvis-Addresses-Pregnancy-in-Prison.jpg?crop=0px%2C121px%2C1600px%2C905px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-23T21:14:58+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Clint Eastwood’s Iconic TV Role Was So Good, It Made Him the Definitive Western Star",
-   "url": "https://collider.com/clint-eastwood-rawhide-western-iconic-role/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/01/rawhide-rowdy-yates-clint-eastwood.jpg",
-   "published": "2026-12-23T20:28:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Lucas Bravo Reveals How His 'Emily in Paris' Criticism Led to Reduced Role",
-   "url": "https://www.usmagazine.com/entertainment/news/lucas-bravo-confirms-emily-in-paris-criticism-led-to-reduced-role/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2025/12/TCDEMIN_ZX310.jpg",
-   "published": "2026-12-23T20:26:17+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "M. Night Shyamalan’s Next Film Set for 2028 as Ryan Reynolds’ ‘Animal Friends’ Is Pulled From Warner Bros. Slate",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/m-night-shyamalan-next-film-202055758.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/70dfe079ed5b80a21b02db24c580424d49555ea9ebb8a1e9bfc1044bf89a97ae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2Fb8f290ed8389e2b7756f9d39167057f7.jpg",
-   "published": "2026-12-23T20:20:55+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Trump’s ‘greatest year ever’ gets a musical parody",
-   "url": "https://www.yahoo.com/entertainment/music/articles/trump-greatest-ever-gets-musical-202019054.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/46eaee91158632bac7baec07a8ece668e2d41425b72fbc207fc8ff21693633df/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fc180613d197b4e0a5123361d1b1695dc.png",
-   "published": "2026-12-23T20:20:19+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Cannes Chief Thierry Frémaux Pays Tribute to Clint Eastwood: ‘His Body of Work Is Inseparable From His Presence, His Face, His Physicality’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/cannes-chief-thierry-fr-maux-201945238.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/6b4f4ce2a155d536a4096686649f53f6e9fbcf9352e3a4631796df645a84639e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fa7c4d2fe6d88f09fc0f31798d1b2c0a5.jpg_up.jpg",
-   "published": "2026-12-23T20:19:45+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Dungeon Crawler Carl’s Matt Dinniman Officially Recommends 5 Books Every Fan Should Read",
-   "url": "https://collider.com/matt-dinniman-recommended-books-dungeon-crawler-carl-fans-2026-holidays/",
-   "source": "collider.com",
-   "category": "Celebrity",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/sword-of-kaigen.jpg",
-   "published": "2026-12-23T20:19:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "AJ McLean Shows Off New Knuckle Tattoos with Special Ink Done in His 2 Daughters’ Handwriting",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/aj-mclean-shows-off-knuckle-201804418.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e4c200c00556933bb1bd2b466562cdce964228ee56e10e6afd7470f838f49be5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F0f39e5f050446948f9e935de14f50558.jpg",
-   "published": "2026-12-23T20:18:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Remembering Clint Eastwood’s Little-Known Role in NASCAR History",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/remembering-clint-eastwood-little-known-201537716.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/911b1443b53fd2073d3d02a30656ef847db1c374b7acc3f3ffbe58f94476d9a6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fheavy_214%2F8845bd67261569a3c8eabc8687480319.jpg",
-   "published": "2026-12-23T20:15:37+00:00",
-   "trending": true,
-   "trend_term": "history",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "TikToker Says Lil Wayne’s Daughter Sounded Like She Saw Him ‘Once a Year.’ Reginae Carter Described a Very Different Childhood",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/tiktoker-says-lil-wayne-daughter-201503658.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/df7842cd3b90b606ef55fb13adb7dfc7fa1df1d050191adfb56ba21465534360/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F5b2d29093a6257192549c938ddbc2e0e.jpg",
-   "published": "2026-12-23T20:15:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "David Corenswet on how 'powerful' it is to play heartbreaking 'Mr. Irrelevant'",
-   "url": "https://www.yahoo.com/entertainment/movies/articles/david-corenswet-powerful-play-heartbreaking-201448195.html",
-   "source": "yahoo.com",
-   "category": "Movies",
-   "image": "https://s.yimg.com/lo/mysterio/api/6e55f94e0f9fe042864e027401979481dd2e9696ae1d0e5a92c26d0b8c93389d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fftw_outdoors_usa_today_article_609%2F3973b6b22a64731a7e92721fc35be7c7.jpg",
-   "published": "2026-12-23T20:14:48+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jon Hamm Smoked So Many Fake Cigarettes During “Mad Men”, He Had to Undergo Vocal Cord Surgery",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jon-hamm-smoked-many-fake-201421156.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/54482d40ace366fa58cd16543347026df70a9784889cd1d78e9ff27c42bc27f1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F2d634c33fcb1186f32027422293007b7.jpg",
-   "published": "2026-12-23T20:14:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "PHNX Content Advent Calendar",
-   "url": "https://www.yahoo.com/entertainment/articles/phnx-content-advent-calendar-195614063.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/4e4ca5a23dc640b570bb965a74488440f32b456bb356c4bb969cb366cbd6ea59/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fallcity_network_phoenix_articles_275%2F38205df3cbc4a5ed5d7bcf3276618584.jpg",
-   "published": "2026-12-23T20:14:02+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Jordan Firstman Explained Gen Z's \"Flop Mentality\" To Jesse Eisenberg",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/jordan-firstman-explained-gen-zs-200915293.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/b9be8b59fd5c594211e6e295d18f06050f514cc85a5fa5256fb3ae012b3aff27/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F01de8dce9c498597beaf3a21fab2ab13.jpg",
-   "published": "2026-12-23T20:09:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Clint Eastwood’s Cause Of Death Confirmed",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/clint-eastwood-cause-death-confirmed-200640565.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/cffc838eeb2c2ad61b9ac212ed59c14dcfc9896677b2bf4e74336b771a7a25e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F8cb11d04eae0cce7386951b6e219a8cf.jpg",
-   "published": "2026-12-23T20:06:40+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Most people thought Clint Eastwood was a Republican. The truth was complicated",
-   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/most-people-thought-clint-eastwood-191700690.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/97b90042a676128aa9c9f83ef907e5ace8c826b6bb431b83111ee4600f1b541e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_guardian_765%2F35578aa2ac6d6b1feb8cc55d61bcc878.jpg",
-   "published": "2026-12-23T19:17:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "10 Years Later, Tom Hiddleston's 2-Part Spy Thriller Is Still a Masterpiece",
-   "url": "https://collider.com/tom-hiddleston-spy-thriller-masterpiece-night-manager-prime-video/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/02/night-manager-season-2-tom-hiddleston-2.jpg",
-   "published": "2026-12-23T19:11:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Mom of Memphis Football’s Xavier Miles Breaks Silence After His Death",
-   "url": "https://www.usmagazine.com/sports/news/xavier-miles-mother-breaks-silence-after-his-death/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/xavier-miles-charlene-miles.jpg?crop=0px%2C480px%2C1999px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-23T19:01:50+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death",
-    "Illness",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "Bunnie XO speaks out on Jelly Roll divorce, reveals she signed an ironclad NDA",
-   "url": "https://jang.com.pk/en/78157-bunnie-xo-speaks-out-on-jelly-roll-divorce-reveals-she-signed-an-ironclad-nda-news",
-   "source": "jang.com.pk",
-   "category": "Celebrity",
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-23/78157_115442_eng.jpg",
-   "published": "2026-12-24T00:00:20+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split",
-    "Sudden"
-   ]
-  },
-  {
-   "title": "HBO’s ‘Harry Potter’ Showrunner Addresses J.K. Rowling Controversy With a Very Clear Message",
-   "url": "https://collider.com/hbo-harry-potter-francesca-gardiner-jk-rowling/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/hp-4-exclusive.jpg",
-   "published": "2026-12-23T19:00:12+00:00",
-   "trending": true,
-   "trend_term": "nick frost",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Amanda Bynes Breaks Silence on Photos With Apparent Nitrous Oxide Canister",
-   "url": "https://www.usmagazine.com/celebrity-news/news/amanda-bynes-breaks-silence-on-apparent-nitrous-oxide-photos/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/amanda-bynes.jpg?crop=0px%2C450px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-23T18:59:12+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Emilie Keuning Recalls Being 'Wheelchair-Bound' With Baby After Home Invasion",
-   "url": "https://www.usmagazine.com/celebrity-news/news/emilie-keuning-calls-2026-hardest-year-after-home-invasion/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/2-Dave-Keunings-Wife-Reflects-on-Scary-Home-Invasion-That-Left-Her-Wheelchair-Bound-With-a-Newborn.jpg",
-   "published": "2026-12-23T18:52:37+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "7 Best Books Based on Ancient Greek Mythology for Readers Who Loved 'Circe'",
-   "url": "https://collider.com/best-greek-mythology-books-like-circe/",
-   "source": "collider.com",
-   "category": "TV",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/circe-by-madeline-miller-book-cover.jpg",
-   "published": "2026-12-23T18:47:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Bachelor’s Madi Prewett Explains Why She Stopped Getting Botox and Filler: ‘I Had a Conviction’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/bachelor-madi-prewett-explains-why-184454514.html",
-   "source": "profiles.yahoo.com",
-   "category": "TV",
-   "image": "https://s.yimg.com/lo/mysterio/api/77e87dda795466dce25240d45221f6ccbc9e040dfe6f58e55d198bc6c81fa913/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fb04b71e6a170b891dd6da5cda7722170.jpg",
-   "published": "2026-12-23T18:44:54+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Every Harry Potter Movie, Ranked Once and For All",
-   "url": "https://collider.com/harry-potter-movies-ranked-list/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/06/harry-potter-and-the-deathly-hallows-part-2-daniel-radcliffe.jpg",
-   "published": "2026-12-23T18:41:12+00:00",
-   "trending": true,
-   "trend_term": "harry potter and the philosopher's stone",
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "‘Avengers: Doomsday’ and ‘Dune: Part 3’ Officially Break a 100-Year-Old Cinema Record",
-   "url": "https://collider.com/avengers-doomsday-dune-part-three-amc-theatres-record/",
-   "source": "collider.com",
-   "category": "Movies",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/dune_-part-three-2026-1.jpg",
-   "published": "2026-12-23T18:30:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Alix Earle Addresses Rumors She Had Cadaver Fat Injected Into Her Butt",
-   "url": "https://www.usmagazine.com/celebrity-body/news/alix-earle-addresses-cadaver-fat-butt-injection-rumor/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Alix-Earle-GettyImages-2303216933.jpg?crop=0px%2C139px%2C1333px%2C752px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-23T18:21:27+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "Little People Big World's Jeremy Roloff Reacts to Family Farm Sale",
-   "url": "https://www.usmagazine.com/celebrity-news/news/little-people-big-worlds-jeremy-roloff-on-family-farm-sale/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/jeremy-audrey-roloff.jpg",
-   "published": "2026-12-23T18:15:18+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Prime Video’s ‘The Passion of the Christ’ Replacement Is a Christmas Streaming Sensation",
-   "url": "https://collider.com/the-chosen-season-6-prime-video-streaming-success-december-2026/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/prime-video-logo.jpg",
-   "published": "2026-12-23T18:15:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Clint Eastwood 'didn't care about being famous,' son Scott said months before his father's death",
-   "url": "https://www.yahoo.com/entertainment/celebrity/article/clint-eastwood-didnt-care-about-being-famous-son-scott-said-months-before-his-fathers-death-181021900.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/902454767e0c7cc4f27057db3d159eedba4ec55669e5d958af8dac36b7bcccce/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fap623115525370_7375.jpg",
-   "published": "2026-12-23T18:10:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ]
-  },
-  {
-   "title": "‘Heated Rivalry’ Finally Returns in First Official Look at Season 2",
-   "url": "https://collider.com/heated-rivalry-season-2-first-look/",
-   "source": "collider.com",
-   "category": "Streaming",
-   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/heated-rivalry-shane-ilya.jpg",
-   "published": "2026-12-23T18:10:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
-  },
-  {
-   "title": "Domestic Relations Judge Arrested for Allegedly Assaulting Boyfriend After Album Release Party",
-   "url": "https://www.yahoo.com/news/us/articles/domestic-relations-judge-arrested-allegedly-180527259.html",
-   "source": "profiles.yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/0093993c3187671f711bf6dea8bb3721dd6061079705903e2384b092200a4006/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F257a1dcb274c66ea5195f7ee1f73d448.jpg",
-   "published": "2026-12-23T18:05:27+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ]
-  },
-  {
-   "title": "The best Christmas movies to watch this holiday season that aren't 'Die Hard' or 'Love Actually'",
-   "url": "https://www.yahoo.com/entertainment/movies/article/the-best-movies-to-watch-this-holiday-season-streaming-hbo-max-netflix-hulu-disney-162113227.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "image": "https://s.yimg.com/lo/mysterio/api/77e6d486f8c2f725b183ce740b2f502fde36be81587aa22ed6c968b78b3c07af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-badge-top-left_8201.png",
-   "published": "2026-12-23T17:34:44+00:00",
-   "trending": true,
-   "trend_term": "netflix",
-   "also": [],
-   "trend_score": 10000,
-   "mw": []
-  },
-  {
-   "title": "Every Game Day Outfit Taylor Swift Has Worn While Supporting Travis Kelce",
-   "url": "https://www.yahoo.com/entertainment/slideshows/every-game-day-outfit-taylor-171856808.html",
-   "source": "profiles.yahoo.com",
-   "category": "Fashion",
-   "image": "https://s.yimg.com/lo/mysterio/api/cb7c5ad5a8f50705275e5da6e64f1e4e32ad8207efe373ecbd341955fd3aaede/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fd48e8d7330c64a64c1ba6d4cac77b568.jpg",
-   "published": "2026-12-23T17:32:56+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "Nick Cannon Hopes Daughter Monroe Ends Up in a Monogamous ‘Nuclear Family’",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/nick-cannon-hopes-daughters-have-monogamous-nuclear-family/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Nick-Cannon-With-Moroccan-and-Monroe-GettyImages-2309292888.jpg?crop=0px%2C250px%2C1333px%2C753px&resize=1000%2C563&quality=78&strip=all",
-   "published": "2026-12-23T17:29:36+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Anna Faris and Ex-Husband Chris Pratt’s Son Jack Through the Years",
-   "url": "https://www.usmagazine.com/celebrity-moms/pictures/anna-faris-and-chris-pratts-son-jack-through-the-years/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/06/GettyImages-2279749656.jpg?crop=0px%2C47px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-23T17:20:33+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Illness"
-   ]
-  },
-  {
-   "title": "Anna Faris Shares Rare Glimpse of Son Jack on 'Mother-Son Trip' in Maui",
-   "url": "https://www.usmagazine.com/celebrity-moms/news/anna-faris-shares-glimpse-of-son-jack-on-mother-son-trip/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/anna-faris-son.jpg",
-   "published": "2026-12-23T17:15:22+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": []
-  },
-  {
-   "title": "Clint Eastwood won 4 Oscars. He directed 5 actors to wins of their own.",
-   "url": "https://www.yahoo.com/entertainment/movies/article/clint-eastwood-won-4-oscars-he-directed-5-actors-to-wins-of-their-own-171449634.html",
-   "source": "yahoo.com",
-   "category": "Awards",
-   "image": "https://s.yimg.com/lo/mysterio/api/ae487e18a4e624a3e555a9fe657050151a4b0d9fcfed553afa9811f35e438ac3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-clint-eastwood-oscars_4300.jpg",
-   "published": "2026-12-23T17:14:49+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ]
   }
  ]
 }
