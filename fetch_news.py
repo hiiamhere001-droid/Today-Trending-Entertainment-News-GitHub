@@ -3,7 +3,7 @@ Sites with an RSS feed use it. Sites without one (Yahoo, Jang English) are scrap
 the script reads the listing page, opens each article and reads its publish time.
 Install: pip install feedparser requests beautifulsoup4
 """
-import json, re, time, datetime as dt
+import json, re, time, calendar, html as htmllib, datetime as dt
 from urllib.parse import urljoin, urlparse
 from zoneinfo import ZoneInfo
 import feedparser, requests
@@ -19,6 +19,10 @@ FEED_HINTS = {
     "usmagazine.com": ["https://www.usmagazine.com/feed/"],
     "collider.com": ["https://collider.com/feed/"],
     "news.meaww.com": ["https://news.meaww.com/feed"],
+    # People's Entertainment feed (hosted by its publisher, Dotdash Meredith)
+    "people.com": ["https://feeds-api.dotdashmeredith.com/v1/rss/google/cc522820-4870-4a9a-9d5a-4a08b7a572f8"],
+    # E! Online top stories
+    "eonline.com": ["https://feeds.eonline.com/eonline/topstories"],
 }
 # Sites with no RSS: listing pages to scan and the article-link pattern to keep.
 SCRAPE = {
@@ -31,9 +35,20 @@ SCRAPE = {
     "jang.com.pk": {"lists": ["https://jang.com.pk/en/", "https://jang.com.pk/en"],
                     "pattern": r"^https://jang\.com\.pk/en/\d+-[^?#]+$"},
 }
-ENT_ONLY = {"usmagazine.com", "collider.com", "yahoo.com", "profiles.yahoo.com"}
+# Used only if a site's RSS feed gives nothing recent.
+FALLBACK_SCRAPE = {
+    "people.com": {"lists": ["https://people.com/entertainment/"],
+                   "pattern": r"^https://people\.com/[a-z0-9-]+-\d{7,9}/?$"},
+}
+FALLBACK_SCRAPE["eonline.com"] = {"lists": ["https://www.eonline.com/news"],
+                   "pattern": r"^https://www\.eonline\.com/news/\d+/[a-z0-9_-]+/?$"}
+ENT_ONLY = {"eonline.com", "people.com", "usmagazine.com", "collider.com", "yahoo.com", "profiles.yahoo.com"}
 MAX_ARTICLES = 30
-KEEP_HOURS = 48   # how long a story stays in news.json (24h main page + 24h "Lost news")
+KEEP_DAYS = 3     # calendar dates kept in news.json: today + the 2 before it
+SITE_TZ = ZoneInfo("Asia/Dhaka")   # whose midnight starts a new date (same as TZ_HOURS in index.html)
+
+def in_window(when, now):
+    return (now.astimezone(SITE_TZ).date() - when.astimezone(SITE_TZ).date()).days < KEEP_DAYS
 
 STRONG = re.compile(
     r"\b(movie|movies|film|films|trailer|box office|netflix|hulu|disney\+?|hbo|peacock|"
@@ -120,15 +135,15 @@ def candidate_feeds(site, host):
 
 def entry_image(e):
     for k in ("media_content", "media_thumbnail"):
-        v = e.get(k)
-        if v and v[0].get("url"):
-            return v[0]["url"]
+        for v in e.get(k) or []:
+            if v.get("url") and not v.get("type", "").startswith("video") and v.get("medium") != "video":
+                return v["url"]
     for l in e.get("links", []):
         if l.get("type", "").startswith("image"):
             return l.get("href")
     html = (e.get("summary") or "") + "".join(c.get("value", "") for c in e.get("content", []))
-    m = re.search(r'<img[^>]+src="([^"]+)"', html)
-    return m.group(1) if m else None
+    m = re.search(r"""<img[^>]+?\ssrc=["']([^"']+)["']""", html)
+    return htmllib.unescape(m.group(1)) if m else None
 
 def rss_entries(site, host):
     for feed_url in candidate_feeds(site, host):
@@ -141,7 +156,7 @@ def rss_entries(site, host):
         out = []
         for e in feed.entries:
             t = e.get("published_parsed") or e.get("updated_parsed")
-            when = dt.datetime.fromtimestamp(time.mktime(t), dt.timezone.utc) if t else None
+            when = dt.datetime.fromtimestamp(calendar.timegm(t), dt.timezone.utc) if t else None
             out.append({"title": e.get("title", "").strip(), "url": e.get("link"),
                         "when": when, "image": entry_image(e),
                         "tags": " ".join(x.get("term", "") for x in e.get("tags", [])),
@@ -336,6 +351,11 @@ def main():
     today = dt.datetime.now(US_TZ).date()
     now = dt.datetime.now(dt.timezone.utc)
     items, status, seen_urls = [], {}, set()
+    try:
+        old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
+    except Exception:
+        old_items = []
+    old_images = {norm_url(o.get("url")): o["image"] for o in old_items if o.get("image")}
     for site in sites:
         if isinstance(site, dict):
             site = site["url"]
@@ -344,14 +364,16 @@ def main():
             used, entries = scrape_entries(SCRAPE[host])
         else:
             used, entries = rss_entries(site, host)
+            if host in FALLBACK_SCRAPE and not any(x["when"] and in_window(x["when"], now) for x in entries):
+                used, entries = scrape_entries(FALLBACK_SCRAPE[host])
         kept = dated = 0
         for e in entries:
             when = e["when"]
             if not when:
                 continue
             dated += 1
-            # Rolling last 48 hours.
-            if now - when > dt.timedelta(hours=KEEP_HOURS) or when > now + dt.timedelta(hours=1):
+            # Only today and the two dates before it.
+            if not in_window(when, now) or when > now + dt.timedelta(hours=1):
                 continue
             url = e["url"]
             if not url or norm_url(url) in seen_urls or not e["title"]:
@@ -359,6 +381,12 @@ def main():
             if not is_entertainment(host, e["title"], e["tags"], url):
                 continue
             seen_urls.add(norm_url(url))
+            # People and E!: if the feed has no thumbnail, reuse the saved one or read the article's og:image.
+            if host in FALLBACK_SCRAPE and not e["image"]:
+                e["image"] = old_images.get(norm_url(url))
+                if not e["image"]:
+                    e["image"] = (article_info(url) or {}).get("image")
+                    time.sleep(0.3)
             items.append({"title": e["title"], "url": url, "source": host,
                           "category": classify(f"{e['title']} {e['tags']} {url}"),
                           "image": e["image"], "published": when.isoformat(),
@@ -366,16 +394,12 @@ def main():
             kept += 1
         status[host] = kept
         print(f"{host}: source={used} entries={len(entries)} with_date={dated} kept_today={kept}")
-    # Keep stories saved by earlier runs (feeds only show the newest posts), drop anything older than 48h.
-    try:
-        old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
-    except Exception:
-        old_items = []
+    # Keep stories saved by earlier runs (feeds only show the newest posts), drop older dates.
     for o in old_items:
         w = parse_dt(o.get("published", ""))
         if not w or not o.get("url") or norm_url(o["url"]) in seen_urls:
             continue
-        if now - w > dt.timedelta(hours=KEEP_HOURS):
+        if not in_window(w, now):
             continue
         seen_urls.add(norm_url(o["url"]))
         items.append(o)
