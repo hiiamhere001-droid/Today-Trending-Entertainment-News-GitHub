@@ -1,17 +1,556 @@
 {
- "generated_at": "2026-12-26T09:37:14.076923+00:00",
+ "generated_at": "2026-12-26T16:08:39.346258+00:00",
  "date_us": "2026-12-26",
  "per_site": {
   "usmagazine.com": 18,
   "news.meaww.com": 1,
   "profiles.yahoo.com": 11,
   "yahoo.com": 19,
-  "jang.com.pk": 5,
-  "collider.com": 9,
-  "people.com": 48,
-  "eonline.com": 28
+  "jang.com.pk": 8,
+  "collider.com": 10,
+  "people.com": 47,
+  "eonline.com": 27
  },
  "items": [
+  {
+   "title": "Marvel Officially Reveals Spider-Man Spin-Off Ahead of ‘Beyond the Spider-Verse’",
+   "url": "https://collider.com/spider-punk-new-marvel-comic-series-hobie-brown/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/spider-man_-into-the-spider-verse-2018-1.jpg",
+   "published": "2026-12-26T16:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Wham!’s ‘Last Christmas’ is U.K.’s Christmas No. 1 Single for Record Third Time",
+   "url": "https://www.yahoo.com/entertainment/music/articles/wham-last-christmas-u-k-154859783.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/b066aad09637eba16c143993f8ca460e7b17dab95ee92fe58a179e483928a39f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbillboard_547%2F1cd0753a3f82a7a2632b499f6c870cb8.jpg",
+   "published": "2026-12-26T15:48:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Matthew Rhys gives his New York Christmas a Welsh twist with Dylan Thomas",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/matthew-rhys-gives-york-christmas-154804027.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/0a0cb953f945b9db117e9fee22e8f7ec19c3fc8534cb084d4319dbfb296723a0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2Fe20bac652fd800fec4be7b2e473a9cee.jpg_up.jpg",
+   "published": "2026-12-26T15:48:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Idris Elba’s New Sci-Fi Thriller Officially Sets Digital Release Date After Leaving 800 Theaters",
+   "url": "https://collider.com/idris-elba-above-the-below-removed-from-800-thaters-digital-release-date/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/above-the-below-idris-elba-caitlin-fitzgerald-hero-fiennes-tiffin.jpg",
+   "published": "2026-12-26T15:45:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Jane Wiedlin Of The Go-Go’s Doesn’t Hold Back In Her New Memoir ‘TMI’",
+   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/jane-wiedlin-doesn-t-hold-154508908.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/3d865b45234f1d62fc3828b4b8de5cfb066af6b71d55590e7ef492ec0d13b7ca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F60fa15e65cdc965335ec914f08c76309.jpg_up.jpg",
+   "published": "2026-12-26T15:45:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Savannah James Debuts Platinum Blonde Pixie Cut On Instagram",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/savannah-james-debuts-platinum-blonde-153823380.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/fbe9dc347607f338e964f203bd3dc5f1ecad54356a61871a8b7471bb92fb3676/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F399fae653f13403da5e06797acc0aef8.jpg",
+   "published": "2026-12-26T15:38:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Bozoma Saint John Shares Update on Her Condition After Near-Fatal Fall",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/bozoma-saint-john-shares-her-153443887.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/073811b9fd05c340f5e79ba9d9d1d721ecaed751336150a965baa475879ffc5a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftv_insider_639%2F2127aff3e7d4382e1b9e470e94e2e8dd.jpg",
+   "published": "2026-12-26T15:34:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding",
+    "Accident"
+   ]
+  },
+  {
+   "title": "11 British TV Shows So Many People Have Forgotten, They Feel Like Fever Dreams",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/11-british-tv-shows-many-153402468.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/43d8d8fa78751f23534108404f3f14f8b959a07b8a4c8a5369cb9fc696d4d3c3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2Fbc0690dd4e62eb2d9e1df71b3b27ad99.jpg",
+   "published": "2026-12-26T15:34:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Michael Ilesanmi Faces Texas Car Accident Lawsuit",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/michael-ilesanmi-faces-texas-car-153158550.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/60046da2b85224941abf30e8e0d30b91137698d851e61ff13057537c45cf3bcb/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F8181886954c33090c7a05f7798183dae.jpg",
+   "published": "2026-12-26T15:31:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident",
+    "Sudden",
+    "Big move"
+   ]
+  },
+  {
+   "title": "‘A Quiet Place: Part 3’ Star’s New Netflix Movie Officially Sets Streaming Release",
+   "url": "https://collider.com/danny-boyle-ink-netflix-release-date-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/jack-oconnell-ink-1.avif",
+   "published": "2026-12-26T15:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "We Officially Ranked the 8 Best Thriller Movies of the 1990s",
+   "url": "https://collider.com/best-thriller-movies-1990s/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/06/se7en-brad-pitt.jpg",
+   "published": "2026-12-26T15:28:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "'Aliens,' 'Terminator,' and 'Millennium' Actor Lance Henriksen Dead at 86",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/aliens-terminator-millennium-actor-lance-152119306.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/53f160604b01a04c5b393135ffd2ae0fd26228c2df6d06b9ad3fa3179b772cdf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F4277220c554047ac336a46e58ea883a7.jpg",
+   "published": "2026-12-26T15:21:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Estonian fashion designer collaborates with painter to make Venice Biennale collection",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/estonian-fashion-designer-collaborates-painter-151914597.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/48d7644c59b349e1edab12f55104ac9e94466640a66ceea225637265729b7c97/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Feuronews_us_news_articles_566%2F07ad3c0c722fd2619443c1e3c5a2b3ec.jpg_up.jpg",
+   "published": "2026-12-26T15:19:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Prince George's 2026 Christmas appearance hints at major royal milestone",
+   "url": "https://jang.com.pk/en/78296-prince-georges-2026-christmas-appearance-hints-at-major-royal-milestone-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-26/78296_081751_eng.jpg",
+   "published": "2026-12-26T20:17:46+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘Godzilla’ Meets ‘Lost’ in Apple TV’s 2-Season Sci-Fi Series Made for Your Next Binge",
+   "url": "https://collider.com/apple-tv-best-sci-fi-series-godzilla-monarch-legacy-of-monsters/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2023/08/monarch_legacy_of_monsters_photo_010201.jpg",
+   "published": "2026-12-26T15:14:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Warner Bros. Officially Removes $90M Misfire From 200 Additional Theaters After Digital Debut",
+   "url": "https://collider.com/bill-hader-cat-in-the-hat-removed-from-theaters-digital-release-date/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/warner-bro-logo.jpg",
+   "published": "2026-12-26T15:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "ABC Confirms ’High Potential’s 2027 Return",
+   "url": "https://collider.com/high-potential-season-3-release-date-two-weeks-abc-january-2027-abc/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/h1.jpg",
+   "published": "2026-12-26T15:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kevin Bacon Explains Why Clint Eastwood Asked Him to Purposefully ‘Start Messing Up’ While Making “Mystic River”",
+   "url": "https://people.com/why-clint-eastwood-asked-kevin-bacon-to-mess-up-lines-in-mystic-river-12411146",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/lGaZzCP5Q90YAb_lI50S3EVW86Y=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Kevin-Bacon-Clint-Eastwood-26ffe341e7a846eb9f7011a2c7fccfa5.jpg",
+   "published": "2026-12-26T15:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 7 Greatest Guitarists of All Time, Ranked",
+   "url": "https://collider.com/best-guitarists-rock-and-roll-blues/",
+   "source": "collider.com",
+   "category": "Music",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/jimi-hendrix-on-stage-at-woodstock.jpg",
+   "published": "2026-12-26T14:41:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "NBC Officially Brings Back ‘Line of Fire’ in February",
+   "url": "https://collider.com/nbc-line-of-fire-february-2027-return-date/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/bruss-2.jpg",
+   "published": "2026-12-26T14:31:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The Clint Eastwood Masterpiece That Quentin Tarantino Adores Spikes on Streaming",
+   "url": "https://collider.com/clint-eastwood-dirty-harry-streaming-success-hbo-max-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/dirty-harry-1971-2.jpg",
+   "published": "2026-12-26T14:15:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "How John Lithgow Mastered Dumbledore’s Voice in New “Harry Potter” Series (Exclusive)",
+   "url": "https://people.com/john-lithgow-explains-dumbledore-voice-harry-potter-series-exclusive-12402760",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/UXQbwypxfkdrFNI1GFnzaZF5dpw=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/john-lithgow-harry-potter-series-12426-10b30584351c4d98ba4e8fe2d9d86b10.jpg",
+   "published": "2026-12-26T14:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Obsessed With Inde Navarrette? How She Became Hollywood’s New It Girl",
+   "url": "https://www.eonline.com/news/1439015/how-obsessions-inde-navarrette-became-hollywoods-it-girl?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "Awards",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261222/f06cb945-2c60-4538-b7a4-afb6e7a868ce_1797956802.jpg",
+   "published": "2026-12-26T14:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Is “SNL ”New Tonight, Dec. 26? What to Know About the Next Episode of Season 52",
+   "url": "https://people.com/is-snl-new-tonight-dec-26-what-to-know-about-the-next-episode-of-season-52-12413849",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/taW-HiVZhojLw-IIZiE4MZ4cghU=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/saturday-night-51-cast-020526-1-24b9b1be3fd24504a5acaaf49a427e4c.jpg",
+   "published": "2026-12-26T13:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "poKate Middleton finally locks perfect occasion to arrange William, Harry reunion",
+   "url": "https://jang.com.pk/en/78290-kate-middleton-finally-locks-perfect-occasion-to-arrange-william-harry-reunion-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-26/78290_060837_eng.jpg",
+   "published": "2026-12-26T18:16:24+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "UK bans unlicensed gambling sponsors ahead of new Premier League season",
+   "url": "https://jang.com.pk/en/78289-uk-bans-unlicensed-gambling-sponsors-ahead-of-new-premier-league-season-news",
+   "source": "jang.com.pk",
+   "category": "TV",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-26/78289_060751_eng.jpg",
+   "published": "2026-12-26T18:10:08+05:00",
+   "trending": true,
+   "trend_term": "sports today",
+   "also": [],
+   "trend_score": 500,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Melissa Gilbert Reveals the Note She Gave Katherine MacGregor to Convince Her to Quit Smoking: ‘I Won’t Fart If You Don’t Smoke’",
+   "url": "https://people.com/melissa-gilbert-reveals-note-she-gave-katherine-macgregor-to-quit-smoking-12403443",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/N3uBNjOk0usWU4AIdDM-VsifMIQ=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Melissa-Gilbert-Katherine-MacGregor-122126-2-735fbf235e464ec3b6d4503398149dd8.jpg",
+   "published": "2026-12-26T13:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Spider-Man’s Formidable Foe",
+   "url": "https://people.com/people-puzzler-crossword-december-26-2026-12384082",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/kgBmJg2FTAWH4Au_Tnb48Oa9yyc=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Promo_3X2_02_SAT_WilliamDafoe_12262026-f48e0eadbebc41dcadd6027aafc91d61.jpg",
+   "published": "2026-12-26T13:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kate Middleton makes special gesture to performers as sixth carol service finally airs",
+   "url": "https://jang.com.pk/en/78288-kate-middleton-makes-special-gesture-to-performers-as-sixth-carol-service-finally-airs-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-26/78288_050346_eng.jpg",
+   "published": "2026-12-26T17:03:39+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "What Happened to John Tuggle? Why ‘Mr. Irrelevant’ Inspired Millions After His Death at 25",
+   "url": "https://people.com/what-happened-to-john-tuggle-mr-irrelevant-12379636",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/g__FeJdYM6VkQZQI889nMgX_fn4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/john-tuggle-david-corenswet-100626-b0efbb53876844128e6a3891556b154e.jpg",
+   "published": "2026-12-26T12:00:00+00:00",
+   "trending": true,
+   "trend_term": "bill parcells",
+   "also": [],
+   "trend_score": 20000,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Whatever Happened to These 11 Christmas Movie Child Stars?",
+   "url": "https://people.com/where-are-christmas-movie-child-stars-today-12404316",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/AI9_-DTjqIEEGQBHVVwbcBvsi6k=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/kids-in-christmas-movies-1-122326-a290b98bd2874356a56aeb593c35fa8c.jpg",
+   "published": "2026-12-26T11:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Celebrities Who Are on OnlyFans (and How Much They Make)",
+   "url": "https://people.com/celebrities-on-onlyfans-12383466",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/hFpM2qlHqGe5Jyg4r8VoKDXsWZk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Donna-Mills-Gleb-Savchenko-Denise-Richards-63112152026-fa776639d774459a88c789fea4f16eeb.jpg",
+   "published": "2026-12-26T11:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "What Happened to the Cast of “National Lampoon’s Christmas Vacation”?",
+   "url": "https://people.com/national-lampoons-christmas-vacation-cast-where-are-they-now-12238657",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/Mdv3uBPCuTnIF3jhBAP81hbXS2A=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/national-lampoons-christmas-vacation-JohnnyGalecki-JulietteLewis-ChevyChaseBeverlyDAngelo--858f2f5a2b8c4b5594d337564dd580a1.jpg",
+   "published": "2026-12-26T11:05:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Lily Collins offers glimpse into baby Tove’s ‘extra special’ first Christmas",
+   "url": "https://jang.com.pk/en/78286-lily-collins-offers-glimpse-into-baby-toves-extra-special-first-christmas-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-26/78286_040445_eng.jpg",
+   "published": "2026-12-26T16:04:44+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "“Harry Potter”’s Bel Powley Breaks Down Aunt Petunia’s Cruelty Toward Harry: ‘There Is a Love Somewhere’ (Exclusive)",
+   "url": "https://people.com/harry-potter-star-bel-powley-breaks-down-aunt-petunia-cruelty-exclusive-12407251",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/gAKB04OiwwEA_xh7dat-qSZX8FQ=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Dominic-Mclaughlin-Harry-Potter-Daneil-Rigby-Bel-Powley-Dursleys-122226-ef8fd64741514be98535e0bdb2af7c4c.jpg",
+   "published": "2026-12-26T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "We're Staging a Meet-Cute Between You & These Secrets From The Holiday",
+   "url": "https://www.eonline.com/news/1312613/were-staging-a-meet-cute-between-you-and-these-15-secrets-about-the-holiday?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "Movies",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261210/3c5c13ad-a77a-4dff-93cc-ca5f55988684_1796932519.jpg",
+   "published": "2026-12-26T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "11 Rare Facts About the Making of “Elf”",
+   "url": "https://people.com/elf-movie-fun-facts-12238643",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/i20cuhCVY5lxR6-I5G8M6Jv-1Y4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/will-ferrell-elf-06edaf1e85b7477d9ed85dda40cbdf29.jpg",
+   "published": "2026-12-26T10:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Princess Diana brother's wife reacts to ‘unexpected Christmas’ surprise: ‘hopefully pregnant’",
+   "url": "https://jang.com.pk/en/78284-princess-diana-brothers-wife-reacts-to-unexpected-christmas-surprise-hopefully-pregnant-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-26/78284_033804_eng.jpg",
+   "published": "2026-12-26T15:38:20+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Palace announces release of King Charles, Idris Elba Netflix documentary ‘The Trust’",
+   "url": "https://jang.com.pk/en/78283-palace-announces-release-of-king-charles-idris-elba-netflix-documentary-the-trust-news",
+   "source": "jang.com.pk",
+   "category": "Streaming",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-26/78283_030921_eng.jpg",
+   "published": "2026-12-26T15:09:15+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Original Cast of “Harry Potter ”Shares Memories from Filming 2001’s “Sorcerer’s Stone”",
+   "url": "https://people.com/original-harry-potter-cast-on-filming-2001-sorcerers-stone-12411247",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/6t-qD774_sXerPRBCyeX4mNMgZo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/potter-tout-3ccb512bee4e4127b9b6e86a54e98d6b.jpg",
+   "published": "2026-12-26T10:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "‘Abbott Elementary’ Season 6 Officially Returns This January",
    "url": "https://collider.com/abbott-elementary-season-6-return-january-2027/",
@@ -314,7 +853,7 @@
    "trending": true,
    "trend_term": "x-men",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -489,10 +1028,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/09f0134410ecef81908005aab2487d5f877c88ca379e2e153189e7178c09afea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2Feded1592658f703a00b1cf0339cc7e05.jpg",
    "published": "2026-12-26T02:10:05+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "eonline.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Big move"
    ]
@@ -601,12 +1142,10 @@
    "category": "Movies",
    "image": "https://people.com/thmb/JDzyMKOd-ImcRAqVAxHiBzTxJo4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/clueless-a9f0131becfe46a9a4d657e3b184f5fa.jpg",
    "published": "2026-12-26T01:00:00+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -824,6 +1363,19 @@
    "mw": [
     "Big move"
    ]
+  },
+  {
+   "title": "J.K. Rowling Says Her Family Gave HBO’s ‘New Harry Potter’ Series a 10/10: ‘This Time, We Did It Right’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/j-k-rowling-says-her-221841155.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/eaddf84d0960be681f08f225e232f620057b213c672a074e665247af509076bc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Faad5b3e9481dadf855d5e0b0e49737ea.jpg_up.jpg",
+   "published": "2026-12-25T22:18:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "Catholic Podcaster Says Bad Christian Movies ‘Deserve to Fail’ After Watching Kirk Cameron’s ‘Saving Christmas’",
@@ -1179,10 +1731,12 @@
    "category": "TV",
    "image": "https://people.com/thmb/i-MVBf3YrBbKT_DKhqT79UhMdsk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Lucien-Laviscount-ashley-park-emily-in-paris-122126-c34b33ffaee44ec9ab6fb50be0b3f8b4.jpg",
    "published": "2026-12-25T19:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1342,9 +1896,11 @@
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/obsession-inde-navarrette-michael-johnston.jpg",
    "published": "2026-12-25T17:06:13+00:00",
    "trending": true,
-   "trend_term": "netflix",
-   "also": [],
-   "trend_score": 0,
+   "trend_term": "netflix · covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -1822,10 +2378,10 @@
    "category": "Celebrity",
    "image": "https://people.com/thmb/5XGqenwS5qugkZUQuSufuv3ABPs=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Zach-Ertz-Nick-Sirianni-122526-78d146341c244ca0bd1be1c01d976996.jpg",
    "published": "2026-12-25T14:51:29+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "sports today",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": [
     "Wedding"
    ]
@@ -2041,6 +2597,19 @@
    "mw": []
   },
   {
+   "title": "New movies to watch this weekend: See 'Jumanji: Open World' and 'Werwulf' in theaters, rent or buy 'Club Kid,' stream 'The Further Mis-Adventures of Cliff Booth' on Netflix",
+   "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-jumanji-open-world-and-werwulf-in-theaters-rent-or-buy-club-kid-stream-the-further-mis-adventures-of-cliff-booth-on-netflix-120000733.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/82c51a27a1c515a8a0936aac22cb051bcee95c0cd2550e8ef5cde2f80b72bb92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-badge-top-left-14_4914.png",
+   "published": "2026-12-25T12:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Every“ Bachelorette” Couple Who Is Still Together",
    "url": "https://people.com/all-of-the-bachelorette-couples-who-are-still-together-12407277",
    "source": "people.com",
@@ -2074,19 +2643,6 @@
    "source": "people.com",
    "category": "Movies",
    "image": "https://people.com/thmb/w_b2RR-qN-untmHisSXVIssQDh8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/artificial-cast-andrew-garfield-121826-debbe77728704f55ba3212366cc9e785.jpg",
-   "published": "2026-12-25T12:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": []
-  },
-  {
-   "title": "New movies to watch this weekend: See 'Jumanji: Open World' and 'Werwulf' in theaters, rent or buy 'Club Kid,' stream 'The Further Mis-Adventures of Cliff Booth' on Netflix",
-   "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-jumanji-open-world-and-werwulf-in-theaters-rent-or-buy-club-kid-stream-the-further-mis-adventures-of-cliff-booth-on-netflix-120000733.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "image": "https://s.yimg.com/lo/mysterio/api/82c51a27a1c515a8a0936aac22cb051bcee95c0cd2550e8ef5cde2f80b72bb92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-badge-top-left-14_4914.png",
    "published": "2026-12-25T12:00:00+00:00",
    "trending": false,
    "trend_term": null,
@@ -3179,12 +3735,11 @@
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261224/6d9dd969-766d-4097-a143-bdd413a4ba9d_1798144837.jpg",
    "published": "2026-12-24T21:34:38+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 2 sites",
    "also": [
-    "usmagazine.com",
-    "yahoo.com"
+    "usmagazine.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -4389,7 +4944,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 2200,
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Sudden"
