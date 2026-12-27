@@ -1,17 +1,393 @@
 {
- "generated_at": "2026-12-26T20:42:55.812138+00:00",
+ "generated_at": "2026-12-27T00:29:06.861372+00:00",
  "date_us": "2026-12-26",
  "per_site": {
-  "usmagazine.com": 15,
+  "usmagazine.com": 13,
   "news.meaww.com": 1,
-  "profiles.yahoo.com": 8,
-  "yahoo.com": 17,
+  "profiles.yahoo.com": 6,
+  "yahoo.com": 18,
   "jang.com.pk": 10,
   "collider.com": 10,
   "people.com": 47,
-  "eonline.com": 23
+  "eonline.com": 20
  },
  "items": [
+  {
+   "title": "‘Harry Potter’ HBO Series Reviews: What Critics Are Saying About the New Adaptation",
+   "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/harry-potter-hbo-series-reviews-001921445.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "image": "https://s.yimg.com/lo/mysterio/api/635306d595855aca77b17c4bd074ade1e256fb8f1c70d1db6feb02d32f779111/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_hollywood_reporter_217%2F38735e0b1f31ffeeca9e84d5d7445e74.jpg",
+   "published": "2026-12-27T00:19:21+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Chase Chrisley Jokes He’d Be ‘Broke’ If He’d Had Kids With Some Exes. He Once Wanted a Baby ‘Right Now’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/chase-chrisley-jokes-d-broke-001524511.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/0758515fca517da74810a5523a5b75c349458555037da113cab27b297fad7c4e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F72885625b77787aa13770a582890c90e.jpg",
+   "published": "2026-12-27T00:15:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "J.K. Rowling Sparks Backlash Over Response To Trans Parody Account",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/j-k-rowling-sparks-backlash-001343581.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/17cff5110236f8fadf68b2490f968b90b81a54934374c3244c7f067a5834c3a9/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fdeadline.com%2F7e5f32ee9391c8271d02026dbffbd8d0.jpg",
+   "published": "2026-12-27T00:13:43+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ratboys, Friko, Florry (And Santa) Wrap Up 2026 On Stage In Chicago",
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/ratboys-friko-florry-santa-wrap-001255358.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/c32ba89e7f0e05cbf70e630584c58d0ec055b23db2afc089da7d85e62b97c8dc/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2Fa8df465b8e71d88ed5a32e1da2f7a379.jpg_up.jpg",
+   "published": "2026-12-27T00:12:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Luca Guadagnino Says AI Could Replace Filmmakers: ‘Like Every Technology, it Can Only Become Better’",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/luca-guadagnino-says-ai-could-000840954.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/02c036652fcab4eacd95193d820a19f2f192ea51cd086e5ea515013b9bf528e5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F9b9bd4b625f15ca169e157552e3cdd13.png",
+   "published": "2026-12-27T00:08:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "I Just Found Out Inde Navarrette Thought Her Obsession Audition Went 'Awful'",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/just-found-inde-navarrette-thought-000600591.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/cacafac578aa884dd803249d91ae7907bce9097378332c66b0c539fb82712a85/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2Fd758dc5f9ace6826e481e5d1057ced78.png",
+   "published": "2026-12-27T00:06:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The Office Plot Hole That Still Makes No Sense",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/office-plot-hole-still-makes-000500592.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/c048c3a117c57f23bf4ecfe2b6200b2bc251c6fe5b563cff377f369ac36d578b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fgiant_freakin_robot_articles_628%2Fcb5970ba493439ee6559c8e0fb6eca89.png",
+   "published": "2026-12-27T00:05:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Jenny Mollen Objected to a Waitress Offering Her Kids Juice. A YouTuber Brought Up Her Flight With Head Lice",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jenny-mollen-objected-waitress-offering-000056088.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/7112f00a28b21cb20d690817978a6cc856f955fe6f623520b61f274b826c837d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F9dd980a52e23de92147eab21cd5eced0.jpg",
+   "published": "2026-12-27T00:00:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "The Original ‘Friday the 13th’ Officially Leaves Netflix on New Year’s Day",
+   "url": "https://collider.com/friday-the-13th-leaving-netflix-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/07/friday-the-13th.jpeg",
+   "published": "2026-12-27T00:00:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ryan Seacrest Shares Joyful Christmas and Birthday Photos After Emotional Holiday Last Year",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/ryan-seacrest-shares-joyful-christmas-234936426.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/9c44aa2c362bbe9691fe0d846e580fc82ed4dfc518202fed6e1c41894e17071c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcloser_weekly_articles_556%2Fcb9cc70dcb27a551dab98da12944c779.png",
+   "published": "2026-12-26T23:49:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kate Middleton’s ‘Snooty’ Behavior With Two Young Girls Slammed As Critics Claim There Would Be ‘Outrage’ If It Were Meghan",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/kate-middleton-snooty-behavior-two-233000821.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/569d6f80e0acdf8b2f73b8be17a830119f22a2bed717c883fd28b91b34e7403e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F21c14319aebb9a865f1f14d5367e1b9b.png_up.jpg",
+   "published": "2026-12-26T23:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Mackenzie Phillips reveals the reason she’s ‘very happy’ single months after sharing 15-year celibacy",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/mackenzie-phillips-reveals-reason-she-232426539.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/00c1a00979eaf7615885d4f76db11bf4cadf701ba8471c64d7e7e5aa83efab32/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2Faebf4d08e7916085f1f7556cab2192b2.jpg",
+   "published": "2026-12-26T23:24:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "8 Fantasy Shows With Pilot Episodes That Are 10/10, No Notes",
+   "url": "https://collider.com/fantasy-shows-pilot-episodes-perfect/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/game-of-thrones.jpg",
+   "published": "2026-12-26T23:08:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "7 Great Books Recommended by Stephen King",
+   "url": "https://collider.com/best-books-recommended-by-stephen-king/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/trad-wife-book.jpg",
+   "published": "2026-12-26T23:05:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "“The Secret World of Alex Mack’s” Darris Love Reflects on Life-Changing Role, Says Larisa Oleynik’s Mom Looked Out for the Young Cast",
+   "url": "https://people.com/the-secret-world-of-alex-mack-darris-love-reflects-on-role-and-cast-bond-12194953",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/Yi7JhH3QTtexZb-uEtr7-TTiT8Q=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/THE-SECRET-WORLD-OF-ALEX-MACK-051326-63c3f6a22b1e4927b4c01b3a7c312e07.jpg",
+   "published": "2026-12-26T23:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "AMC's 4-Season Western Thriller Is So Good, It Got a Rare 100% on Rotten Tomatoes",
+   "url": "https://collider.com/dark-winds-amc-western-thriller-perfect-rotten-tomatoes-score/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/dark-winds-season-4-joe-horseback.jpg",
+   "published": "2026-12-26T22:48:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "5 Sci-Fi Books That Predicted the Future a Little Too Well",
+   "url": "https://collider.com/sci-fi-books-predicted-future/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/image011-1.jpg",
+   "published": "2026-12-26T22:42:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jacob Elordi, Lewis Hamilton Join Major Kardashian-Jenner Tradition",
+   "url": "https://www.eonline.com/news/1439108/jacob-elordi-lewis-hamilton-join-kardashian-gingerbread-house-tradition?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "Celebrity",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/52e888bd-a111-4028-b5f2-181cebe847ad_1798323671.jpg",
+   "published": "2026-12-26T22:39:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "10 Hard Sci-Fi Books That Are Perfect From the First Word to the Last",
+   "url": "https://collider.com/hard-sci-fi-books-perfect-first-word-to-last/",
+   "source": "collider.com",
+   "category": "Celebrity",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ship-in-cover-of-tau-zero-by-poul-anderson.jpg",
+   "published": "2026-12-26T22:30:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Melissa Gilbert Recalls Katherine MacGregor Taking “Little House ”Child Actors to See “Jaws, ”but One Thing Didn’t Go as Expected",
+   "url": "https://people.com/melissa-gilbert-recalls-katherine-macgregor-taking-little-house-kids-to-jaws-12403727",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/8-EJ6vh5oxrQIcK41kpIs2nnZGY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Melissa-Gilbert-Kittle-House-on-the-Prairie-cast-122126-f8ce3fd6eb5245f381417819b0a4c348.jpg",
+   "published": "2026-12-26T22:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "'Andor' Meets 'Firefly' in This Forgotten 47-Year-Old Sci-Fi Space Opera",
+   "url": "https://collider.com/blakes-7-sci-fi-space-opera-andor-meets-firefly/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/andor.jpg",
+   "published": "2026-12-26T22:10:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "William Shatner Says He Was Broke and Living in a Truck After “Star Trek”’s Cancellation",
+   "url": "https://people.com/william-shatner-says-he-was-broke-and-living-in-truck-after-star-trek-cancellation-12418452",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/YhA7i3MnATkQiW4C9tl1UO5OEh8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/William-Shatner-attends-the-53rd-Annual-Saturn-Awards-040226-19bb2ddbea4848c4827aec86a27979f4.jpg",
+   "published": "2026-12-26T21:42:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
+   "title": "Every Jurassic Park Movie, Ranked Once and for All",
+   "url": "https://collider.com/jurassic-park-movies-ranked/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/01/jurassic-park-jeff-goldblum.jpg",
+   "published": "2026-12-26T21:38:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Rugby Star Charlie Willett Announces Divorce in \"Twist\" Christmas Post",
+   "url": "https://www.eonline.com/news/1439105/rugby-star-charlie-willett-announces-divorce-in-plot-twist-christmas-post?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "Celebrity",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/98bee8f8-d7e2-4a71-8197-57d6adcbc354_1798315989.jpg",
+   "published": "2026-12-26T21:18:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
+   "title": "Mackenzie Phillips Says She’s ‘Not Interested’ in Finding Love Again",
+   "url": "https://people.com/mackenzie-phillips-says-shes-not-interested-in-finding-love-again-12418418",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/WuhQdP09bAz37ED1RfunIV83c5U=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/mackenzie-phillips-1-a64ff7e160e04faab0ffadb68eefa903.jpg",
+   "published": "2026-12-26T21:09:41+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "We Officially Ranked the 10 Best Sci-Fi Horror Movies of All Time",
+   "url": "https://collider.com/best-sci-fi-horror-movies/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/annihilation.jpeg",
+   "published": "2026-12-26T21:05:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Degrassi's Shane Kippel Reveals Hair Transplant Transformation",
+   "url": "https://www.eonline.com/news/1439106/degrassis-shane-kippel-reveals-hair-transplant-transformation-photos?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "TV",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/73e31214-ab96-4490-a1aa-13d62bef3182_1798318167.jpg",
+   "published": "2026-12-26T21:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Best New Wave Albums of All Time, Ranked",
+   "url": "https://collider.com/best-new-wave-albums-all-time-ranked/",
+   "source": "collider.com",
+   "category": "Music",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/rio-duran-duran-album-cover-1982.jpg",
+   "published": "2026-12-26T20:50:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Harriet Phillips' rarely seen teenage daughter Georgina makes royal debut at Sandringham",
    "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/harriet-phillips-rarely-seen-teenage-111912339.html",
@@ -279,7 +655,7 @@
    "source": "eonline.com",
    "category": "Streaming",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261218/5ff3d923-bc56-425a-9e7f-e3acd926cdb7_1797640336.jpg",
-   "published": "2026-12-26T19:51:48+00:00",
+   "published": "2026-12-26T19:51:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -381,18 +757,16 @@
    "mw": []
   },
   {
-   "title": "Brandi Glanville Slams Ex Eddie Cibrian in Fiery Co-Parenting Update",
-   "url": "https://www.eonline.com/news/1439095/brandi-glanville-slams-ex-eddie-cibrian-in-christmas-co-parenting-update?cmpid=rss-syndicate-genericrss-us-top_stories",
-   "source": "eonline.com",
+   "title": "Emma Watson Reveals Surprising Career Change in Rare Life Update",
+   "url": "https://www.usmagazine.com/celebrity-news/news/emma-watson-shares-surprise-career-move-in-rare-life-update/",
+   "source": "usmagazine.com",
    "category": "Celebrity",
-   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20250613/7c741c41-5a85-4f2b-9bdb-03b21d6deb93_1749822068.jpg",
-   "published": "2026-12-26T18:11:18+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "people.com"
-   ],
-   "trend_score": 2000,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Emma-Watson-GettyImages-2282221111.jpg?crop=0px%2C6px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-26T17:47:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -402,10 +776,12 @@
    "category": "TV",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261226/be656a6f-cf26-431c-bddd-9c68294b13f6_1798305834.jpg",
    "published": "2026-12-26T17:32:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -415,6 +791,19 @@
    "category": "Celebrity",
    "image": "https://people.com/thmb/ZQw9aK_Udo0o-AjfIp1ElqeFoUg=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Hawk-Lands-Seahawks-Fan-02-122626-60db9786b5f94c219e41122313d6063d.jpg",
    "published": "2026-12-26T17:24:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Inside Demi Moore and More Stars' Festive Christmas Celebrations",
+   "url": "https://www.usmagazine.com/celebrity-news/pictures/how-stars-celebrated-2026-christmas-mariah-carey-more/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/How-Demi-Moore-and-More-Celebrates-Christmas-2026.jpeg?w=1000&h=563&crop=1&quality=70&strip=all",
+   "published": "2026-12-26T17:08:27+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -465,6 +854,19 @@
    ]
   },
   {
+   "title": "J.K. Rowling Shares Candid Reaction to New ‘Harry Potter’ Series Amid Scrutiny: ‘Did It Right’",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/j-k-rowling-shares-candid-164154194.html",
+   "source": "profiles.yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/eb6e4a9a2bb2c57098233aa34d5688767fc357557c490cc24746f991f31060d0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F544f665d591d235e2247facb099cbe56.jpg",
+   "published": "2026-12-26T16:41:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Madonna Cozies Up to Boyfriend Akeem Morris and Her 4 Daughters While Spending Christmas in the English Countryside",
    "url": "https://people.com/madonna-spends-christmas-with-boyfriend-akeem-morris-daughters-in-english-countryside-photos-12417062",
    "source": "people.com",
@@ -476,6 +878,23 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Bozoma Saint John’s Husband Keely Watson Reacts to Her Homecoming on Christmas After Fall: ‘My Gift’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/bozoma-saint-john-husband-keely-161848881.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/32fa6542c85b1aee67191fe42997053e788e9688561bf40f63fdbd56d3457ef8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Ff01167558cf5c135e30ca9827157c5d8.jpg",
+   "published": "2026-12-26T16:18:48+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding"
+   ]
   },
   {
    "title": "Amy Schumer Rocks Plunging Bathing Suit During Christmas Girls' Trip",
@@ -699,6 +1118,23 @@
    "mw": []
   },
   {
+   "title": "Brandi Glanville Won’t Be ‘The Bigger Person’ With Ex Eddie Cibrian Anymore",
+   "url": "https://www.usmagazine.com/celebrity-news/news/brandi-glanville-claims-shes-done-with-ex-eddie-cibrian/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Brandi-Glanville-and-Eddie-Cibrian.png?crop=0px%2C68px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-26T15:13:42+00:00",
+   "trending": true,
+   "trend_term": "covered by 4 sites",
+   "also": [
+    "eonline.com",
+    "people.com",
+    "yahoo.com"
+   ],
+   "trend_score": 4000,
+   "mw": []
+  },
+  {
    "title": "Warner Bros. Officially Removes $90M Misfire From 200 Additional Theaters After Digital Debut",
    "url": "https://collider.com/bill-hader-cat-in-the-hat-removed-from-theaters-digital-release-date/",
    "source": "collider.com",
@@ -749,6 +1185,21 @@
    "also": [],
    "trend_score": 0,
    "mw": []
+  },
+  {
+   "title": "Brooke Shields Poses With Husband Chris Henchy, Their Kids After His Arrest",
+   "url": "https://www.usmagazine.com/celebrity-news/news/brooke-shields-marks-christmas-with-family-after-husbands-dwi/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Brooke-Shields-Christmas.jpeg?crop=0px%2C234px%2C1500px%2C848px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2026-12-26T14:37:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
   },
   {
    "title": "NBC Officially Brings Back ‘Line of Fire’ in February",
@@ -887,12 +1338,10 @@
    "category": "Awards",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2254683505-janelle-james.jpg?crop=0px%2C90px%2C1200px%2C677px&resize=1000%2C563&quality=78&strip=all",
    "published": "2026-12-26T13:00:00+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": []
   },
   {
@@ -1766,12 +2215,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Bozoma-Saint-John-.jpeg?crop=0px%2C361px%2C1500px%2C848px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-12-25T23:53:06+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Wedding"
    ]
@@ -2010,12 +2457,10 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2022/02/Keke-Wyatt-Family-Guide-Meet-Her-Kids-With-Rahmat-Morton-Michael-Ford-Zackariah-Darring-Feature.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
    "published": "2026-12-25T21:34:37+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Wedding"
    ]
@@ -3003,11 +3448,12 @@
    "image": "https://s.yimg.com/lo/mysterio/api/0c85d955c22b2b2de8d624b5bc45047d4df5acb5b1e688532d85d060200b87f5/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F8dd3b0de6081c12387185e19fcce19d4.jpg",
    "published": "2026-12-25T14:34:11+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "people.com"
+    "people.com",
+    "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -3031,11 +3477,12 @@
    "image": "https://s.yimg.com/lo/mysterio/api/f4ba110b3d76bd4afd4ac011a7a1c7686acd42c2273aa898d50d5757939785aa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fe852c65f1957f5b28d3af4733726ae61.jpg",
    "published": "2026-12-25T14:30:50+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "people.com",
     "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "Big move"
    ]
@@ -3201,10 +3648,10 @@
    "category": "Streaming",
    "image": "https://s.yimg.com/lo/mysterio/api/82c51a27a1c515a8a0936aac22cb051bcee95c0cd2550e8ef5cde2f80b72bb92/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-badge-top-left-14_4914.png",
    "published": "2026-12-25T12:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "best movies to stream right now",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -3609,9 +4056,9 @@
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/hell-or-high-water-1.jpg",
    "published": "2026-12-25T05:51:12+00:00",
    "trending": true,
-   "trend_term": "netflix",
+   "trend_term": "best movies to stream right now",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -4530,9 +4977,9 @@
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/is-god-is-mallori-johnson-kara-young.jpg",
    "published": "2026-12-24T20:52:12+00:00",
    "trending": true,
-   "trend_term": "netflix",
+   "trend_term": "best movies to stream right now",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -4612,7 +5059,7 @@
    "trending": true,
    "trend_term": "will riley",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": [
     "Split"
    ]
