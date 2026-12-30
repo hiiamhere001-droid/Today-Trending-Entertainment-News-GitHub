@@ -175,7 +175,7 @@ function renderOk(){
     var row=document.createElement("div");row.className="okrow";
     var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
     a.appendChild(img(i.image,""));
-    var d=document.createElement("div");var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
+    var d=document.createElement("div");var h=document.createElement("h3");h.textContent=i.title_bn||i.title;d.appendChild(h);
     var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);d.appendChild(m);
     a.appendChild(d);row.appendChild(a);
     var u=document.createElement("button");u.className="undo";u.textContent="Undo";u.onclick=function(){undo(k)};row.appendChild(u);
@@ -263,7 +263,7 @@ function render(){
     a.appendChild(img(i.image,"im"));a.appendChild(tickBtn(i));
     var b=document.createElement("div");b.className="bd";
     var t=document.createElement("span");t.className="tag";t.textContent=i.category;b.appendChild(t);
-    var h=document.createElement("h3");h.textContent=i.title;b.appendChild(h);
+    var h=document.createElement("h3");h.textContent=i.title_bn||i.title;b.appendChild(h);
     var m=document.createElement("div");m.className="meta";m.textContent=i.source+" · "+ago(i.published);b.appendChild(m);
     if(i.trending){var x=document.createElement("div");x.className="hot";x.textContent="🔥 Trending: "+i.trend_term;b.appendChild(x)}
     if(isMW(i)){var y=document.createElement("div");y.className="mw";y.textContent="⭐ Most Work: "+i.mw.join(", ");b.appendChild(y)}
@@ -274,7 +274,7 @@ function render(){
     var a=document.createElement("a");a.className="fs";a.href=i.url;a.target="_blank";a.rel="noopener noreferrer";
     a.appendChild(img(i.image,""));a.appendChild(tickBtn(i));
     var d=document.createElement("div");
-    var h=document.createElement("h3");h.textContent=i.title;d.appendChild(h);
+    var h=document.createElement("h3");h.textContent=i.title_bn||i.title;d.appendChild(h);
     var m=document.createElement("div");m.className="meta";
     var s=document.createElement("span");s.className="ago";s.textContent=ago(i.published);
     m.appendChild(s);m.appendChild(document.createTextNode(" · "+i.source+" · "+i.category+(i.trending?" · 🔥":"")+(isMW(i)?" · ⭐":"")));

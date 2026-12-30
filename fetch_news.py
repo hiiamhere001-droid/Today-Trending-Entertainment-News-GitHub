@@ -21,8 +21,6 @@ FEED_HINTS = {
     "news.meaww.com": ["https://news.meaww.com/feed"],
     # People's Entertainment feed (hosted by its publisher, Dotdash Meredith)
     "people.com": ["https://feeds-api.dotdashmeredith.com/v1/rss/google/cc522820-4870-4a9a-9d5a-4a08b7a572f8"],
-    # E! Online top stories
-    "eonline.com": ["https://feeds.eonline.com/eonline/topstories"],
 }
 # Sites with no RSS: listing pages to scan and the article-link pattern to keep.
 SCRAPE = {
@@ -40,9 +38,7 @@ FALLBACK_SCRAPE = {
     "people.com": {"lists": ["https://people.com/entertainment/"],
                    "pattern": r"^https://people\.com/[a-z0-9-]+-\d{7,9}/?$"},
 }
-FALLBACK_SCRAPE["eonline.com"] = {"lists": ["https://www.eonline.com/news"],
-                   "pattern": r"^https://www\.eonline\.com/news/\d+/[a-z0-9_-]+/?$"}
-ENT_ONLY = {"eonline.com", "people.com", "usmagazine.com", "collider.com", "yahoo.com", "profiles.yahoo.com"}
+ENT_ONLY = {"people.com", "usmagazine.com", "collider.com", "yahoo.com", "profiles.yahoo.com"}
 MAX_ARTICLES = 30
 KEEP_DAYS = 3     # calendar dates kept in news.json: today + the 2 before it
 SITE_TZ = ZoneInfo("Asia/Dhaka")   # whose midnight starts a new date (same as TZ_HOURS in index.html)
@@ -344,6 +340,36 @@ def is_entertainment(host, title, tags, url):
         return True
     return bool(STRONG.search(text)) or "/entertainment/" in url
 
+# ---------- Bangla titles ----------
+def to_bangla(text):
+    """Free Google Translate endpoint (no API key). Returns None if it fails."""
+    try:
+        r = requests.get("https://translate.googleapis.com/translate_a/single", headers=UA, timeout=15,
+                         params={"client": "gtx", "sl": "auto", "tl": "bn", "dt": "t", "q": text})
+        r.raise_for_status()
+        out = "".join(part[0] for part in r.json()[0] if part[0]).strip()
+        return out or None
+    except Exception as e:
+        print("   translate fail:", str(e)[:80])
+        return None
+
+def add_bangla(items):
+    """Adds it['title_bn']. Saved translations are reused. The English title is kept for filters."""
+    fails = done = 0
+    for it in items:
+        if it.get("title_bn"):
+            continue
+        bn = to_bangla(it["title"])
+        if bn:
+            it["title_bn"] = bn
+            done, fails = done + 1, 0
+        else:
+            fails += 1
+            if fails >= 5:      # service is blocking us: try again on the next run
+                break
+        time.sleep(0.2)
+    print("titles translated:", done)
+
 def main():
     sites = json.load(open("sites.json"))
     trends = trends_us()
@@ -355,6 +381,7 @@ def main():
         old_items = json.load(open("news.json", encoding="utf-8")).get("items", [])
     except Exception:
         old_items = []
+    old_bn = {o.get("title"): o["title_bn"] for o in old_items if o.get("title_bn")}
     old_images = {norm_url(o.get("url")): o["image"] for o in old_items if o.get("image")}
     for site in sites:
         if isinstance(site, dict):
@@ -381,7 +408,7 @@ def main():
             if not is_entertainment(host, e["title"], e["tags"], url):
                 continue
             seen_urls.add(norm_url(url))
-            # People and E!: if the feed has no thumbnail, reuse the saved one or read the article's og:image.
+            # People: if the feed has no thumbnail, reuse the saved one or read the article's og:image.
             if host in FALLBACK_SCRAPE and not e["image"]:
                 e["image"] = old_images.get(norm_url(url))
                 if not e["image"]:
@@ -394,6 +421,10 @@ def main():
             kept += 1
         status[host] = kept
         print(f"{host}: source={used} entries={len(entries)} with_date={dated} kept_today={kept}")
+    # Saved stories from a website that is no longer in sites.json are removed.
+    old_items = [o for o in old_items if o.get("source") in status]
+    for o in old_items:
+        o["also"] = [x for x in o.get("also", []) if x in {fam(h) for h in status}]
     # Keep stories saved by earlier runs (feeds only show the newest posts), drop older dates.
     for o in old_items:
         w = parse_dt(o.get("published", ""))
@@ -426,6 +457,10 @@ def main():
         if "mw" not in it:            # computed once, then remembered in news.json
             it["mw"] = most_work(f"{it['title']} {it.get('_s', '')}")
         it.pop("_s", None)
+    for it in items:
+        if it["title"] in old_bn:
+            it["title_bn"] = old_bn[it["title"]]
+    add_bangla(items)
     # Newest first, oldest last (trending stories are no longer pushed to the top).
     items.sort(key=lambda i: parse_dt(i["published"]) or dt.datetime.min.replace(tzinfo=dt.timezone.utc), reverse=True)
     print("trending stories:", sum(1 for i in items if i["trending"]))
