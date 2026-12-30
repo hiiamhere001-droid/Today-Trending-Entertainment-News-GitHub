@@ -1,17 +1,390 @@
 {
- "generated_at": "2026-12-29T22:38:31.984764+00:00",
+ "generated_at": "2026-12-30T03:22:06.161924+00:00",
  "date_us": "2026-12-29",
  "per_site": {
-  "usmagazine.com": 15,
-  "news.meaww.com": 1,
+  "usmagazine.com": 19,
+  "news.meaww.com": 2,
   "profiles.yahoo.com": 8,
   "yahoo.com": 21,
   "jang.com.pk": 7,
   "collider.com": 10,
   "people.com": 46,
-  "eonline.com": 25
+  "eonline.com": 26
  },
  "items": [
+  {
+   "title": "Seth Rogen’s Mom Gets Into X Spat With Famous Writer Who Branded Her Son ‘Thoroughly Unattractive’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/seth-rogen-mom-gets-x-030302505.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/7b9d98df629b5569f45176761f347e7006b36ea1e8abe095b0bdae8d73038445/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmediaite_845%2Fd4aa32783e1165dc596c0a12c2cd32cc.jpg",
+   "published": "2026-12-30T03:03:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Busta Rhymes, The Rock, and More React to 'Incredible' Clint Eastwood Story",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/busta-rhymes-rock-more-react-030100015.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/6fdec971538015cc5c7997035e8a6e0d60b0637d663c10b9ae8211bac168c17a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F374e32d291893d8f50d9c482b93f8a58.jpg",
+   "published": "2026-12-30T03:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Robert Pattinson’s Very R-Rated Heist Thriller Sets Netflix Release Date",
+   "url": "https://collider.com/robert-pattinson-thriller-the-take-release-date-netflix-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/the-take-robert-pattinson-daisy-edgar-jones.jpg",
+   "published": "2026-12-30T03:00:28+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Law Roach Shares Why He Hasn’t Invoiced Zendaya In Nearly A Decade",
+   "url": "https://www.yahoo.com/entertainment/celebrity/fashion/articles/law-roach-shares-why-hasn-030000676.html",
+   "source": "yahoo.com",
+   "category": "Fashion",
+   "image": "https://s.yimg.com/lo/mysterio/api/e956b6ffd0c82bcbafe807f55119a588ebe2834f56cf78404fdc4056a7da789f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F21cf0e5dfd7a8dd3f86fbf9d5c00d0db.jpg",
+   "published": "2026-12-30T03:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Inside Mel Brooks’ 50-Year Friendship with Gene Wilder, and How He Supported Him During His Journey with Alzheimer’s: ‘It Made Me Cry a Lot’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/inside-mel-brooks-50-friendship-030000834.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d325692ae6dce3dc42af1ed53260b984f778fcf18ff330323c4bbeaa636b0a75/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F0e6f1cefe1d453c2186fd2875061b8a0.jpg",
+   "published": "2026-12-30T03:00:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Illness"
+   ]
+  },
+  {
+   "title": "Beyond The Valley 2026 Reveals Revised Lineup & Set Times Following Partial Cancellation",
+   "url": "https://www.yahoo.com/entertainment/music/festivals/articles/beyond-valley-2026-reveals-revised-024825765.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/e37b5402754774536f659b9d4a4c193d217e743ba7717541258eaf504e771086/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fmusic_feeds_654%2F5b41005c9c431845c7dbc5b4be785eaf.jpg",
+   "published": "2026-12-30T02:48:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "New Year's Eve plans? 5 TV specials worth staying in for",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/years-eve-plans-5-tv-024649454.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/b05235e1a76724f4125988330f287bf1aec56e363a21c5933505134cea219aca/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2F3de08fd621a75140c543a232beb6f480.jpg",
+   "published": "2026-12-30T02:46:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Robert Pattinson’s Most Divisive Performance of 2026 Hits Streaming",
+   "url": "https://collider.com/robert-pattinson-primetime-streaming-hbo-max-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/09/visionquest-trailer-vision-and-ultron-s-existential-odyssey1-500-x-8441-500-x-844-18.jpg",
+   "published": "2026-12-30T02:45:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Brandi Glanville takes bitter feud with ex Eddie Cibrian to the next level with savage move",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/brandi-glanville-takes-bitter-feud-024300713.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/e502774fb5224b8caac774fe9b842eef9a7a9608345f6f03f313659a8a1d7032/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2Fb2bbf420d0238e0e5e041eaf20e98596.jpg",
+   "published": "2026-12-30T02:43:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Jemele Hill Comes to Savannah James’ Defense Over “Unfair” Scrutiny, Highlights Double Standard Used on Ayesha Curry and Michelle Obama",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jemele-hill-comes-savannah-james-024002247.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/9c28100b5646c3c4142c5e81aaff8fcd575eaab44f1b787f91ea061f7546007a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcollege_football_network_979%2F620cb16126486b6a57b0a53258a31603.jpg",
+   "published": "2026-12-30T02:40:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "David Leitch’s ‘John Wick’-Style Crime Thriller Sets New Release Date",
+   "url": "https://collider.com/david-leitch-how-to-rob-a-bank-blu-ray-release-date-january-2027/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/how-to-rob-a-bank-anna-sawai-nicholas-hoult.jpg",
+   "published": "2026-12-30T02:31:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "14 Of The Most Shocking Celebrity Breakups Of 2026",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/14-most-shocking-celebrity-breakups-023102374.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/05a8f2dad4f7194131568fc68ae201ac360f09bf368742c77ef430be9dbb0135/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F4d2417b091deaa457a0e8e09f9b2ad2a.jpg",
+   "published": "2026-12-30T02:31:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "The Wild Critique The Sopranos’ Drea De Matteo Got A Week Before Landing The Show",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/wild-critique-sopranos-drea-matteo-023100496.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/92bd42dacbc35ea1df53fb6a89365da65d7adaa56bd945a72c9a346e3ef014bf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcinemablend_388%2F194eec66bfd46cc9109f11bd12d1c771.jpg",
+   "published": "2026-12-30T02:31:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Princess Charlene’s most spectacular jewelry moments of 2026, from dazzling diamonds to Old Hollywood glamour",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/princess-charlene-most-spectacular-jewelry-022146320.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/d741f3e7b3ad96898345c10a17288cc0107cd77266f5e16a84838dd12f0bf8fe/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fhola_americas_340%2Fc019aff0279b860e66ab0e54c484b2d2.jpg",
+   "published": "2026-12-30T02:21:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "DJ Sammy B of Influential Hip-Hop Group Jungle Brothers Dead at 59",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/dj-sammy-b-influential-hip-021918622.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/36517c55c83df5d59fad32eb632697852ed2c87cce3aa36098c2325f11b60d2f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcomplex_131%2F13b7172b428761e06c7c6cdb85ac9410.jpg",
+   "published": "2026-12-30T02:19:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "‘Mayfair Witches’ Is a No. 1 Streaming Hit Before the Fantasy Series Returns Tomorrow",
+   "url": "https://collider.com/alexandra-daddario-mayfair-witches-streaming-success-amc-plus-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/mayfair-witches.jpg",
+   "published": "2026-12-30T02:15:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Netflix Officially Says Goodbye to Anne Hathaway’s $327 Million Masterclass 'The Devil Wears Prada'",
+   "url": "https://collider.com/anne-hathaway-devil-wears-prada-leaving-netflix-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/anne-hathaway.jpg",
+   "published": "2026-12-30T02:13:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "'The Expanse' Creator’s New Sci-fi Project Officially Sets 2027 Release Date",
+   "url": "https://collider.com/the-expanse-creator-james-sa-corey-silence-release-date-may-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/11/wes-chatham-the-expanse-1.jpeg",
+   "published": "2026-12-30T02:00:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Martin Scorsese's Sports Masterpiece Is Officially Leaving Free Streaming",
+   "url": "https://collider.com/martin-scorsese-sports-raging-bull-leaving-tubi-january-2027/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/martin-scorsese.jpg",
+   "published": "2026-12-30T01:51:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "10 Years Later, Prime Video's 3-Part Historical Romance Series Is Still a Masterpiece",
+   "url": "https://collider.com/victoria-tv-show-prime-video-historical-romance-masterpiece/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2025/12/victoria-iii.jpg",
+   "published": "2026-12-30T01:51:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "CBS’ Hit New Legal Thriller Breaks Into HBO Max’s Top 10 as ‘Harry Potter’ Dominates",
+   "url": "https://collider.com/cbs-cupertino-streaming-success-hbo-max-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/renee-elise-goldsberry-cupertino.jpg",
+   "published": "2026-12-30T01:45:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "We Officially Ranked the 8 Best Thriller Movies of the 2010s",
+   "url": "https://collider.com/best-thriller-movies-2010s/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/inception-2010-3.jpg",
+   "published": "2026-12-30T01:32:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Law Roach Details Arguments With Clients Like Zendaya, Ariana Grande",
+   "url": "https://www.eonline.com/news/1439165/law-roach-details-arguments-bond-with-zendaya-ariana-grande?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "Fashion",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/d0d6a541-6cfc-4504-8b8e-8ccd44ac4213_1798591456.jpg",
+   "published": "2026-12-30T01:24:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Ashanti Reveals Her Engagement to Nelly Only Lasted 3 Days",
+   "url": "https://people.com/ashanti-reveals-nelly-engagement-lasted-3-days-12428436",
+   "source": "people.com",
+   "category": "Music",
+   "image": "https://people.com/thmb/B6JS0ZB1Z5VbguSvlRlAwosRhbg=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Nelly-Ashanti-Black-and-White-Ball-122926-8b2d4970b4eb456ab5977f51cd1f0174.jpg",
+   "published": "2026-12-29T23:26:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Law Roach Shares Shockingly Low Rate Zendaya Pays for Red Carpet Looks",
+   "url": "https://www.eonline.com/news/1439164/zendaya-paid-law-roach-s350-per-red-carpet-look-since-2011-now-pays-zero?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "Fashion",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/bccda02c-6c77-49f6-81fa-ead9729c88a6_1798585814.jpg",
+   "published": "2026-12-29T23:25:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Chevy Chase Drops Out of Upcoming “National Lampoon” Event as He Recovers from Recent Heart Issue",
+   "url": "https://people.com/chevy-chase-drops-out-upcoming-event-says-on-the-mend-still-12428326",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/EsDQjanPZdH45hOipSOqm48xWko=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/chevy-chase-cnn-event-122926-d354080f18d34c33a3c3f91e680cd4a7.jpg",
+   "published": "2026-12-29T23:21:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Kylie Kelce Shares Nicknames She Uses for Taylor Swift & Travis Kelce",
+   "url": "https://www.eonline.com/news/1439163/kylie-kelce-reveals-nicknames-for-taylor-swift-travis-kelce-tay-and-trav?cmpid=rss-syndicate-genericrss-us-top_stories",
+   "source": "eonline.com",
+   "category": "Celebrity",
+   "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/92692bff-f971-4e3d-804c-ddae34a78ef2_1798584783.jpg",
+   "published": "2026-12-29T23:21:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
   {
    "title": "Snooki’s ‘Horrific’ Holiday Pain Leads To New Diagnosis After Announcing She Was Cancer-Free",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/snooki-horrific-holiday-pain-leads-223000460.html",
@@ -153,15 +526,15 @@
   },
   {
    "title": "Lindsey Vonn Panics Watching Boyfriend Matthieu Bailet Charge Down Ski Slope Days After His Crash",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/lindsey-vonn-panics-watching-boyfriend-221522042.html",
-   "source": "yahoo.com",
+   "url": "https://people.com/lindsey-vonn-panics-watching-boyfriend-matthieu-bailet-charge-down-ski-slope-12428495",
+   "source": "people.com",
    "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/2b9a301ad7cc7cc1a9b2bacc7fcdf08ea495626d3c6eab150ba6626f34487a72/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F1f35d1a09aa7ba5aa665ab9293ba5585.jpg",
+   "image": "https://people.com/thmb/l2hTB8hPp3rz6eyAAmqpS9VKhVg=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Matthieu-Bailet-Lindsey-Vonn-2-122926-9b03c3390bb948c489ec35397e61ecc0.jpg",
    "published": "2026-12-29T22:15:22+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "people.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -185,15 +558,15 @@
   },
   {
    "title": "Ryan Seacrest Shares the Late Dick Clark’s ‘Really Good’ Advice for Hosting “New Year’s Rockin’ Eve” (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ryan-seacrest-shares-dick-clark-220829149.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/04538d31548e0e54a6613b01372c345c4e652afd287deb70e8b8890e7da4f623/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F411bc24e672e4eadbfad84398ca05e0c.jpg",
+   "url": "https://people.com/ryan-seacrest-shares-dick-clark-advice-for-hosting-new-years-rockin-eve-exclusive-12428301",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/rVZj1zyEnTqchWibtG4UvIj8XV8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/ryan-seacrest-dick-clark-nye-122926-b9f63b85bb634fabb9ea146f62b01467.jpg",
    "published": "2026-12-29T22:08:29+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "people.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": []
@@ -407,7 +780,7 @@
    "source": "eonline.com",
    "category": "Celebrity",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261229/880f2612-32f3-4f60-83fa-400e10c09ea7_1798574884.jpg",
-   "published": "2026-12-29T20:17:04+00:00",
+   "published": "2026-12-29T20:17:00+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
@@ -434,10 +807,10 @@
    "category": "Movies",
    "image": "https://people.com/thmb/2Ypn-lmBJeTvOZoObCzK3asSgVw=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/julianne-moore-xmas-family-3cb23dfa188b4b2588c94fa12bd49560.jpg",
    "published": "2026-12-29T19:47:33+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "julianne moore",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": []
   },
   {
@@ -494,6 +867,24 @@
    "trend_score": 0,
    "mw": [
     "Wedding"
+   ]
+  },
+  {
+   "title": "Mom 3 Killed, Body Dumped Near Highway by Father of Her 7-Month-Old: Police",
+   "url": "https://www.usmagazine.com/crime-news/news/man-allegedly-killed-missing-new-jersey-mom-dumped-body/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Mom-of-3-Killed-Body-Left-on-Side-of-Road-by-Father-of-Her-7-Month-Old.jpg?crop=0px%2C226px%2C1490px%2C841px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-29T19:21:44+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death",
+    "Sudden"
    ]
   },
   {
@@ -561,10 +952,12 @@
    "category": "TV",
    "image": "https://people.com/thmb/jz1fMz-QmCbUo_GRpA3fEPY1qTk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/barry-cutler-tout-8fa2bff0b949483d87ebea5a5cb36768.jpg",
    "published": "2026-12-29T19:03:57+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "news.meaww.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death"
    ]
@@ -668,18 +1061,110 @@
    "mw": []
   },
   {
-   "title": "Trinity Rodman Shares Photos from ‘Much Needed’ Nights Out with Friends After Ben Shelton Split",
-   "url": "https://people.com/trinity-rodman-has-much-needed-nights-out-with-friends-after-ben-shelton-split-12427543",
-   "source": "people.com",
+   "title": "Celebrity Deaths of 2026: AFL Player Jarman Impey and More",
+   "url": "https://www.usmagazine.com/celebrity-news/pictures/celebrity-deaths-of-2026-grateful-deads-bob-weir-and-more-stars-we-lost/",
+   "source": "usmagazine.com",
    "category": "Celebrity",
-   "image": "https://people.com/thmb/qH-bdLINrVhE_yi5nCqy02wSff4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Trinity-Rodman-split-122926-1ab2c781a12748b88093a6582878b49b.jpg",
-   "published": "2026-12-29T18:01:23+00:00",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Celebrity-Deaths-of-2026-Jarman-Impey.jpg?crop=0px%2C0px%2C1406px%2C795px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-29T18:45:32+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Detroit Lions Receive Brian Branch Injury Update After 'MNF' Hospitalization",
+   "url": "https://www.usmagazine.com/sports/news/detroit-lions-brian-branch-taken-to-hospital-during-mnf/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2312069896.jpg-brian-branch-december-2026.jpg?crop=0px%2C174px%2C1352px%2C764px&resize=1000%2C563&quality=78&strip=all",
+   "published": "2026-12-29T18:30:48+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ]
+  },
+  {
+   "title": "What Did Jonathan Haight Do? Florida Man Dies After Stabbing Wife and 3 Kids",
+   "url": "https://www.usmagazine.com/crime-news/news/what-did-jonathan-haight-do-florida-man-killed-wife-kids/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/man-domestic-violence-killed-wife-kids-1.jpg?crop=0px%2C88px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-29T18:30:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "John-Paul Miller Is Headed to Trial After Wife Mica's Suicide: What to Know",
+   "url": "https://www.usmagazine.com/crime-news/news/john-paul-miller-headed-to-trial-after-wife-micas-suicide/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/John-Paul-Miller-Is-Headed-to-Trial-in-Wife-Mica-Millers-Suicide-Death.jpg?crop=0px%2C70px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-29T18:24:44+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
     "yahoo.com"
    ],
    "trend_score": 2000,
+   "mw": [
+    "Death",
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Woman Killed by Officer While Traveling for Christmas With Family Was Unarmed",
+   "url": "https://www.usmagazine.com/crime-news/news/woman-killed-by-police-officer-before-christmas-was-unarmed/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Woman-Killed-by-Officer-While-Heading-Home-for-Christmas-With-Family-Was-Unarmed.jpg?crop=0px%2C135px%2C1000px%2C565px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-29T18:08:02+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ]
+  },
+  {
+   "title": "Why Detroit Lions Wide Receiver Isaac TeSlaa Abruptly Missed 'MNF' Game",
+   "url": "https://www.usmagazine.com/sports/news/why-detroit-lions-isaac-teslaa-abruptly-missed-mnf-game/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2250045137.jpg-isaac-teslaa.jpg?crop=998px%2C97px%2C3936px%2C2224px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-29T18:06:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Trinity Rodman Shares Photos from ‘Much Needed’ Nights Out with Friends After Ben Shelton Split",
+   "url": "https://people.com/trinity-rodman-has-much-needed-nights-out-with-friends-after-ben-shelton-split-12427543",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/qH-bdLINrVhE_yi5nCqy02wSff4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Trinity-Rodman-split-122926-1ab2c781a12748b88093a6582878b49b.jpg",
+   "published": "2026-12-29T18:01:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Split"
    ]
@@ -697,6 +1182,21 @@
    "trend_score": 0,
    "mw": [
     "Big move"
+   ]
+  },
+  {
+   "title": "Nicole ‘Snooki’ Polizzi Diagnosed With Diverticulitis After Cervical Cancer Battle: ‘The Pain’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/nicole-snooki-polizzi-diagnosed-diverticulitis-175645994.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/2f54218674d30d87b7ec26753a519e8c39aa1a67a1fff82cb1509437f9b2f665/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Ff2f3552ec9e24b4dd41f0eb05e437e41.jpg_up.jpg",
+   "published": "2026-12-29T17:56:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
    ]
   },
   {
@@ -721,10 +1221,12 @@
    "category": "TV",
    "image": "https://people.com/thmb/Au7EkMmmSsVKluYOkyVsU-sM3yo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Kate-Gosselin-children-holidays-122926-tout-ce193e590c2449ae87a661b05f9a2086.jpg",
    "published": "2026-12-29T17:49:57+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "eonline.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -741,6 +1243,24 @@
    "mw": []
   },
   {
+   "title": "Man Accused of Killing Roommate on Christmas Night After Abusing His Dog",
+   "url": "https://www.usmagazine.com/crime-news/news/man-arrested-allegedly-killed-roommate-on-christmas-night/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/man-arrested-killed-roommate-christmas.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-29T17:46:59+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death",
+    "Sudden"
+   ]
+  },
+  {
    "title": "Diddy’s Prison Release Date Moves Up to First Week of 2028",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/diddy-prison-release-date-moves-174634879.html",
    "source": "yahoo.com",
@@ -748,11 +1268,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/a860c382b0c5319c928c4f62b6b7bb6cbcba78d51e7bc2957c955e18a8baf56b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F6f8ad608396d9d795145430a958d5ba1.jpg",
    "published": "2026-12-29T17:46:34+00:00",
    "trending": true,
-   "trend_term": "diddy · covered by 2 sites",
+   "trend_term": "covered by 2 sites",
    "also": [
     "eonline.com"
    ],
-   "trend_score": 2500,
+   "trend_score": 2000,
    "mw": []
   },
   {
@@ -810,6 +1330,37 @@
    "mw": []
   },
   {
+   "title": "Emilie Kiser opens up about forgiving her husband after son's drowning in emotional new essay: 'We both lost our child'",
+   "url": "https://www.yahoo.com/entertainment/celebrity/article/emilie-kiser-opens-up-about-forgiving-her-husband-after-sons-drowning-in-emotional-new-essay-we-both-lost-our-child-172121417.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/aaef3289df743a39567f7d7bf81947d917819e370d86f654fdeec92806e3a32c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-emilie-kiser_5550.jpg",
+   "published": "2026-12-29T17:21:21+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Wedding",
+    "Accident",
+    "Big move"
+   ]
+  },
+  {
+   "title": "Mistr Founder Tristan Schukraft Reveals How He Manages 6 Boyfriends",
+   "url": "https://www.usmagazine.com/celebrity-news/news/mistr-founder-tristan-schukraft-on-life-with-6-boyfriends/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2277398286-tristan-schukraft-boyfriend.jpg",
+   "published": "2026-12-29T17:19:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Who Is Julián Quiñones’ Wife? All About Late Influencer and Model Ana Gabriela Amato",
    "url": "https://people.com/who-was-ana-gabriela-amato-julian-quinones-wife-12427157",
    "source": "people.com",
@@ -855,6 +1406,19 @@
    ]
   },
   {
+   "title": "Giants QB J.J. McCarthy Suffers Gnarly Bloody Finger in ‘MNF’ Loss to Lions",
+   "url": "https://www.usmagazine.com/sports/news/giants-j-j-mccarthy-suffers-bloody-finger-in-lions-loss/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2312076709.jpg-jj-mccarthy-december-2026.jpg?crop=0px%2C63px%2C2000px%2C1130px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-29T17:02:50+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Lions Star Amon-Ra St. Brown Defends Playing with a Broken Rib to Secure Win: ‘They Pay Me a Lot of Money’",
    "url": "https://people.com/lions-amon-ra-st-brown-defends-playing-with-broken-rib-to-secure-win-12427270",
    "source": "people.com",
@@ -883,6 +1447,37 @@
    "mw": []
   },
   {
+   "title": "California Priest Arrested for Trying to Meet Up With Boy, 13, From Grindr",
+   "url": "https://www.usmagazine.com/crime-news/news/priest-arrested-for-trying-to-meet-13-year-old-boy-from-grindr/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/priest-arrested-meet-boy-grindr.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-29T16:50:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Andrew Shue and Marilee Fiebig's Relationship Timeline After Exes' Scandal",
+   "url": "https://www.usmagazine.com/celebrity-news/news/andrew-shue-marilee-fiebigs-relationship-timeline-after-exes-scandal/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2024/12/Andrew-Shue-and-Marilee-Fiebig-s-Relationship-Timeline-After-Former-Spouses-Scandal-270.jpg",
+   "published": "2026-12-29T16:45:14+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding",
+    "Sudden"
+   ]
+  },
+  {
    "title": "KISS’s Gene Simmons Officially Has an Insect Named After Him: ‘It Doesn’t Get Cooler Than That’",
    "url": "https://people.com/kiss-gene-simmons-officially-has-insect-named-after-him-12427288",
    "source": "people.com",
@@ -908,6 +1503,22 @@
    "trend_score": 0,
    "mw": [
     "Death"
+   ]
+  },
+  {
+   "title": "Emilie Kiser Recalls Feeling ‘Blinded by Rage’ at Husband After Trigg’s Death",
+   "url": "https://www.usmagazine.com/celebrity-news/news/emilie-and-brady-kiser-started-couples-therapy-after-triggs-death/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Emilie-Kiser-and-Brady-Kiser-Started-Couples-Therapy.jpg?crop=0px%2C162px%2C2000px%2C1131px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-12-29T16:42:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Wedding"
    ]
   },
   {
@@ -949,7 +1560,7 @@
    "trend_term": "covered by 3 sites",
    "also": [
     "eonline.com",
-    "people.com"
+    "usmagazine.com"
    ],
    "trend_score": 3000,
    "mw": [
@@ -1908,10 +2519,12 @@
    "category": "Celebrity",
    "image": "https://people.com/thmb/_5rpL0DVlyo45rQ3yWKRdPKjilU=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Jarman-Impey-122826-44927596b2fd4a0a95efd5449798b89e.jpg",
    "published": "2026-12-29T06:00:58+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Accident",
     "Sudden"
@@ -2773,22 +3386,6 @@
    "mw": []
   },
   {
-   "title": "What Did Jonathan Haight Do? Florida Man Allegedly Stabbed Wife and 3 Kids",
-   "url": "https://www.usmagazine.com/crime-news/news/what-did-jonathan-haight-do-florida-man-killed-wife-kids/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/man-domestic-violence-killed-wife-kids-1.jpg?crop=0px%2C88px%2C1200px%2C678px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-28T21:20:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Accident",
-    "Sudden"
-   ]
-  },
-  {
    "title": "Boyfriend Allegedly 'Intentionally' Set Mom of 2 on Fire After Christmas",
    "url": "https://www.usmagazine.com/crime-news/news/boyfriend-allegedly-set-mom-of-2-on-fire-after-christmas/",
    "source": "usmagazine.com",
@@ -2986,10 +3583,13 @@
    "category": "Celebrity",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261228/c10bf8f1-4e1e-485d-a01b-458674650b82_1798487849.jpg",
    "published": "2026-12-28T20:03:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "usmagazine.com",
+    "yahoo.com"
+   ],
+   "trend_score": 3000,
    "mw": []
   },
   {
@@ -3090,10 +3690,12 @@
    "category": "Streaming",
    "image": "https://akns-images.eonline.com/eol_images/Entire_Site/20261228/5728ac9a-c03d-4b28-9b90-fb6ff3858f23_1798482011.jpg",
    "published": "2026-12-28T18:25:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
    "mw": []
   },
   {
