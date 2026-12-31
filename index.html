@@ -314,11 +314,11 @@ function dropdown(){
     var s=document.createElement("span");s.textContent=label;x.appendChild(s);
     if(count!=null){var n=document.createElement("b");n.textContent=count;x.appendChild(n)}
     x.onclick=function(e){e.stopPropagation();fn()};
-    if(filter){x.title="Left click: open website · Right click: show its news here";
+    if(filter){x.title="Left click: show its news here · Right click: open website";
       x.oncontextmenu=function(e){e.preventDefault();e.stopPropagation();filter()}}
     m.appendChild(x)}
   item("All sources",DATA.items.length,src==="All",function(){src="All";ddOpen=false;render()});
-  Object.keys(DATA.per_site).forEach(function(s){item(s,c[s]||0,src===s,function(){window.open(siteUrl(s),"_blank","noopener")},"",function(){src=s;ddOpen=false;render()})});
+  Object.keys(DATA.per_site).forEach(function(s){item(s,c[s]||0,src===s,function(){src=s;ddOpen=false;render()},"",function(){window.open(siteUrl(s),"_blank","noopener")})});
   pendSites().filter(function(h){return !(h in DATA.per_site)}).forEach(function(h){item(h+" (waiting for update)",null,false,function(){},"pend")});
   item("＋ Add new website",null,false,function(){ddOpen=false;render();openAdd()},"add");
   w.appendChild(m);return w}

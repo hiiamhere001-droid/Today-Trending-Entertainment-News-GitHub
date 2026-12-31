@@ -103,6 +103,7 @@ SECTION_CATS = {"celebrity": "Celebrity", "celebrities": "Celebrity", "celebriti
 
 # how a news article address looks on each site
 SECTION_PATTERNS = {
+    "pagesix.com": r"^https://(www\.)?pagesix\.com/\d{4}/\d{2}/\d{2}/([^/?#]+/)+$|^https://(www\.)?pagesix\.com/\d{4}/\d{2}/\d{2}/[^?#]+[^/?#]$",
     "justjared.com": r"^https://(www\.)?justjared\.com/\d{4}/\d{2}/\d{2}/[^/?#]+/?$",
     "usatoday.com": r"^https://(www\.)?usatoday\.com/story/(entertainment|life)/[^?#]*\d{6,}/?$",
     "ew.com": r"^https://ew\.com/[a-z0-9-]+-\d{7,9}/?$",
