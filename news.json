@@ -1,16 +1,586 @@
 {
- "generated_at": "2026-12-30T19:17:05.000085+00:00",
+ "generated_at": "2026-12-31T00:57:14.296785+00:00",
  "date_us": "2026-12-30",
  "per_site": {
-  "usmagazine.com": 14,
+  "usmagazine.com": 18,
   "news.meaww.com": 1,
-  "profiles.yahoo.com": 7,
+  "profiles.yahoo.com": 9,
   "yahoo.com": 20,
-  "jang.com.pk": 7,
+  "jang.com.pk": 8,
   "collider.com": 10,
   "people.com": 49
  },
  "items": [
+  {
+   "title": "Lisa Rinna and Harry Hamlin's daughter Amelia Gray Hamlin is engaged",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/lisa-rinna-harry-hamlins-daughter-005105253.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/019ad6a590caf68f59a362b11ff5d4fad5d26963328f261131285a976714a9af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F614be22f91ba65a32292e5401e29cd0f.jpg",
+   "published": "2026-12-31T00:51:05+00:00",
+   "trending": true,
+   "trend_term": "harry hamlin",
+   "also": [],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "'Harry Potter’s New Dumbledore Was Reduced to Tears By HBO’s Adaptation",
+   "url": "https://collider.com/hbo-harry-potter-series-john-lithgow-review/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/professor-dumbledore-john-lithgow-in-hogwarts-hbo-harry-potter.jpg",
+   "published": "2026-12-31T00:45:18+00:00",
+   "trending": true,
+   "trend_term": "harry potter episode 3",
+   "also": [],
+   "trend_score": 200,
+   "mw": []
+  },
+  {
+   "title": "How Rosalía, BTS And Ariana Grande Fueled A Year Of Concert Films",
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/rosal-bts-ariana-grande-fueled-003924672.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/fc5937281ffb6d435683037a1bbb4fc681be8a1b07f31e93b39a220669c731f7/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fforbes_contributor_845%2F417fa3602b3c25d17fb9c2158ce721e7.jpg_up.jpg",
+   "published": "2026-12-31T00:39:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Why Governor Perry From Yellowstone Looks So Familiar",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/why-governor-perry-yellowstone-looks-003500940.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/032640085adbde7b88a91cbacd8c6b9baf02569b2a173a1d1404ce632883bcd3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flooper_828%2Fcf49e81ce644dea581f8305535c66152.jpg",
+   "published": "2026-12-31T00:35:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Neymar Welcomes His Fifth Child and Places Baby Mariah in Her 3-Year-Old Sister’s Arms",
+   "url": "https://www.yahoo.com/entertainment/articles/neymar-welcomes-fifth-child-places-003047236.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/f392e0e94e0ea4843f9c15b675837b9ed59c9d5d1e5311bc6c373c0cdcdceac8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F1849e31604da24857f8c111c9ae0102e.jpg",
+   "published": "2026-12-31T00:30:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for ‘Hoppers’",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/stepping-away-pixar-director-daniel-002746813.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "image": "https://s.yimg.com/lo/mysterio/api/aee5ca2b3311e653c6ff22fcc2c2c9d61fa105f7044ccdafea6c4440a9d77602/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Findiewire_268%2Fedaeead3ffa726b6fd693f1fba1bb97f.jpg",
+   "published": "2026-12-31T00:27:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Woody Allen makes rare comment on claims he ‘married his daughter’ as he brands himself a ‘rotten’ person",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/woody-allen-makes-rare-claims-002712551.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/358791690e73ad39e43ce810214f69ed3126866e9de1d5e91c4c1dc98589ab8f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F22ad16a4eeb6e7bf67ad635c3e417ddb.jpg",
+   "published": "2026-12-31T00:27:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Rose Parade Postponed for 5th Time in Over 100 Years Due to Severe Storm",
+   "url": "https://people.com/rose-parade-2026-postponed-due-to-severe-storm-12432111",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/_H1WBDD_iqpjhkoGF6BaGKcSql0=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Rose-Parade-123026-270fa5618a7042d3ba2ab28598852c20.jpg",
+   "published": "2026-12-31T00:25:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Taylor Sheridan’s 3-Part Action Spy Thriller Is So Good, It Deserves a Rewatch",
+   "url": "https://collider.com/taylor-sheridan-lioness-zoe-saldana-action-spy-thriller/",
+   "source": "collider.com",
+   "category": "TV",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/07/lioness-laysla-de-oliveira-genesis-rodriguez.jpg",
+   "published": "2026-12-31T00:25:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "‘TODAY’ at 75: 6 blockbuster concerts through the years",
+   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/today-75-6-blockbuster-concerts-002353154.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "image": "https://s.yimg.com/lo/mysterio/api/b8f32a722e3e5b786525dd911e77d37071ed006945831080f04feb4ccc3ddafd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_big_lead_articles_114%2Ff57c7f7d5919474c13ba30014f6803a6.jpg",
+   "published": "2026-12-31T00:23:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "10 Worst Changes the Harry Potter Movies Made From the Books, Ranked",
+   "url": "https://collider.com/harry-potter-movies-worst-changes-books-ranked/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/ralph-fiennes-in-harry-potter-and-the-deathly-hallows---part-2-9e50cb35d2ca8bd9e373ce05f4eec877.jpg",
+   "published": "2026-12-31T00:21:19+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Future sued by ex-girlfriend for rape and domestic abuse",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/future-sued-ex-girlfriend-rape-001859001.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/af64441b298a13558cd8c8159aa70d6cc95e47b3e756baa02120de3edeb5e0de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F9fbb3d7ce1732af20789b23168635632.jpg_up.jpg",
+   "published": "2026-12-31T00:18:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "‘Mortal Kombat 3’ Gets Its Biggest Update Yet Amid Franchise Uncertainty",
+   "url": "https://collider.com/mortal-kombat-3-script-update-lewis-tan/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/05/mortal-kombat-2-tadanobu-asano.jpg",
+   "published": "2026-12-31T00:15:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Ashley Judd celebrates 20 years of sobriety: ‘What a gift it is’",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/ashley-judd-celebrates-20-years-000506907.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "image": "https://s.yimg.com/lo/mysterio/api/7bdb9b36dcf789fccb671a5f7d6624596255db96a87410789e6ab9a3475832da/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fentertainment_weekly_785%2F5dc9c23c6e5758e503c2a344d4839fff.jpg",
+   "published": "2026-12-31T00:05:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
+   ]
+  },
+  {
+   "title": "James Gunn’s Sci-Fi Masterpiece Loses Streaming Crown to ‘Harry Potter’",
+   "url": "https://collider.com/hbo-harry-potter-overtakes-lanterns-house-of-the-dragon-streaming-success-december-2026/",
+   "source": "collider.com",
+   "category": "Streaming",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/professor-mcgonagall-janet-mcteer-watches-paper-burn-at-her-desk-harry-potter-and-the-philosophers-stone.jpg",
+   "published": "2026-12-31T00:00:18+00:00",
+   "trending": true,
+   "trend_term": "harry potter episode 3",
+   "also": [],
+   "trend_score": 200,
+   "mw": []
+  },
+  {
+   "title": "Reality TV Icon Reveals Horror of Reliving Her Lowest Moment",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/reality-tv-icon-reveals-horror-000000741.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "image": "https://s.yimg.com/lo/mysterio/api/05bf11204ac6401f57687375ffda5f05d4878b093272406a7649bb2269e4dff8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthedailybeast.com%2Fca426ae711239f4a144c42ceb30e749a.jpg",
+   "published": "2026-12-31T00:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "The 10 Most Disturbing Horror Movies That Should Come With a Warning",
+   "url": "https://collider.com/most-disturbing-horror-movies/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/04/eden-lake.jpeg",
+   "published": "2026-12-30T23:54:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Jack Black Gives His Official Review of 2026’s Best Thriller",
+   "url": "https://collider.com/obsession-breakout-inde-navarrette-jack-black-oscars-backing/",
+   "source": "collider.com",
+   "category": "Awards",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/03/img_7968-1.jpg",
+   "published": "2026-12-30T23:30:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "What’s the Funniest Movie of All Time? 10 Reasons It’s This 2008 Cult Classic",
+   "url": "https://collider.com/funniest-movie-of-all-time-step-brothers/",
+   "source": "collider.com",
+   "category": "Movies",
+   "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/step-brothers-adam-scott-df2e9b7cd60e51ffa3fecc0b1247add0.jpg",
+   "published": "2026-12-30T23:23:18+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Marvel Pays Tribute to Scarlett Johansson Following “Avengers: Doomsday” Reference, Years After Disney Lawsuit",
+   "url": "https://people.com/marvel-shares-viral-tribute-to-scarlett-johansson-after-avengers-doomsday-nod-5-years-after-disney-lawsuit-12431860",
+   "source": "people.com",
+   "category": "Streaming",
+   "image": "https://people.com/thmb/e9CAusSz2k2d944w-Dji5wSjRCc=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Scarlett-Johansson-Dr-Doom-123026-5601d367229b49a8a94a50a8534da891.jpg",
+   "published": "2026-12-30T22:48:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Kylie Jenner Steps Out in Latex Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet",
+   "url": "https://people.com/kylie-jenner-aspen-wearing-latex-minidress-matching-gloves-12431405",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/cmf9cbGDHSZxfhWsfsAruHblX88=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/kylie-jenner-timothee-chalamet-01-123026-4825c7e5a2c242aa8894c92f9b3ae509.jpg",
+   "published": "2026-12-30T22:02:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Megyn Price Says Late Costar Richard Riehle Is ‘No Longer in Pain’ as Shares Behind-the-Scenes Photos from “Grounded for Life”",
+   "url": "https://people.com/megyn-price-remembers-richard-riehle-on-grounded-for-life-12424896",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/aa38te-WHE2lCiQTc_cHdoRb3Jk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/grounded-for-life-2-122826-dbfc3a7630ec43b880d18d6a5010a358.jpg",
+   "published": "2026-12-30T21:58:37+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Isla Fisher Says She Auditioned ‘Five Times’ for “Wedding Crashers” and Styled the Character After Glenn Close in “Fatal Attraction”",
+   "url": "https://people.com/isla-fisher-says-she-auditioned-five-times-for-wedding-crashers-12393868",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/bRTj8XH6FYoku_TL-3Gt8U7rYjY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/isla-fisher-wedding-crashers-121826-31e6450e7f5b4f4281c8f35105607840.jpg",
+   "published": "2026-12-30T21:47:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding",
+    "Accident"
+   ]
+  },
+  {
+   "title": "Nico Tortorella Shares the First Photo of His and Wife Bethany C. Meyers’ Baby Boy: ‘This Is Life’",
+   "url": "https://people.com/nico-tortorella-shares-first-photo-fourth-baby-12431648",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/0aZWeO17fs9RTyt5rQclazG2I34=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Nico-Tortorella-Bethany-C-Meyers-newborn-123026-0f5d5d949b384e84b79572e83a0060bd.jpg",
+   "published": "2026-12-30T21:45:40+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Mike Sabath Details Working with RAYE and How Getting ‘Vulnerable’ Together Led to His First 5 Grammy Nods (Exclusive)",
+   "url": "https://people.com/mike-sabath-working-with-raye-five-grammy-nominations-exclusive-12431543",
+   "source": "people.com",
+   "category": "Awards",
+   "image": "https://people.com/thmb/gNFqSXR_Y3RWI_2ZWJ4xnEg4qqA=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Mike-Sabath-1-123026-71e2a40a007c47f0afdc50a5f448df73.jpg",
+   "published": "2026-12-30T21:25:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "What Loretta Lynn Said About Wearing Patsy Cline’s Hand-Me-Down Underwear for Years: ‘Them Panties Was the Best Panties I Ever Seen’",
+   "url": "https://people.com/what-loretta-lynn-said-about-hand-me-down-panties-from-patsy-cline-12424102",
+   "source": "people.com",
+   "category": "Music",
+   "image": "https://people.com/thmb/W1FzzATMsre5XFgSgJf0ciZnfkU=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/loretta-lynn-patsy-cline-1-122826-0c27541106d440289d4ee7088ec4903a.jpg",
+   "published": "2026-12-30T21:25:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Margaret Cho Says a ‘Very Famous’ Producer Once Offered Her $1 Million to Have Sex with Him",
+   "url": "https://people.com/margaret-cho-says-producer-offered-million-dollars-sex-12428999",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/2eUJuwu9V6KitiiKOdOSLlBvHts=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/margaret-cho-friendly-house-awards-luncheon-122926-3ada3ca57d374eb2b7eaa87ccb9e40fa.jpg",
+   "published": "2026-12-30T21:12:26+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Benson Boone Shocks with Daring Backflip on Ice in Wild New Video",
+   "url": "https://people.com/benson-boone-shocks-with-daring-backflip-on-ice-in-wild-new-video-12431416",
+   "source": "people.com",
+   "category": "Music",
+   "image": "https://people.com/thmb/XKpRcM9OMIbA3VarwugMH2aPmAo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/benson-boone-rice-eccles-stadium-nhl-winter-classic-123026-eb570d29cebf4b45889ad4a70face641.jpg",
+   "published": "2026-12-30T21:10:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Bookseller Finds Long-Lost WWI Letter Inside Family Bible, Detailing Holiday Truce Where Rival Soldiers Ate Together and Sang Carols in the Trenches",
+   "url": "https://people.com/wwi-era-letter-detailing-1914-christmas-truce-found-inside-family-bible-12427987",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/fMDp-BpzsnLrUvrwtrzENCfIz-Y=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/British-German-troops-Christmas-Day-Truce-122926-cc72d72340634278b6d3579f04597fb8.jpg",
+   "published": "2026-12-30T21:06:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Boat Operator Arrested After Soccer Star Diógenes Vinicius and His Baby Die When Speedboat Capsizes: Reports",
+   "url": "https://people.com/boat-operator-arrested-diogenes-vinicius-speedboat-tragedy-12431441",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/Oapv5y_oKhvtPpDzfwJlQBxNlB4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Diogenes-Vinicius-123026-tout-2-6d0e8cdf8fcf4c06af3e4766c892f67e.jpg",
+   "published": "2026-12-30T21:04:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Tristan Thompson Smiles with His Kids True, 8, and Tatum, 4, as They Celebrate Christmas Eve Together at Kardashian-Jenner Party",
+   "url": "https://people.com/tristan-thompson-wears-matching-outfits-with-true-tatum-12431479",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/wOF3fIt8oJiFCZ6wgxs8OMeZD48=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/tristan-thompson-true-tatum-thompson-instagram-123026-4e72a3e9850f475abbc250adb65a8ae6.jpg",
+   "published": "2026-12-30T21:02:54+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Katie Couric Offers Sweet Tribute to Her In-Laws on Their 68th Anniversary as She Reflects On Missing Her Own Parents",
+   "url": "https://people.com/katie-couric-gives-tribute-to-her-in-laws-as-she-reflects-on-missing-her-own-parents-12431452",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/1xdAS0PoSs_mWGYhhcPsuupzwQI=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Katie-Couric-New-York-2026-In-laws-cba91f48c1a64a78a92e2160ea8c86a3.jpg",
+   "published": "2026-12-30T20:52:36+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "“Theo of Golden ”Author Allen Levi Says Breakout Bestseller Addresses ‘How to Grow Old Well’",
+   "url": "https://people.com/theo-of-golden-author-bestseller-asks-how-to-grow-old-well-12431289",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/nKg-7mapErd9wFhWTugBiZ5XI3Q=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/allen-levi-theo-of-golden-123026-589b33fb0290469eb6f675afcd7b936c.jpg",
+   "published": "2026-12-30T20:42:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "“Ted” Star Kyle Mooney Shares Biggest Lesson He Learned from Working with Seth MacFarlane (Exclusive)",
+   "url": "https://people.com/kyle-mooney-reveals-biggest-lesson-from-working-seth-macfarlane-ted-exclusive-12379384",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/SA9CtqPsE4rOJUadObwFjeIyIlY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/kyle-mooney-seth-macfarlane-ted-premiere-121426-8303c0f096974bbdb3563a36ec3058c2.jpg",
+   "published": "2026-12-30T20:27:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Rachel Maddow Says She Doesn’t Trust “60 Minutes” in the ‘Same Way’ After ‘Attempted Ideological Overthrow’ of CBS News",
+   "url": "https://people.com/rachel-maddow-doesnt-trust-60-minutes-same-way-12431174",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/bz_iTTU7IgsUGW5wFDoUTtDwYyo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Rachel-Maddow-123026-1-2809e14c2e794c2aa438a1e90adb54f1.jpg",
+   "published": "2026-12-30T20:13:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Cowboys’ George Pickens Pushes Back on Report Alleging He Was Benched for Sneaking Women into Team Hotel",
+   "url": "https://people.com/cowboys-george-pickens-pushes-back-on-report-alleging-he-was-benched-for-sneaking-women-into-team-hotel-12431233",
+   "source": "people.com",
+   "category": "Celebrity",
+   "image": "https://people.com/thmb/bdbr1BG2UOJbKBGDRPfDWxjXPMM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/george-pickens-123026-2-88d88061098148299712047cf97b7539.jpg",
+   "published": "2026-12-30T20:09:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "EXO to Officially Lose 3 Members as Contracts Expire in Early 2027",
+   "url": "https://people.com/exo-to-lose-three-members-in-early-2027-12431078",
+   "source": "people.com",
+   "category": "Music",
+   "image": "https://people.com/thmb/pRm5dM9c6cNE7Uby0nbFVQWXuqI=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/EXO-123026-0e17864b370342a49b55f5ab4afbb7c6.jpg",
+   "published": "2026-12-30T19:45:23+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
+  },
+  {
+   "title": "Alina Habba expecting baby with billionaire husband following September wedding",
+   "url": "https://jang.com.pk/en/78493-alina-habba-expecting-baby-with-billionaire-husband-following-september-wedding-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-31/78493_011050_eng.jpg",
+   "published": "2026-12-31T00:26:43+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
+   "title": "Bret Michaels Shares How He’s Caring for His Mental Health as He Reflects on the ‘Highs and Lows’ of 2026",
+   "url": "https://people.com/bret-michaels-is-happy-to-live-his-life-at-full-throttle-in-lookback-at-2026-12431216",
+   "source": "people.com",
+   "category": "Music",
+   "image": "https://people.com/thmb/lt-3oUb_MGH3gKJvSb7zs-oMan8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Bret-Michaels-2026-7d1556a2d81847739083861e9ef66ad7.jpg",
+   "published": "2026-12-30T19:25:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Alicia Keys Is All Smiles as She Dances with Son Egypt, 16, in Holiday TikTok Video",
+   "url": "https://people.com/alicia-keys-dances-with-son-egypt-adorable-tiktok-video-12431066",
+   "source": "people.com",
+   "category": "Music",
+   "image": "https://people.com/thmb/OY8DEgajrT8mYoljZC1lGfcYa7k=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/alicia-keys-son-egypt-tiktok-123026-d71a65ce11a042dda329353ab7e98ceb.jpg",
+   "published": "2026-12-30T19:25:48+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "হলিডে টিকটক ভিডিওতে 16 বছর বয়সী ছেলে ইজিপ্টের সাথে নাচের সময় অ্যালিসিয়া কীস সব হাসল"
+  },
+  {
+   "title": "The Go-Go’s Share the Surprising Role Sting Played in Their First Music Video Success",
+   "url": "https://people.com/the-go-go-s-share-the-surprising-role-sting-played-in-their-first-music-video-success-12430613",
+   "source": "people.com",
+   "category": "Music",
+   "image": "https://people.com/thmb/y41ihYI_rnbVKWXCXlWzTX5RYbs=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Go-Gos-Sting-The-Police-e2a2b682848847a49e678fe6ab77e622.jpg",
+   "published": "2026-12-30T19:25:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "দ্য গো-গো তাদের প্রথম মিউজিক ভিডিও সাফল্যে আশ্চর্যজনক ভূমিকার স্টিং শেয়ার করেছে"
+  },
   {
    "title": "SZA and Travis Scott Drag Race in New ‘Low’ Music Video: ‘End of the Year, End of an Era’",
    "url": "https://people.com/sza-travis-scott-drag-race-low-music-video-12431061",
@@ -148,10 +718,12 @@
    "category": "Movies",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/05/johnny-depp-as-jack-sparrow-running-away-in-pirates-of-the-caribbean-dead-man-s-chest.jpg",
    "published": "2026-12-30T19:03:34+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "জনি ডেপ আনুষ্ঠানিকভাবে সম্ভাব্য 'পাইরেটস অফ দ্য ক্যারিবিয়ান 6' প্রত্যাবর্তনের দিকে নজর রেখেছেন"
   },
@@ -262,10 +834,10 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/bbb79f4305b71c2ba68e1f3d2dc8ed70886051b96f777b4b1b53b65ade425726/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_comeback_288%2F55fd364d0668f81a603e6efd6f59b9a6.jpg",
    "published": "2026-12-30T18:54:55+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "joe rogan",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [],
    "title_bn": "'তারা একটি ধর্মে রয়েছে': জো রোগান মনে করেন না ক্যালিফোর্নিয়া ঠিক করা যেতে পারে"
   },
@@ -298,34 +870,6 @@
    "title_bn": "অস্টিন পাওয়ারস 2027 সালে একটি (খুব) R-রেটেড টুইস্টের সাথে ফিরে আসবে"
   },
   {
-   "title": "Alicia Keys Is All Smiles as She Dances with Son Egypt, 16, in Holiday TikTok Video",
-   "url": "https://people.com/alicia-keys-dances-with-son-egypt-adorable-tiktok-video-12431066",
-   "source": "people.com",
-   "category": "Music",
-   "image": "https://people.com/thmb/OY8DEgajrT8mYoljZC1lGfcYa7k=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/alicia-keys-son-egypt-tiktok-123026-d71a65ce11a042dda329353ab7e98ceb.jpg",
-   "published": "2026-12-30T18:49:43+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "হলিডে টিকটক ভিডিওতে 16 বছর বয়সী ছেলে ইজিপ্টের সাথে নাচের সময় অ্যালিসিয়া কীস সব হাসল"
-  },
-  {
-   "title": "The Go-Go’s Share the Surprising Role Sting Played in Their First Music Video Success",
-   "url": "https://people.com/the-go-go-s-share-the-surprising-role-sting-played-in-their-first-music-video-success-12430613",
-   "source": "people.com",
-   "category": "Music",
-   "image": "https://people.com/thmb/y41ihYI_rnbVKWXCXlWzTX5RYbs=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Go-Gos-Sting-The-Police-e2a2b682848847a49e678fe6ab77e622.jpg",
-   "published": "2026-12-30T18:47:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "দ্য গো-গো তাদের প্রথম মিউজিক ভিডিও সাফল্যে আশ্চর্যজনক ভূমিকার স্টিং শেয়ার করেছে"
-  },
-  {
    "title": "Soccer Star Diógenes Vinicius Shared Intimate Look at Christmas with His Family in Final Post Before Death",
    "url": "https://people.com/soccer-star-diogenes-vinicius-shared-intimate-look-at-christmas-with-his-family-in-final-post-before-death-12430914",
    "source": "people.com",
@@ -343,6 +887,22 @@
    "title_bn": "সকার তারকা ডায়োজেনেস ভিনিসিয়াস মৃত্যুর আগে চূড়ান্ত পোস্টে তার পরিবারের সাথে ক্রিসমাসের অন্তরঙ্গ চেহারা ভাগ করেছেন"
   },
   {
+   "title": "Ronda Rousey and Husband Travis Browne's Complete Relationship Timeline",
+   "url": "https://www.usmagazine.com/celebrity-news/news/ronda-rousey-and-travis-brownes-relationship-timeline/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Ronda-Rousey-and-Travis-Browne-Relationship-Timeline-GettyImages-2276641172.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T18:44:16+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding",
+    "Big move"
+   ]
+  },
+  {
    "title": "Every 'Harry Potter' Movie, Ranked by How Easy It Is to Rewatch",
    "url": "https://collider.com/rewatchable-harry-potter-movies-ranked/",
    "source": "collider.com",
@@ -355,6 +915,34 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "প্রতিটি 'হ্যারি পটার' মুভি, রিওয়াচ করা কতটা সহজ তার ভিত্তিতে র‌্যাঙ্ক করা হয়েছে"
+  },
+  {
+   "title": "LeBron James shares blunt response to divorce rumours with wife Savannah",
+   "url": "https://jang.com.pk/en/78490-lebron-james-shares-blunt-response-to-divorce-rumours-with-wife-savannah-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-30/78490_121350_eng.jpg",
+   "published": "2026-12-30T23:40:40+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
+   "title": "Ron Howard Documents a ‘Close Encounter’ with a Predator During His New England Walkabout, Hints About Location Scouting",
+   "url": "https://people.com/ron-howard-shares-close-encounter-during-downtime-in-new-england-12430976",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/-AnA7nfXVJAP4UULE-uhDJaLixI=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/ron-howard-hamptons-film-festival-2-101326-c8cdebc5f89e4d9f94d8083d7bee8ac7.jpg",
+   "published": "2026-12-30T18:27:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "Aaron Rodgers Buzz Builds Around the Giants After Quarterback J.J. McCarthy Suffers Injury",
@@ -373,6 +961,21 @@
    "title_bn": "অ্যারন রজার্স বাজ কোয়ার্টারব্যাক জে.জে. ম্যাকার্থি ইনজুরিতে ভুগছেন"
   },
   {
+   "title": "ESPN's Katie Feeney Details Fiance's Romantic Proposal, Couple's Wedding Plans",
+   "url": "https://www.usmagazine.com/celebrity-news/news/espns-katie-feeney-on-wedding-plans-after-surprise-proposal/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Katie-Feeney-and-Brandon-Manna.jpg?crop=0px%2C451px%2C1500px%2C848px&resize=1000%2C563&quality=55&strip=all",
+   "published": "2026-12-30T18:24:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
+  },
+  {
    "title": "Julia Michaels Confirms Marriage to Tattoo Artist Mat Rule After Months of Speculation",
    "url": "https://people.com/julia-michaels-confirms-marriage-to-mat-rule-12430905",
    "source": "people.com",
@@ -389,6 +992,36 @@
    "title_bn": "জুলিয়া মাইকেলস কয়েক মাস জল্পনা-কল্পনার পর ট্যাটু আর্টিস্ট ম্যাট রুলকে বিয়ে নিশ্চিত করেছেন"
   },
   {
+   "title": "Man Charged With Murder 7 Years After Mom's Disappearance Was on 'Dateline'",
+   "url": "https://www.usmagazine.com/crime-news/news/man-arrested-for-murder-years-after-dateline-mom-disappeared/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Son-Arrested-Years-After-Moms-Disappearance-in-Case-Featured-on-Dateline.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-30T18:17:45+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Unexpected’s Bella Vaughn Reveals Where She Stands With Ex Hunter After Split",
+   "url": "https://www.usmagazine.com/entertainment/news/unexpecteds-bella-vaughn-gives-status-update-with-ex-hunter/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Unexpecteds-Bella-Vaughn-Reveals-Where-She-Stands-With-Ex-Hunter-After-Split-Son.jpg",
+   "published": "2026-12-30T18:08:58+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
    "title": "Channing Tatum’s Gambit Will Be Recast for the MCU’s X-Men Reboot",
    "url": "https://collider.com/mcu-x-men-reboot-gambit-confirmed-channing-tatum-recast/",
    "source": "collider.com",
@@ -401,6 +1034,40 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "এমসিইউ-এর এক্স-মেন রিবুটের জন্য চ্যানিং টাটামের গ্যাম্বিট পুনর্নির্মাণ করা হবে"
+  },
+  {
+   "title": "Man, 21, Arrested for Abducting Girl, 15, From Target and Fleeing the Scene",
+   "url": "https://www.usmagazine.com/crime-news/news/north-carolina-man-arrested-for-abducting-girl-from-target/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/man-abducted-teen-girl-target.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-30T17:57:45+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Southern Charm's Austen Kroll and Madison LeCroy Sued by Country Singer",
+   "url": "https://www.usmagazine.com/celebrity-news/news/kat-velasco-sues-austen-kroll-madison-lecroy-for-defamation/",
+   "source": "usmagazine.com",
+   "category": "Music",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Kat-Velasco-Sues-Austen-Kroll-and-Madison-LeCroy.png?crop=0px%2C68px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T17:51:16+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ]
   },
   {
    "title": "Emily Blunt finally explains why she said ‘shut up’ to ‘Oppenheimer’ director: ‘I don’t’",
@@ -434,6 +1101,19 @@
    "title_bn": "সকার স্টার ডায়োজেনেস ভিনিসিয়াস ট্র্যাজেডিতে তার মৃত্যুর কয়েক ঘন্টা আগে নৌকায় চড়ে শীতল ছবি পোস্ট করেছিলেন"
   },
   {
+   "title": "Elle Fanning Says This Fragrance Makes Her ‘Feel Sexy’",
+   "url": "https://www.usmagazine.com/stylish/pictures/hot-stuff-taylor-swift-and-more-celebs-must-have-products/",
+   "source": "usmagazine.com",
+   "category": "Fashion",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Elle-Fanning-Fragrance-Hot-Stuff.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T17:40:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
    "title": "Angelica Ross takes aim at 'Harry Potter' fans as series reaches new heights",
    "url": "https://jang.com.pk/en/78485-angelica-ross-takes-aim-at-harry-potter-fans-as-series-reaches-new-heights-news",
    "source": "jang.com.pk",
@@ -464,6 +1144,23 @@
    "title_bn": "6টি সাই-ফাই ট্রিলজি যেখানে প্রতিটি বই একটি মাস্টারপিস"
   },
   {
+   "title": "Lindsay Clancy Jurors Won't Be Sequestered During Retrial, Judge Rules",
+   "url": "https://www.usmagazine.com/crime-news/news/lindsay-clancy-jurors-wont-be-sequestered-during-retrial/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2304946022-lindsay-clancy-retrial-livestreamed.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-30T17:32:23+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Split"
+   ]
+  },
+  {
    "title": "Jake Gyllenhaal’s (Very) R-Rated Crime Thriller Officially Exits Streaming This Week",
    "url": "https://collider.com/end-of-watch-streaming-exit-peacock-january-1-2027/",
    "source": "collider.com",
@@ -478,6 +1175,21 @@
     "Big move"
    ],
    "title_bn": "জ্যাক গিলেনহালের (খুব) আর-রেটেড ক্রাইম থ্রিলার আনুষ্ঠানিকভাবে এই সপ্তাহে স্ট্রিমিং থেকে বেরিয়ে গেছে"
+  },
+  {
+   "title": "Zach Bryan Shares Honeymoon Photos With Pregnant Wife Samantha Leonard",
+   "url": "https://www.usmagazine.com/celebrity-news/news/zach-bryan-celebrates-honeymoon-with-pregnant-wife-samantha/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/samantha-leonard.jpg",
+   "published": "2026-12-30T17:23:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ]
   },
   {
    "title": "Kesha Crashes Her Mom’s Blind Date and Asks Her Potential Love Interest If He Believes in Aliens",
@@ -526,18 +1238,34 @@
    "title_bn": "প্রাক্তন 'ব্লু পিটার' তারকা ক্যাটি হিল প্রকাশ করেছেন কী তাকে তার বিচ্ছেদ ঘোষণা করতে বাধা দিয়েছে"
   },
   {
-   "title": "“Days of Our Lives” Star Conner Floyd Files for Divorce 8 Months After Wedding as Estranged Wife Alleges Cheating",
-   "url": "https://people.com/days-of-our-lives-star-conner-floyd-files-divorce-12428755",
-   "source": "people.com",
-   "category": "TV",
-   "image": "https://people.com/thmb/6oTyQVuYuqjVG4hAwikYlH6A-aM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Conner-Floyd-Carly-Frei-122926-107c4f0f70784e7e9f8ea6626ec3ec79.jpg",
-   "published": "2026-12-30T17:08:17+00:00",
+   "title": "Bam Margera’s Wife Shares Update as ‘Jackass’ Alum Enters Rehab After DUI",
+   "url": "https://www.usmagazine.com/celebrity-news/news/bam-margera-enters-rehab-after-dui-arrest-wife-dannii-says/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Bam-and-Dannii-Marie-Margera-Rehab-Update-After-DUI.jpg?crop=0px%2C0px%2C1600px%2C905px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T17:10:51+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
     "yahoo.com"
    ],
    "trend_score": 2000,
+   "mw": [
+    "Illness",
+    "Sudden"
+   ]
+  },
+  {
+   "title": "“Days of Our Lives” Star Conner Floyd Files for Divorce 8 Months After Wedding as Estranged Wife Alleges Cheating",
+   "url": "https://people.com/days-of-our-lives-star-conner-floyd-files-divorce-12428755",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/6oTyQVuYuqjVG4hAwikYlH6A-aM=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Conner-Floyd-Carly-Frei-122926-107c4f0f70784e7e9f8ea6626ec3ec79.jpg",
+   "published": "2026-12-30T17:08:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Split",
     "Wedding"
@@ -557,6 +1285,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "হেনরি ক্যাভিল এবং জ্যাক গিলেনহালের (খুব) R-রেটেড 97-মিনিটের থ্রিলার এখনও একটি স্ট্রিমিং সুপার-হিট"
+  },
+  {
+   "title": "Denise Richards Shares Why Dating Apps 'Scare' Her Amid Aaron Phypers Divorce",
+   "url": "https://www.usmagazine.com/celebrity-news/news/denise-richards-shares-why-dating-apps-scare-her-amid-divorce/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2305196926-denise-richards.jpg?crop=0px%2C125px%2C1355px%2C765px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T17:00:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ]
   },
   {
    "title": "Christie Brinkley Jokes About Her ‘Problem’ While Dating: ‘15 Minutes Later, I Marry Them’",
@@ -585,6 +1328,62 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "হুলুর 10-পার্ট সাইকোলজিক্যাল থ্রিলার আপনাকে অস্বস্তিকর করার একটি মাস্টারক্লাস"
+  },
+  {
+   "title": "OMITB's Sean Teale Is Us' Guy We Googled Shirtless This Week",
+   "url": "https://www.usmagazine.com/entertainment/pictures/people-we-googled-shirtless-this-week-hottest-rising-stars-in-media/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Sean-Teale-Shirtless-Only-Murders.jpg?crop=150px%2C275px%2C1559px%2C881px&resize=1000%2C563&quality=70&strip=all",
+   "published": "2026-12-30T16:50:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Mom Arrested After 2-Year-Old Left Alone in Frigid Apartment on Christmas",
+   "url": "https://www.usmagazine.com/crime-news/news/mom-left-child-found-alone-in-apartment-on-christmas-police/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Mom-Allegedly-Left-2-Year-Old-Alone-in-Cold-Apartment-on-Christmas-.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-30T16:46:46+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ]
+  },
+  {
+   "title": "Nick Cannon Says He Dismissed Early Lupus Symptoms as Altitude Sickness and Thought He Could ‘Fight Through It’",
+   "url": "https://people.com/nick-cannon-dismissed-early-lupus-symptoms-as-altitude-sickness-12430633",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/F59i7xABpWGyCrVloy39avQuLO8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Nick-Cannon-visits-the-SiriusXM-Studios-123026-483856efdeff4af1879e9641b724f26b.jpg",
+   "published": "2026-12-30T16:40:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Joe Burrow Explains Why He Wasn’t on Sidelines for National Anthem vs. Colts",
+   "url": "https://www.usmagazine.com/sports/news/joe-burrow-explains-missing-national-anthem-in-colts-game/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2311401640.jpg-joe-burrow-december-2026.jpg?crop=0px%2C43px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T16:38:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "“Selling Sunset ”Stars Jason and Brett Oppenheim’s Agency Sued By Pedestrian Claiming She Was Injured Outside Their L.A. Office",
@@ -616,6 +1415,19 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "\"টুডে\" শো চলাকালীন ক্রেগ মেলভিনের ফোন বেজে ওঠে এবং মজার লাইভ টিভি দুর্ঘটনায় আল রোকারকে বাধা দেয়"
+  },
+  {
+   "title": "Zach Bryan and Wife Samantha Leonard's Whirlwind Relationship Timeline",
+   "url": "https://www.usmagazine.com/celebrity-news/news/zach-bryan-and-wife-samantha-leonards-relationship-timeline/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Zach-Bryan-Wife-Samantha-Leonard-Is-Pregnant-With-Their-1st-Baby.jpg?crop=0px%2C139px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2026-12-30T16:31:20+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
   },
   {
    "title": "‘Tulsa King’ Is Good, But Tom Hardy’s 2-Part Guy Ritchie Thriller Officially Beat It on 2026's Most-Pirated List",
@@ -684,10 +1496,12 @@
    "category": "TV",
    "image": "https://people.com/thmb/bcf3OxQ_eq51XxyA8YW-ed66px4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/livvy-dunne-engagement-ring-123026-79151bd174344e218ffd08ccbddbaf12.jpg",
    "published": "2026-12-30T16:24:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ],
@@ -714,10 +1528,12 @@
    "category": "Movies",
    "image": "https://s.yimg.com/lo/mysterio/api/83aa1c2adf843ffcee5d5be8cb95e94f53ae9a208cb452bab866418b1ff90cbd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthewrap.com%2F93b1abc0fcd26ebdf9194a36260197d0.jpg",
    "published": "2026-12-30T16:22:25+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "collider.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "'ডুন: পার্ট থ্রি' $400 মিলিয়ন গ্লোবাল বক্স অফিস অতিক্রম করেছে, প্রথম সিক্যুয়েলকে ছাড়িয়ে যাচ্ছে"
   },
@@ -800,6 +1616,34 @@
     "Wedding"
    ],
    "title_bn": "পিক্সি লট এবং অলিভার চেশায়ার ক্রিস্টেন ছেলে আর্থার"
+  },
+  {
+   "title": "Emily Blunt Responds to Christopher Nolan's Claim She Told Him to ‘Shut Up’",
+   "url": "https://www.usmagazine.com/entertainment/news/emily-blunt-denies-telling-christopher-nolan-to-shut-up/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Emily-Blunt-Denies-Telling-Christopher-Nolan-to-Shut-Up.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
+   "published": "2026-12-30T16:05:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": []
+  },
+  {
+   "title": "Child Called Police to Report Man, 90, Killed In-Law in Murder-Suicide",
+   "url": "https://www.usmagazine.com/crime-news/news/child-called-police-after-man-50-killed-daughter-in-law/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-931100754-child-called-police-man-killed-daughter-in-law.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-30T16:03:42+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ]
   },
   {
    "title": "Rita Ora, Mariah Carey, Lisa Rinna and More!",
@@ -903,6 +1747,20 @@
   },
   {
    "title": "Seth Rogen’s Mom Gets an Apology from Joyce Carol Oates After Author Calls Her Son ‘Thoroughly Unattractive’",
+   "url": "https://people.com/joyce-carol-oates-apologizes-to-seth-rogen-mom-after-unattractive-comment-12430636",
+   "source": "people.com",
+   "category": "Movies",
+   "image": "https://people.com/thmb/s8pwRc8ZNUrg942VEFEqWIknJlE=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/seth-sandy-rogen-joyce-carol-oates-123026-bdf6d851188f4d9c94ae88306b426c21.jpg",
+   "published": "2026-12-30T15:23:22+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "লেখক তার ছেলেকে 'পুরোপুরি অস্বাভাবিক' বলার পরে শেঠ রোজেনের মা জয়েস ক্যারল ওটসের কাছ থেকে ক্ষমা পেয়েছেন"
+  },
+  {
+   "title": "Seth Rogen’s Mom Gets an Apology from Joyce Carol Oates After Author Calls Her Son ‘Thoroughly Unattractive’",
    "url": "https://people.com/joyce-carol-oates-apologizes-to-seth-rogen-s-mom-after-unattractive-comment-12430636",
    "source": "people.com",
    "category": "Movies",
@@ -931,6 +1789,21 @@
     "Accident"
    ],
    "title_bn": "স্পিডবোট দুর্ঘটনায় নিহতদের মধ্যে সকার তারকা ডায়োজেনেস ভিনিসিয়াস এবং তার 11 মাস বয়সী ছেলে"
+  },
+  {
+   "title": "Camryn Manheim Is Keeping Her Plus-Size Clothes After 110-Lbs Weight Loss. Here’s Why (Exclusive)",
+   "url": "https://people.com/camryn-manheim-is-keeping-her-plus-size-clothes-after-110-pound-weight-loss-here-s-why-12427546",
+   "source": "people.com",
+   "category": "TV",
+   "image": "https://people.com/thmb/wTu_a0br9kbo558TqmqCHY3shZY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/People_Camryn_Manheim_01-T-3bfd86fde6a84a448d1ab7132f3ff154.jpg",
+   "published": "2026-12-30T15:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ]
   },
   {
    "title": "Emmy Rossum Says She ‘Cried All Afternoon’ After Singing Live on “Good Morning America” 22 Years Ago: ‘It Was Terrible’",
@@ -1027,10 +1900,10 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-episode-2-students-9d8c91d1bd7111fe29ef73d5a94e3105.jpg",
    "published": "2026-12-30T14:30:19+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "harry potter episode 3",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [],
    "title_bn": "এইচবিওর 'হ্যারি পটার' আনুষ্ঠানিকভাবে 2টি পর্বের সাথে একটি বিশাল 6-ঘন্টা রানটাইম পায়"
   },
@@ -1235,10 +2108,13 @@
    "category": "Music",
    "image": "https://people.com/thmb/rgEX_CKqYWxTXMWvYCbMZcKUJn8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Travis-Kelce-Taylor-Swift-123026-9307de0354ed4c09b04b300633aa7979.jpg",
    "published": "2026-12-30T12:22:42+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "usmagazine.com",
+    "yahoo.com"
+   ],
+   "trend_score": 3000,
    "mw": [
     "Wedding"
    ],
@@ -1281,10 +2157,10 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/12/harry-potter-13-1.jpg",
    "published": "2026-12-30T11:30:20+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "harry potter episode 3",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [],
    "title_bn": "এইচবিওর 'হ্যারি পটার' পরবর্তী পর্বটি আনুষ্ঠানিকভাবে প্রত্যাশার চেয়ে ছোট হচ্ছে"
   },
@@ -1490,10 +2366,10 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2024/10/polyjuice-potion.jpg",
    "published": "2026-12-30T11:00:18+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "harry potter episode 3",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [],
    "title_bn": "এইচবিও ম্যাক্স অফিসিয়ালি 3টি বাদে প্রতিটি হ্যারি পটার মুভি শীর্ষ 10-এ রয়েছে"
   },
@@ -1518,10 +2394,10 @@
    "category": "Streaming",
    "image": "https://s.yimg.com/lo/mysterio/api/566f45ad0eaaa0e7d381c3ed84fac38454bafb36ec28a3194057a6fe624defe0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fgracie-cochrane-ginny-weasley-harry-potter-recast_7507.jpg",
    "published": "2026-12-30T10:57:51+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "harry potter episode 3",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [],
    "title_bn": "এইচবিও'র 'হ্যারি পটার' এক মরসুমের পরে জিনি উইজলিকে পুনঃস্থাপন করেছে। এখানে আমরা কি জানি."
   },
@@ -1725,10 +2601,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2294623697-Celebrity-Pregnancy-Announcements-of-2026-Zach-Bryan-and-More-Stars.jpg?crop=588px%2C137px%2C971px%2C549px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-30T08:00:21+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "2026 সালের সেলিব্রিটি গর্ভাবস্থার ঘোষণা: জ্যাক ব্রায়ান এবং আরও তারকা"
   },
@@ -2109,10 +2987,10 @@
    "category": "Streaming",
    "image": "https://static0.colliderimages.com/wordpress/wp-content/uploads/2026/10/renee-elise-goldsberry-cupertino.jpg",
    "published": "2026-12-30T01:45:18+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "harry potter episode 3",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [],
    "title_bn": "CBS' হিট নতুন আইনি থ্রিলার এইচবিও ম্যাক্সের শীর্ষ 10 এ 'হ্যারি পটার' প্রাধান্য পেয়েছে"
   },
@@ -2549,10 +3427,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/6c778ab5d6b0cddc93083c0018b2a1321a3d3247e372dd4d0990e69f3522e9ee/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F2081806e363de940ee7b531456f3835d.jpg",
    "published": "2026-12-29T21:21:49+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "নিক ক্যানন $6.6 মিলিয়ন অবৈতনিক করের পাওনা, আইআরএস ট্যাক্স লিয়েন প্রকাশ করে"
   },
@@ -3061,10 +3941,12 @@
    "category": "TV",
    "image": "https://people.com/thmb/v3S8AnJ-Umuhb2I60Zk_yNIO1mI=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Conan-OBrien-Willem-Dafoe-a19081d7da1b48238c2def82c79d5eba.jpg",
    "published": "2026-12-29T18:51:14+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "কোনান ও'ব্রায়েন তার লাইভ শো চলাকালীন তাদের মধ্যে একটি সেলিব্রিটি দ্বন্দ্ব তৈরি করার জন্য উইলেম ড্যাফোয়ের কাছে ক্ষমা চেয়েছেন"
   },
@@ -4229,10 +5111,12 @@
    "category": "Streaming",
    "image": "https://s.yimg.com/lo/mysterio/api/23243a976988455e8de7132e32c39b315770ea20ec1b31a6ab1aa296bf6c2acf/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fdominic-mclaughlin-harry-potter-hbo-max_1097.jpg",
    "published": "2026-12-29T12:10:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "harry potter episode 3 · covered by 2 sites",
+   "also": [
+    "collider.com"
+   ],
+   "trend_score": 2200,
    "mw": [
     "Sudden"
    ],
@@ -4476,9 +5360,9 @@
    "image": "https://s.yimg.com/lo/mysterio/api/fe4354b733de6d67dc499b86c1f92765070ef0d3865953af33855577c816e648/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F67bdfa6f4734282755449c51aca18a6a.jpg_up.jpg",
    "published": "2026-12-29T07:12:02+00:00",
    "trending": true,
-   "trend_term": "tom felton",
+   "trend_term": "harry potter episode 3",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 200,
    "mw": [
     "Sudden"
    ],
