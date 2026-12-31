@@ -1,18 +1,48 @@
 {
- "generated_at": "2026-12-31T03:20:11.363288+00:00",
+ "generated_at": "2026-12-31T03:34:19.212106+00:00",
  "date_us": "2026-12-30",
  "per_site": {
   "usmagazine.com": 19,
-  "news.meaww.com": 2,
-  "profiles.yahoo.com": 10,
+  "news.meaww.com": 3,
+  "profiles.yahoo.com": 12,
   "yahoo.com": 20,
   "jang.com.pk": 8,
-  "people.com": 49,
-  "justjared.com": 34,
-  "usatoday.com": 0,
-  "ew.com": 0
+  "people.com": 63,
+  "justjared.com": 22,
+  "usatoday.com": 21,
+  "ew.com": 12
  },
  "items": [
+  {
+   "title": "New horror hit has scenes so grisly that moviegoers are fleeing screenings",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/horror-hit-scenes-grisly-moviegoers-155058140.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/80657cc3b3a86f1000c1b8f32a9890302d7335b3071d115cca96d730976810e1/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fcdf0b7b6b06ee41239c5f8469deee032.jpg",
+   "published": "2026-12-31T03:24:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "নতুন হরর হিটের দৃশ্যগুলি এতটাই ভয়াবহ যে সিনেমাপ্রেমীরা স্ক্রিনিং থেকে পালিয়ে যাচ্ছে"
+  },
+  {
+   "title": "After 6 Seasons Of \"Cobra Kai,\" These Are The 8 Toughest Student Fighters",
+   "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/6-seasons-cobra-kai-8-032102163.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/96e00542e117ffcb57c8e06c8bd6f6ed22631a4fb80939d25b93bf1345ac6b44/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F8aaacb76f8cfbafc8c9d2960089eb7e8.jpg_up.jpg",
+   "published": "2026-12-31T03:21:02+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "\"কোবরা কাই\" এর 6টি মরসুমের পরে, এরা হল সবচেয়ে কঠিন 8 জন ছাত্র যোদ্ধা৷"
+  },
   {
    "title": "Everything We Know About Netflix’s ‘Little House On The Prairie’ Season 2 So Far",
    "url": "https://www.yahoo.com/entertainment/tv/articles/everything-know-netflix-little-house-161543949.html",
@@ -94,23 +124,6 @@
     "Split"
    ],
    "title_bn": "জ্যাক্স টেলর এবং ব্রিটানি কার্টরাইটের তিক্ত বিবাহবিচ্ছেদের যুদ্ধ একটি আশ্চর্যজনক নতুন মোড় নেয়"
-  },
-  {
-   "title": "Alan Ritchson Posts AI Images Seemingly Pitching Himself as Marvel’s New Thor, Jokes Chris Hemsworth ‘Took It All for Granted’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/alan-ritchson-posts-ai-images-023112330.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/97b24fe208f73cf3e9f1a9741bae395044bcfcca35fd0775a9e0b5df9b56fcf6/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F254d241773c49b0562b7124b5a3ad629.jpg",
-   "published": "2026-12-31T02:31:12+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "people.com"
-   ],
-   "trend_score": 2000,
-   "mw": [],
-   "title_bn": "অ্যালান রিচসন এআই ইমেজগুলি পোস্ট করেছেন আপাতদৃষ্টিতে নিজেকে মার্ভেলের নতুন থর হিসাবে পিচ করছেন, জোকস ক্রিস হেমসওয়ার্থ 'এটি সমস্ত কিছু গ্রহণ করেছেন'"
   },
   {
    "title": "42 Movie Plot Holes That Are Impossible To Ignore Once You Notice Them",
@@ -297,22 +310,6 @@
    "title_bn": "জেমস ভ্যান ডের বিকের স্ত্রী কিম্বার্লি তার মৃত্যুর পর পরিবারের প্রথম ক্রিসমাসকে প্রতিফলিত করেছেন: 'অনেক আবেগ বুদবুদ হয়ে এসেছে'"
   },
   {
-   "title": "Lisa Rinna and Harry Hamlin's daughter Amelia Gray Hamlin is engaged",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/lisa-rinna-harry-hamlins-daughter-005105253.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/019ad6a590caf68f59a362b11ff5d4fad5d26963328f261131285a976714a9af/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F614be22f91ba65a32292e5401e29cd0f.jpg",
-   "published": "2026-12-31T00:51:05+00:00",
-   "trending": true,
-   "trend_term": "harry hamlin",
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ],
-   "title_bn": "লিসা রিনা এবং হ্যারি হ্যামলিনের মেয়ে অ্যামেলিয়া গ্রে হ্যামলিনের বাগদান হয়েছে"
-  },
-  {
    "title": "‘Marlboro Man’ legend Peter Walker dead at 99",
    "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/marlboro-man-legend-peter-walker-004244084.html",
    "source": "yahoo.com",
@@ -388,39 +385,6 @@
    "title_bn": "পিক্সার থেকে দূরে সরে গিয়ে, পরিচালক ড্যানিয়েল চং 'হপারস'-এর জন্য একটি নতুন দৃষ্টিভঙ্গি নিয়ে ফিরে আসতে সক্ষম হয়েছিলেন"
   },
   {
-   "title": "Woody Allen makes rare comment on claims he ‘married his daughter’ as he brands himself a ‘rotten’ person",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/woody-allen-makes-rare-claims-002712551.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/358791690e73ad39e43ce810214f69ed3126866e9de1d5e91c4c1dc98589ab8f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2F22ad16a4eeb6e7bf67ad635c3e417ddb.jpg",
-   "published": "2026-12-31T00:27:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Wedding"
-   ],
-   "title_bn": "উডি অ্যালেন দাবি করে বিরল মন্তব্য করেছেন যে তিনি 'তার মেয়েকে বিয়ে করেছেন' কারণ তিনি নিজেকে একজন 'পচা' ব্যক্তি হিসেবে চিহ্নিত করেছেন"
-  },
-  {
-   "title": "Rose Parade Postponed for 5th Time in Over 100 Years Due to Severe Storm",
-   "url": "https://people.com/rose-parade-2026-postponed-due-to-severe-storm-12432111",
-   "source": "people.com",
-   "category": "Celebrity",
-   "section_cat": null,
-   "image": "https://people.com/thmb/_H1WBDD_iqpjhkoGF6BaGKcSql0=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Rose-Parade-123026-270fa5618a7042d3ba2ab28598852c20.jpg",
-   "published": "2026-12-31T00:25:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ],
-   "title_bn": "প্রচণ্ড ঝড়ের কারণে 100 বছরেরও বেশি সময়ের মধ্যে রোজ প্যারেড 5ম বার স্থগিত"
-  },
-  {
    "title": "‘TODAY’ at 75: 6 blockbuster concerts through the years",
    "url": "https://www.yahoo.com/entertainment/music/concerts/articles/today-75-6-blockbuster-concerts-002353154.html",
    "source": "yahoo.com",
@@ -433,22 +397,6 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "বছরের পর বছর ধরে ৭৫:৬ ব্লকবাস্টার কনসার্টে ‘টুডে’"
-  },
-  {
-   "title": "Future sued by ex-girlfriend for rape and domestic abuse",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/future-sued-ex-girlfriend-rape-001859001.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/af64441b298a13558cd8c8159aa70d6cc95e47b3e756baa02120de3edeb5e0de/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F9fbb3d7ce1732af20789b23168635632.jpg_up.jpg",
-   "published": "2026-12-31T00:18:59+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Sudden"
-   ],
-   "title_bn": "ধর্ষণ এবং গার্হস্থ্য নির্যাতনের জন্য প্রাক্তন বান্ধবীর বিরুদ্ধে মামলা করেছে ভবিষ্যৎ"
   },
   {
    "title": "Reality TV Icon Reveals Horror of Reliving Her Lowest Moment",
@@ -483,7 +431,7 @@
    "title_bn": "মার্ভেল \"অ্যাভেঞ্জার্স: ডুমসডে\" রেফারেন্স অনুসরণ করে স্কারলেট জোহানসনকে শ্রদ্ধা জানায়, ডিজনি মামলার বছর পরে"
   },
   {
-   "title": "All 5 'Twilight' Movies Are Leaving Netflix: Here's Where to Stream Them in 2027 | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "All 5 'Twilight' Movies Are Leaving Netflix: Here's Where to Stream Them in 2027",
    "url": "https://www.justjared.com/2026/12/30/twilight-movies-leaving-netflix-where-to-stream-2027/",
    "source": "justjared.com",
    "category": "Movies",
@@ -497,7 +445,7 @@
    "mw": [
     "Big move"
    ],
-   "title_bn": "সমস্ত 5টি 'টোয়াইলাইট' সিনেমা নেটফ্লিক্স ছেড়ে যাচ্ছে: 2027 সালে সেগুলি কোথায় স্ট্রিম করা যায় তা এখানে | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "সমস্ত 5টি 'টোয়াইলাইট' সিনেমা নেটফ্লিক্স ছেড়ে যাচ্ছে: 2027 সালে সেগুলি কোথায় স্ট্রিম করা হবে তা এখানে"
   },
   {
    "title": "Kylie Jenner Steps Out in Latex Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet",
@@ -528,6 +476,25 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "মেগিন প্রাইস বলেছেন প্রয়াত কোস্টার রিচার্ড রিহেল 'আর ব্যথায় নেই' \"জীবনের জন্য গ্রাউন্ডেড\" থেকে পর্দার পিছনের ছবিগুলি শেয়ার করেছেন"
+  },
+  {
+   "title": "Future's Ex-Girlfriend Brittni Mealy Files Lawsuit Alleging Sexual Assault & Years of Abuse",
+   "url": "https://www.justjared.com/2026/12/30/future-brittni-mealy-sexual-assault-domestic-violence-lawsuit/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/future-brittni-mealy-assault.jpg",
+   "published": "2026-12-30T21:51:59+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "ভবিষ্যতের প্রাক্তন বান্ধবী ব্রিটনি মেলি যৌন নিপীড়ন এবং বছরের পর বছর নির্যাতনের অভিযোগে মামলা দায়ের করেছেন"
   },
   {
    "title": "Isla Fisher Says She Auditioned ‘Five Times’ for “Wedding Crashers” and Styled the Character After Glenn Close in “Fatal Attraction”",
@@ -593,7 +560,24 @@
    "title_bn": "লোরেটা লিন বছরের পর বছর ধরে প্যাটসি ক্লাইনের হ্যান্ড-মি-ডাউন আন্ডারওয়্যার পরা সম্পর্কে যা বলেছিলেন: 'দেম প্যান্টিগুলি আমার দেখা সেরা প্যান্টি ছিল'"
   },
   {
-   "title": "'Wife Swap: The Real Housewives Edition' Season 2 Cast & Episode Release Schedule Revealed | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Clint Eastwood's Death Certificate Reveals Star's Cremation, Resting Place",
+   "url": "https://www.usmagazine.com/celebrity-news/news/clint-eastwoods-final-resting-place-cremation-revealed/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Clint-Eastwood-Death-Certificate-Reveals-Beloved-Stars-Cremation-and-Final-Resting-Place-GettyImages-2310590219.jpg",
+   "published": "2026-12-30T21:23:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ],
+   "title_bn": "ক্লিন্ট ইস্টউডের ডেথ সার্টিফিকেট তারকাদের শ্মশান, বিশ্রামের স্থান প্রকাশ করে"
+  },
+  {
+   "title": "'Wife Swap: The Real Housewives Edition' Season 2 Cast & Episode Release Schedule Revealed",
    "url": "https://www.justjared.com/2026/12/30/wife-swap-the-real-housewives-edition-season-2-cast-episode-release-schedule-revealed/",
    "source": "justjared.com",
    "category": "TV",
@@ -605,7 +589,59 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "'স্ত্রী অদলবদল: দ্য রিয়েল হাউসওয়াইভস সংস্করণ' সিজন 2 কাস্ট এবং পর্ব প্রকাশের সময়সূচী প্রকাশিত | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "'স্ত্রী অদলবদল: দ্য রিয়েল হাউসওয়াইভস সংস্করণ' সিজন 2 কাস্ট এবং পর্ব প্রকাশের সময়সূচী প্রকাশ করা হয়েছে"
+  },
+  {
+   "title": "John-Paul Miller Seeks to Delay Trial After Wife Mica's Suicide: What to Know",
+   "url": "https://www.usmagazine.com/crime-news/news/john-paul-miller-headed-to-trial-after-wife-micas-suicide/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/John-Paul-Miller-Is-Headed-to-Trial-in-Wife-Mica-Millers-Suicide-Death.jpg?crop=0px%2C70px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T21:20:44+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death",
+    "Wedding"
+   ],
+   "title_bn": "জন-পল মিলার স্ত্রী মাইকার আত্মহত্যার পরে বিচার বিলম্বিত করার চেষ্টা করেছেন: কী জানতে হবে"
+  },
+  {
+   "title": "Inside the ‘When Calls the Heart’ Cast’s Love Lives Ahead of Season 14 Premiere",
+   "url": "https://www.usmagazine.com/entertainment/pictures/hallmarks-when-calls-the-heart-casts-dating-history-pics/",
+   "source": "usmagazine.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2025/12/When-Calls-the-Heart-Dating-History-TCDWHCA_HE186.jpg?crop=123px%2C72px%2C1293px%2C731px&resize=1000%2C563&quality=74&strip=all",
+   "published": "2026-12-30T21:19:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "সিজন 14 প্রিমিয়ারের আগে 'হয়েন কল দ্য হার্ট' কাস্টের প্রেমের ভিতরে"
+  },
+  {
+   "title": "Lisa Rinna's Daughter Amelia Gray Hamlin Engaged to Nicolai Marciano",
+   "url": "https://www.usmagazine.com/celebrity-news/news/lisa-rinnas-daughter-amelia-engaged-to-nicolai-marciano/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2274597518-amelia-hamlin-nicolai.jpg?crop=0px%2C121px%2C1333px%2C753px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2026-12-30T21:12:47+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "লিসা রিনার কন্যা অ্যামেলিয়া গ্রে হ্যামলিন নিকোলাই মার্সিয়ানোর সাথে বাগদান করেছেন"
   },
   {
    "title": "Margaret Cho Says a ‘Very Famous’ Producer Once Offered Her $1 Million to Have Sex with Him",
@@ -615,10 +651,12 @@
    "section_cat": null,
    "image": "https://people.com/thmb/2eUJuwu9V6KitiiKOdOSLlBvHts=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/margaret-cho-friendly-house-awards-luncheon-122926-3ada3ca57d374eb2b7eaa87ccb9e40fa.jpg",
    "published": "2026-12-30T21:12:26+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "মার্গারেট চো বলেছেন একজন 'খুব বিখ্যাত' প্রযোজক একবার তার সাথে যৌন মিলনের জন্য তাকে $1 মিলিয়নের প্রস্তাব দিয়েছিলেন"
   },
@@ -638,6 +676,27 @@
     "Sudden"
    ],
    "title_bn": "বন্য নতুন ভিডিওতে বরফের উপর সাহসী ব্যাকফ্লিপ সহ বেনসন বুন শক"
+  },
+  {
+   "title": "Mom Allegedly Helped Son Hide After Road Rage Killing of Teen Heading to Work",
+   "url": "https://www.usmagazine.com/crime-news/news/mom-allegedly-helped-son-after-road-rage-shooting-of-teen/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Mom-Allegedly-Helped-Son-Avoid-Arrest-After-Teen-Killed-in-Road-Rage-Shooting.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "published": "2026-12-30T21:06:33+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death",
+    "Accident",
+    "Sudden"
+   ],
+   "title_bn": "রোড রেজ কিলিং এর পরে মা ছেলেকে লুকিয়ে রাখতে সাহায্য করেছিলেন বলে অভিযোগ আছে টিন হেডিং অফিসে"
   },
   {
    "title": "Bookseller Finds Long-Lost WWI Letter Inside Family Bible, Detailing Holiday Truce Where Rival Soldiers Ate Together and Sang Carols in the Trenches",
@@ -687,7 +746,7 @@
    "title_bn": "ট্রিস্টান থম্পসন তার বাচ্চাদের ট্রু, 8, এবং টাটুম, 4-এর সাথে হাসছে, যখন তারা কার্দাশিয়ান-জেনার পার্টিতে একসাথে বড়দিনের আগের দিন উদযাপন করছে"
   },
   {
-   "title": "Connor Storrie Reportedly Lands Villain Role Opposite Ryan Gosling in Marvel's 'Ghost Rider' | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Connor Storrie Reportedly Lands Villain Role Opposite Ryan Gosling in Marvel's 'Ghost Rider'",
    "url": "https://www.justjared.com/2026/12/30/connor-storrie-ghost-rider-villain-casting-confirmed-report/",
    "source": "justjared.com",
    "category": "Movies",
@@ -699,22 +758,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "কনার স্টোরি মার্ভেলের 'ঘোস্ট রাইডার'-এ রায়ান গসলিং-এর বিপরীতে ভিলেনের ভূমিকায় অবতীর্ণ হয়েছেন বলে জানা গেছে | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
-  },
-  {
-   "title": "What Is a Sequestered Jury? Judge Denies Motion Ahead of Lindsay Clancy Retrial",
-   "url": "https://www.usmagazine.com/crime-news/news/what-is-a-sequestered-jury-update-in-lindsay-clancy-retrial/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "section_cat": null,
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2311426283-what-is-a-sequestered-jury.jpg?crop=0px%2C0px%2C1200px%2C679px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-30T20:53:12+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "একটি পৃথক জুরি কি? বিচারক লিন্ডসে ক্ল্যান্সি পুনর্বিচারের আগে মোশন অস্বীকার করেছেন"
+   "title_bn": "কনার স্টোরি মার্ভেলের 'ঘোস্ট রাইডার'-এ রায়ান গসলিং-এর বিপরীতে ভিলেনের ভূমিকায় অবতীর্ণ হয়েছেন"
   },
   {
    "title": "Katie Couric Offers Sweet Tribute to Her In-Laws on Their 68th Anniversary as She Reflects On Missing Her Own Parents",
@@ -735,7 +779,7 @@
    "title_bn": "কেটি কুরিক তার শ্বশুর-শাশুড়িকে তাদের 68তম বার্ষিকীতে মিষ্টি শ্রদ্ধা নিবেদন করেছে কারণ সে তার নিজের পিতামাতাকে হারিয়েছে বলে প্রতিফলিত করেছে"
   },
   {
-   "title": "Pedro Pascal Claps Back at Comments About His Movie Behemoth's Box Office Performance | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Pedro Pascal Claps Back at Comments About His Movie Behemoth's Box Office Performance",
    "url": "https://www.justjared.com/2026/12/30/pedro-pascal-claps-back-at-comments-about-his-movie-behemoths-box-office-performance/",
    "source": "justjared.com",
    "category": "Movies",
@@ -749,7 +793,7 @@
    ],
    "trend_score": 2000,
    "mw": [],
-   "title_bn": "পেড্রো প্যাসকাল তার মুভি বেহেমথের বক্স অফিস পারফরম্যান্স সম্পর্কে মন্তব্যে ফিরে হাততালি দেয় | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "পেড্রো প্যাসকেল তার মুভি বেহেমথের বক্স অফিস পারফরম্যান্স সম্পর্কে মন্তব্যে ফিরে তালি দেয়"
   },
   {
    "title": "“Theo of Golden ”Author Allen Levi Says Breakout Bestseller Addresses ‘How to Grow Old Well’",
@@ -775,11 +819,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Johnny-Depp-in-Talks-for-Pirates-of-the-Caribbean-Return-Margot-Robbie-to-Lead-6th-Movie.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=78&strip=all",
    "published": "2026-12-30T20:37:53+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "people.com"
+    "people.com",
+    "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "মারগট রবির সাথে 'পাইরেটস' রিটার্নের জন্য আলোচনায় জনি ডেপ: রিপোর্ট"
   },
@@ -799,6 +844,23 @@
     "Big move"
    ],
    "title_bn": "\"টেড\" স্টার কাইল মুনি সেথ ম্যাকফারলেনের সাথে কাজ করার থেকে শেখা সবচেয়ে বড় পাঠটি শেয়ার করেছেন (এক্সক্লুসিভ)"
+  },
+  {
+   "title": "EXO's Baekhyun, Chen & Xiumin Are Leaving the Group: What Happens Next",
+   "url": "https://www.justjared.com/2026/12/30/exo-baekhyun-chen-xiumin-leaving-group-2027/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/exo-band-members-exit.jpg",
+   "published": "2026-12-30T20:19:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ],
+   "title_bn": "EXO-এর Baekhyun, Chen এবং Xiumin গ্রুপ ছেড়ে যাচ্ছে: এরপর কি হবে"
   },
   {
    "title": "Rachel Maddow Says She Doesn’t Trust “60 Minutes” in the ‘Same Way’ After ‘Attempted Ideological Overthrow’ of CBS News",
@@ -823,10 +885,12 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Every-Hallmark-Movie-and-TV-Show-Premiering-in-2027-wcth-14001-00038-rt-_6b354f21ab98c.jpg",
    "published": "2026-12-30T20:12:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "হলমার্কের 2027 মুভি এবং টিভি লাইনআপ: নতুন লেসি চ্যাবার্ট ফিল্ম, 'WCTH' এবং আরও অনেক কিছু"
   },
@@ -1017,7 +1081,24 @@
    "title_bn": "বড়দিনে আত্মীয়কে রাইড দিতে যাওয়ার পর বাবাকে 21 বছর বয়সী হত্যা করেছে"
   },
   {
-   "title": "Tyler Hynes' Next Hallmark Movie Gets Official Poster: 'Here's Looking at You, Kit' Is Coming In January 2027! | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Julia Michaels Reveals She's Married While Reflecting on Her Work With Selena Gomez",
+   "url": "https://www.justjared.com/2026/12/30/julia-michaels-married-mat-rule-selena-gomez/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/julia-michaels-married-mat-rule.jpg",
+   "published": "2026-12-30T19:17:52+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "সেলেনা গোমেজের সাথে তার কাজের প্রতিফলন করার সময় জুলিয়া মাইকেলস প্রকাশ করেছেন যে তিনি বিবাহিত"
+  },
+  {
+   "title": "Tyler Hynes' Next Hallmark Movie Gets Official Poster: 'Here's Looking at You, Kit' Is Coming In January 2027!",
    "url": "https://www.justjared.com/2026/12/30/tyler-hynes-next-hallmark-movie-gets-official-poster-heres-looking-at-you-kit-is-coming-in-january-2027/",
    "source": "justjared.com",
    "category": "TV",
@@ -1029,22 +1110,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "টাইলার হাইন্সের পরবর্তী হলমার্ক মুভিটি অফিসিয়াল পোস্টার পেয়েছে: 'এখানে তোমাকে খুঁজছি, কিট' 2027 সালের জানুয়ারিতে আসছে! | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
-  },
-  {
-   "title": "SZA and Travis Scott Drag Race in New ‘Low’ Music Video: ‘End of the Year, End of an Era’",
-   "url": "https://people.com/sza-travis-scott-drag-race-low-music-video-12431061",
-   "source": "people.com",
-   "category": "Music",
-   "section_cat": null,
-   "image": "https://people.com/thmb/XFkq-Ldz50RU0uV8a5QLMp3TKmw=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/SZA-Travis-Scott-Low-music-video-123026-tout-a873bd1abc5a4689961337fff8d88975.jpg",
-   "published": "2026-12-30T19:15:10+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "নতুন 'লো' মিউজিক ভিডিওতে এসজেডএ এবং ট্র্যাভিস স্কট ড্র্যাগ রেস: 'বছরের শেষ, একটি যুগের সমাপ্তি'"
+   "title_bn": "Tyler Hynes' পরবর্তী হলমার্ক মুভি অফিসিয়াল পোস্টার পেয়েছে: 'Hear's Looking at You, Kit' 2027 সালের জানুয়ারিতে আসছে!"
   },
   {
    "title": "Hilary Duff Shares Adorable Photos of Her Family of 6 as They Enjoy a Snowy Holiday Vacation",
@@ -1116,12 +1182,11 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/When-Calls-the-Heart-Erin-Krakow-Confirms-Elizabeth-and-Nathans-Wedding-Is-Coming-in-Season-14-wcth-14001-00944-rt-_6b354eab77388.jpg",
    "published": "2026-12-30T19:07:20+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 2 sites",
    "also": [
-    "justjared.com",
-    "yahoo.com"
+    "justjared.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ],
@@ -1280,12 +1345,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/teen-stabbed-ex-protective-order.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-30T18:52:14+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Accident",
     "Sudden"
@@ -1378,6 +1441,23 @@
     "Split"
    ],
    "title_bn": "লেব্রন জেমস স্ত্রী সাভানার সাথে বিবাহবিচ্ছেদের গুজবের ভোঁতা প্রতিক্রিয়া শেয়ার করেছেন"
+  },
+  {
+   "title": "Alan Ritchson Posts AI Images Seemingly Pitching Himself as Marvel’s New Thor, Jokes Chris Hemsworth ‘Took It All for Granted’",
+   "url": "https://people.com/alan-ritchson-pitches-himself-as-thor-posts-chris-hemsworth-12432154",
+   "source": "people.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.JC02CD2_t5-okdQjE8561g&pid=News",
+   "published": "2026-12-30T18:30:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "অ্যালান রিচসন এআই ইমেজগুলি পোস্ট করেছেন আপাতদৃষ্টিতে নিজেকে মার্ভেলের নতুন থর হিসাবে পিচ করছেন, জোকস ক্রিস হেমসওয়ার্থ 'এটি সমস্ত কিছু গ্রহণ করেছেন'"
   },
   {
    "title": "Ron Howard Documents a ‘Close Encounter’ with a Predator During His New England Walkabout, Hints About Location Scouting",
@@ -1478,23 +1558,23 @@
    "title_bn": "অপ্রত্যাশিতের বেলা ভন প্রকাশ করে যে তিনি বিভক্ত হওয়ার পরে প্রাক্তন হান্টারের সাথে কোথায় দাঁড়িয়েছেন"
   },
   {
-   "title": "Man, 21, Arrested for Abducting Girl, 15, From Target and Fleeing the Scene",
-   "url": "https://www.usmagazine.com/crime-news/news/north-carolina-man-arrested-for-abducting-girl-from-target/",
-   "source": "usmagazine.com",
+   "title": "North Carolina Man, 21, Arrested for Abducting Girl, 15, From Target and Driving Away From the Scene",
+   "url": "https://www.yahoo.com/news/us/articles/north-carolina-man-21-arrested-175745421.html",
+   "source": "profiles.yahoo.com",
    "category": "Celebrity",
    "section_cat": null,
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/man-abducted-teen-girl-target.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
+   "image": "https://s.yimg.com/lo/mysterio/api/dad49c8e19d2bb97df2663fdf6e2cf4120bb5fa34bf28bff3831a5904702c417/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F527c293f167f6e44a736778f8bfd021c.jpg",
    "published": "2026-12-30T17:57:45+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "yahoo.com"
+    "usmagazine.com"
    ],
    "trend_score": 2000,
    "mw": [
     "Sudden"
    ],
-   "title_bn": "লোক, 21, মেয়েকে অপহরণ করার জন্য গ্রেপ্তার করা হয়েছে, 15, টার্গেট থেকে এবং ঘটনাস্থল থেকে পালানোর জন্য"
+   "title_bn": "উত্তর ক্যারোলিনা পুরুষ, 21, মেয়েকে অপহরণ করার জন্য গ্রেপ্তার করা হয়েছে, 15, টার্গেট থেকে এবং ঘটনাস্থল থেকে দূরে ড্রাইভিং"
   },
   {
    "title": "Southern Charm's Austen Kroll and Madison LeCroy Sued by Country Singer",
@@ -1514,22 +1594,26 @@
    "title_bn": "সাউদার্ন চার্মের অস্টেন ক্রোল এবং ম্যাডিসন লেক্রোয়ের বিরুদ্ধে কান্ট্রি গায়ক মামলা করেছেন"
   },
   {
-   "title": "Emily Blunt finally explains why she said ‘shut up’ to ‘Oppenheimer’ director: ‘I don’t’",
-   "url": "https://jang.com.pk/en/78487-emily-blunt-finally-explains-why-she-said-shut-up-to-oppenheimer-director-i-dont-news",
-   "source": "jang.com.pk",
-   "category": "Movies",
-   "section_cat": null,
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-30/78487_110600_eng.jpg",
-   "published": "2026-12-30T22:50:00+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "এমিলি ব্লান্ট অবশেষে ব্যাখ্যা করেছেন কেন তিনি 'ওপেনহাইমার' পরিচালককে 'চুপ' বলেছিলেন: 'আমি করি না'"
+   "title": "Rose Parade postponed for first time ever due to severe storm",
+   "url": "https://ew.com/rose-parade-postponed-first-time-ever-severe-storm-12432242",
+   "source": "ew.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.EMD_opqMhpJmp8kF2OpWng&pid=News",
+   "published": "2026-12-30T17:50:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "প্রবল ঝড়ের কারণে প্রথমবারের মতো রোজ প্যারেড স্থগিত করা হয়েছে"
   },
   {
-   "title": "HBO Announces 1 TV Show Is Ending, Renews 12 Others for 2027 & Beyond | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "HBO Announces 1 TV Show Is Ending, Renews 12 Others for 2027 & Beyond",
    "url": "https://www.justjared.com/2026/12/30/hbo-announces-1-tv-show-ending-12-renewed-2026-2027/",
    "source": "justjared.com",
    "category": "TV",
@@ -1541,7 +1625,25 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "এইচবিও ঘোষণা করেছে 1টি টিভি শো শেষ হচ্ছে, 2027 এবং এর বাইরে 12টি অন্যদের পুনর্নবীকরণ করা হয়েছে | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "এইচবিও ঘোষণা করেছে 1টি টিভি শো শেষ হচ্ছে, 2027 এবং তার পরেও 12 জনকে পুনর্নবীকরণ করছে"
+  },
+  {
+   "title": "Woody Allen denies claims that his wife Soon-Yi Previn is his daughter",
+   "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/30/woody-allen-soon-yi-previn-marriage/93430467007/",
+   "source": "usatoday.com",
+   "category": "Movies",
+   "section_cat": "Movies",
+   "image": "http://www.bing.com/th?id=ONUT.JUaZpP51F9TyAJlL5xTFQw&pid=News",
+   "published": "2026-12-30T17:49:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "ew.com",
+    "yahoo.com"
+   ],
+   "trend_score": 3000,
+   "mw": [],
+   "title_bn": "উডি অ্যালেন দাবি অস্বীকার করেছেন যে তার স্ত্রী সূন-ই প্রেভিন তার মেয়ে"
   },
   {
    "title": "Soccer Star Diógenes Vinicius Posted Chilling Photos Aboard Boat Just Hours Before His Death in Tragedy",
@@ -1609,7 +1711,7 @@
    "title_bn": "লিন্ডসে ক্ল্যান্সি বিচারকদের পুনর্বিচারের সময় আলাদা করা হবে না, বিচারকের নিয়ম"
   },
   {
-   "title": "Who Composed HBO's 'Harry Potter' Soundtrack? Meet the Composers & Listen to the First Song | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Who Composed HBO's 'Harry Potter' Soundtrack? Meet the Composers & Listen to the First Song",
    "url": "https://www.justjared.com/2026/12/30/harry-potter-hbo-soundtrack-composers-music-listen/",
    "source": "justjared.com",
    "category": "TV",
@@ -1621,7 +1723,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "এইচবিওর 'হ্যারি পটার' সাউন্ডট্র্যাক কে রচনা করেছেন? সুরকারদের সাথে দেখা করুন এবং প্রথম গানটি শুনুন | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "এইচবিওর 'হ্যারি পটার' সাউন্ডট্র্যাক কে রচনা করেছেন? সুরকারদের সাথে দেখা করুন এবং প্রথম গানটি শুনুন"
   },
   {
    "title": "Zach Bryan Shares Honeymoon Photos With Pregnant Wife Samantha Leonard",
@@ -1655,6 +1757,21 @@
     "Accident"
    ],
    "title_bn": "কেশা তার মায়ের অন্ধ তারিখ ক্র্যাশ করে এবং তার সম্ভাব্য প্রেমের আগ্রহ জিজ্ঞাসা করে যদি সে এলিয়েনগুলিতে বিশ্বাস করে"
+  },
+  {
+   "title": "Former TV anchor loses appeal in massive Covid-19 loan fraud case",
+   "url": "https://www.usatoday.com/story/news/nation/2026/12/30/stephanie-hockridge-loses-appeal-fraud-case/93429952007/",
+   "source": "usatoday.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT.AysbEMwUaaHVtaVPlntuVA&pid=News",
+   "published": "2026-12-30T17:18:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "প্রাক্তন টিভি অ্যাঙ্কর বিশাল কোভিড -19 ঋণ জালিয়াতির মামলায় আপিল হারান"
   },
   {
    "title": "Audiobooks Skyrocketed to Popularity in 2026 — And this Long-Awaited Release Led the Charge",
@@ -2036,20 +2153,6 @@
    "title_bn": "পিক্সি লট এবং অলিভার চেশায়ার ক্রিস্টেন ছেলে আর্থার"
   },
   {
-   "title": "Emily Blunt Responds to Christopher Nolan's Claim She Told Him to ‘Shut Up’",
-   "url": "https://www.usmagazine.com/entertainment/news/emily-blunt-denies-telling-christopher-nolan-to-shut-up/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Emily-Blunt-Denies-Telling-Christopher-Nolan-to-Shut-Up.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
-   "published": "2026-12-30T16:05:59+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "এমিলি ব্লান্ট ক্রিস্টোফার নোলানের দাবির প্রতিক্রিয়া জানিয়েছেন তিনি তাকে 'চুপ' করতে বলেছিলেন"
-  },
-  {
    "title": "Child Called Police to Report Man, 90, Killed In-Law in Murder-Suicide",
    "url": "https://www.usmagazine.com/crime-news/news/child-called-police-after-man-50-killed-daughter-in-law/",
    "source": "usmagazine.com",
@@ -2064,6 +2167,21 @@
     "Death"
    ],
    "title_bn": "90 বছর বয়সী শ্বশুরকে খুন-আত্মহত্যায় রিপোর্ট করতে শিশু পুলিশকে ডেকেছে"
+  },
+  {
+   "title": "Former WDIV-TV meteorologist Kim Adams returning to Detroit's airwaves",
+   "url": "https://www.usatoday.com/story/entertainment/television/2026/12/30/longtime-detroit-meteorologist-kim-adams-finds-a-new-broadcast-home/93430049007/",
+   "source": "usatoday.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT.wLGHmcq9EjZyycovoCF9Gg&pid=News",
+   "published": "2026-12-30T16:03:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "প্রাক্তন WDIV-TV আবহাওয়াবিদ কিম অ্যাডামস ডেট্রয়েটের বায়ু তরঙ্গে ফিরে আসছেন"
   },
   {
    "title": "Rita Ora, Mariah Carey, Lisa Rinna and More!",
@@ -2107,6 +2225,23 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "ব্রুইন্সের জেরেমি সোয়াইম্যান কার্ডিয়াক ভীতি প্রকাশ করেছেন যা তাকে দুটি গেমের জন্য সাইডলাইন করেছিল: 'আমি বিচলিত ছিলাম'"
+  },
+  {
+   "title": "Joey Lawrence sued for $150,000 over alleged unpaid loans and missing jewelry",
+   "url": "https://ew.com/joey-lawrence-sued-alleged-unpaid-loans-missing-jewelry-12431910",
+   "source": "ew.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.TBpnr_cTk6h54TNyFY7tSA&pid=News",
+   "published": "2026-12-30T15:33:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "জোয়ি লরেন্স $150,000 এর জন্য মামলা করেছেন অভিযুক্ত অপরিশোধিত ঋণ এবং গয়না হারিয়ে যাওয়ার জন্য"
   },
   {
    "title": "Cause of Death Revealed for Michael Sanft, Lawyer Who Represented Duane ‘Keffe D’ Davis in Tupac Shakur’s Murder Trial",
@@ -2170,22 +2305,6 @@
    "title_bn": "স্পিডবোট দুর্ঘটনায় নিহতদের মধ্যে সকার তারকা ডায়োজেনেস ভিনিসিয়াস এবং তার 11 মাস বয়সী ছেলে"
   },
   {
-   "title": "Camryn Manheim Is Keeping Her Plus-Size Clothes After 110-Lbs Weight Loss. Here’s Why (Exclusive)",
-   "url": "https://people.com/camryn-manheim-is-keeping-her-plus-size-clothes-after-110-pound-weight-loss-here-s-why-12427546",
-   "source": "people.com",
-   "category": "TV",
-   "image": "https://people.com/thmb/wTu_a0br9kbo558TqmqCHY3shZY=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/People_Camryn_Manheim_01-T-3bfd86fde6a84a448d1ab7132f3ff154.jpg",
-   "published": "2026-12-30T15:15:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Big move"
-   ],
-   "title_bn": "ক্যামরিন ম্যানহেইম 110-পাউন্ড ওজন কমানোর পরে তার প্লাস-সাইজের পোশাক রাখছেন। এখানে কেন (এক্সক্লুসিভ)"
-  },
-  {
    "title": "Emmy Rossum Says She ‘Cried All Afternoon’ After Singing Live on “Good Morning America” 22 Years Ago: ‘It Was Terrible’",
    "url": "https://people.com/emmy-rossum-cried-all-afternoon-after-singing-live-on-good-morning-america-12410024",
    "source": "people.com",
@@ -2198,6 +2317,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "এমি রসম বলেছেন 22 বছর আগে \"গুড মর্নিং আমেরিকা\" লাইভ গাওয়ার পরে তিনি 'সারা বিকেলে কেঁদেছিলেন': 'এটি ভয়ঙ্কর ছিল'"
+  },
+  {
+   "title": "11 movie songs, zero Oscar nods. Why Taylor Swift's luck may change.",
+   "url": "https://www.usatoday.com/story/entertainment/movies/oscars/2026/12/30/taylor-swift-2027-oscar-chances-original-song/93399736007/",
+   "source": "usatoday.com",
+   "category": "Movies",
+   "section_cat": "Movies",
+   "image": "http://www.bing.com/th?id=ONUT.-5VrypTw4ETCNTj1nNYxeA&pid=News",
+   "published": "2026-12-30T15:09:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "11টি সিনেমার গান, শূন্য অস্কার নডস। কেন টেলর সুইফটের ভাগ্য বদলে যেতে পারে।"
   },
   {
    "title": "R&B Royalty The Womack Sisters Went from ‘So Many Flops’ to 2 Grammy Nods: ‘We Wanted to Honor the Family’ Legacy (Exclusive)",
@@ -2292,20 +2426,6 @@
    "title_bn": "অপপ্রচারের ভয়ে কনসার্ট বাতিলের আহ্বানের মধ্যে মিয়ানমারে বৃষ্টিপাত হয়েছে"
   },
   {
-   "title": "Amy Hill Says ‘Creep’ Producer Joked About Sleeping with Her on “Maybe This Time” Set, Shares How Betty White’s Friendship Helped Her Through",
-   "url": "https://people.com/amy-hill-says-creep-tv-producer-joked-about-motel-meetup-12425182",
-   "source": "people.com",
-   "category": "TV",
-   "image": "https://people.com/thmb/ytoJxCNZ0YeM9VEuBxqm-nyShqk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/maybe-this-time-cast-122826-62ecbad2f8144c089d1d2f7c55ac9e1b.jpg",
-   "published": "2026-12-30T14:25:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "অ্যামি হিল বলেছেন 'ক্রিপ' প্রযোজক \"হয়তো এই সময়\" সেটে তার সাথে ঘুমানোর বিষয়ে রসিকতা করেছেন, বেটি হোয়াইটের বন্ধুত্ব কীভাবে তাকে সাহায্য করেছিল তা শেয়ার করেছেন"
-  },
-  {
    "title": "Emilie Kiser opens up about forgiving her husband after son's drowning in emotional new essay: 'We both lost our child'",
    "url": "https://www.yahoo.com/entertainment/celebrity/article/emilie-kiser-opens-up-about-forgiving-her-husband-after-sons-drowning-in-emotional-new-essay-we-both-lost-our-child-172121417.html",
    "source": "yahoo.com",
@@ -2354,6 +2474,41 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "ট্র্যাভিস কেলস 'আশ্চর্যজনক' বর্তমান টেলর সুইফটের বাবা তাকে ক্রিসমাসের জন্য পেয়েছিলেন তা প্রকাশ করেছেন"
+  },
+  {
+   "title": "Emily Blunt Responds to Christopher Nolan’s Claim She Told Him to ‘Shut Up’ on Oppenheimer Set",
+   "url": "https://people.com/emily-blunt-responds-to-christopher-nolan-s-claim-she-told-him-to-shut-up-on-oppenheimer-set-12431165",
+   "source": "people.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.6HQ1lTXs04G6qmBpFnET6g&pid=News",
+   "published": "2026-12-30T13:48:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "jang.com.pk",
+    "usmagazine.com"
+   ],
+   "trend_score": 3000,
+   "mw": [],
+   "title_bn": "এমিলি ব্লান্ট ক্রিস্টোফার নোলানের দাবির প্রতিক্রিয়া জানিয়েছেন তিনি তাকে ওপেনহেইমার সেটে 'চুপ আপ' করতে বলেছিলেন"
+  },
+  {
+   "title": "Amy Hill recalls working with ‘creep’ sitcom producer, says Betty White made it all worth it",
+   "url": "https://ew.com/amy-hill-recalls-working-with-betty-white-and-creep-producer-12431239",
+   "source": "ew.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.u5PH3vvQy8kf3_9yUNqQ1w&pid=News",
+   "published": "2026-12-30T13:30:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "অ্যামি হিল 'ক্রিপ' সিটকম প্রযোজকের সাথে কাজ করার কথা স্মরণ করে বলেছেন, বেটি হোয়াইট এটিকে মূল্যবান করেছে"
   },
   {
    "title": "Denise Richards on Her Painful Divorce, Joining OnlyFans and Her Facelift",
@@ -2423,16 +2578,32 @@
    "image": "https://people.com/thmb/rgEX_CKqYWxTXMWvYCbMZcKUJn8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Travis-Kelce-Taylor-Swift-123026-9307de0354ed4c09b04b300633aa7979.jpg",
    "published": "2026-12-30T12:22:42+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 4 sites",
    "also": [
+    "news.meaww.com",
     "usmagazine.com",
     "yahoo.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": [
     "Wedding"
    ],
    "title_bn": "ট্র্যাভিস কেলস তাদের প্রথম ক্রিসমাস বিবাহের জন্য তিনি এবং টেলর সুইফট প্রাপ্ত স্পর্শকাতর উপহারগুলি শেয়ার করেছেন"
+  },
+  {
+   "title": "Heather Locklear recalls hiding in a closet to avoid Tom Cruise after pretending to be sick",
+   "url": "https://ew.com/heather-locklear-recalls-hiding-in-a-closet-to-avoid-tom-cruise-12404657",
+   "source": "ew.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.A8goqOcpEM6Af1PnvLGzCA&pid=News",
+   "published": "2026-12-30T12:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "অসুস্থ হওয়ার ভান করে টম ক্রুজকে এড়াতে হিদার লকলেয়ার একটি পায়খানায় লুকিয়ে থাকার কথা স্মরণ করে"
   },
   {
    "title": "4 Celebrity Couples Who Celebrated 50 Years of Marriage in 2026",
@@ -2449,6 +2620,38 @@
     "Wedding"
    ],
    "title_bn": "4 সেলিব্রিটি দম্পতি যারা 2026 সালে বিবাহের 50 বছর উদযাপন করেছেন"
+  },
+  {
+   "title": "Martha Stewart Takes Grandson and His Friends to a Lavish N.Y.C. Dinner for Christmas — and They Ordered Nearly the Entire Menu",
+   "url": "https://people.com/martha-stewart-takes-grandson-lavish-nyc-dinner-order-entire-menu-12431323",
+   "source": "people.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.-lDONX605R3SQCG5uf3r6A&pid=News",
+   "published": "2026-12-30T11:57:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "মার্থা স্টুয়ার্ট নাতি এবং তার বন্ধুদের নিয়ে যাচ্ছেন একটি জমকালো NY.C. ক্রিসমাসের জন্য ডিনার - এবং তারা প্রায় পুরো মেনু অর্ডার করেছে"
+  },
+  {
+   "title": "Camryn Manheim details why she kept her plus-size clothes after 110-pound weight loss",
+   "url": "https://ew.com/why-camryn-manheim-kept-plus-size-clothes-after-weight-loss-12431397",
+   "source": "ew.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.gEQuHS5M1y6DEr9YyW5lhQ&pid=News",
+   "published": "2026-12-30T11:51:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "110-পাউন্ড ওজন কমানোর পরে কেন তিনি তার প্লাস-আকারের পোশাক রেখেছিলেন তার বিশদ বিবরণ দিয়েছেন ক্যামরিন ম্যানহেইম"
   },
   {
    "title": "69 Weird Photos And Jokes That Have Me Worried About Their Creators",
@@ -2505,6 +2708,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "মেঘান মার্কেলের প্রাক্তন সেলিব্রিটি বন্ধুত্ব প্রিন্স হ্যারির সাথে দেখা করার পরে 'ভুতুড়ে' দাবি নিয়ে তদন্তের আওতায় আসে"
+  },
+  {
+   "title": "Local News Anchor Reaches Settlement After Alleging Her Male Co-Male Anchor Was Being Paid Thousands of Dollars More",
+   "url": "https://people.com/female-tv-news-anchor-reaches-settlement-after-filing-sex-discrimination-lawsuit-12431217",
+   "source": "people.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT._IVirxycOyH1oBTJhWrjBA&pid=News",
+   "published": "2026-12-30T11:27:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "স্থানীয় সংবাদ অ্যাঙ্কর তার পুরুষ সহ-পুরুষ অ্যাঙ্করকে আরও হাজার হাজার ডলার প্রদান করা হচ্ছে বলে অভিযোগ করার পরে মীমাংসা করে"
   },
   {
    "title": "Best Red Carpet Newcomer Of 2026 – Hudson Williams",
@@ -2720,21 +2938,6 @@
    "title_bn": "'ইয়েলোস্টোন' অভিনেতা মার্লিন 'বুটস' সাউদারল্যান্ডের মৃত্যুর কারণ 80 বছর বয়সে মারা যাওয়ার পরে প্রকাশ করা হয়েছে"
   },
   {
-   "title": "Prince William, Kate Middleton declare 2026 an ‘incredible year’ in heartfelt recap",
-   "url": "https://jang.com.pk/en/78454-prince-william-kate-middleton-declare-2026-an-incredible-year-in-heartfelt-recap-news",
-   "source": "jang.com.pk",
-   "category": "Celebrity",
-   "section_cat": null,
-   "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-30/78454_032826_eng.jpg",
-   "published": "2026-12-30T15:26:47+05:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "প্রিন্স উইলিয়াম, কেট মিডলটন 2026 কে একটি 'অবিশ্বাস্য বছর' ঘোষণা করেছেন আন্তরিক সংক্ষেপে"
-  },
-  {
    "title": "Lil Wayne to kick off 2027 with major honor as Hollywood Walk of Fame star awaits",
    "url": "https://jang.com.pk/en/78456-lil-wayne-to-kick-off-2027-with-major-honor-as-hollywood-walk-of-fame-star-awaits-news",
    "source": "jang.com.pk",
@@ -2747,6 +2950,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "হলিউড ওয়াক অফ ফেম তারকা হিসাবে লিল ওয়েন প্রধান সম্মানের সাথে 2027 শুরু করবেন"
+  },
+  {
+   "title": "Erin Andrews Roasts Tom Brady for Wearing ‘Warmers’ and a ‘Vest’ on NFL Broadcasts If It ‘Dips Below 72’ Degrees",
+   "url": "https://people.com/erin-andrews-roasts-tom-brady-wearing-warmers-broadcasts-below-72-degrees-12430736",
+   "source": "people.com",
+   "category": "Sports",
+   "section_cat": "Sports",
+   "image": "http://www.bing.com/th?id=ONUT.CzmR1IO80TrZr_RW0z9szA&pid=News",
+   "published": "2026-12-30T09:17:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "এরিন অ্যান্ড্রুস টম ব্র্যাডিকে এনএফএল সম্প্রচারে 'ওয়ার্মার্স' এবং একটি 'ভেস্ট' পরার জন্য রোস্ট করেন যদি এটি '৭২ ডিগ্রির নিচে ডুবে যায়"
   },
   {
    "title": "Clint Eastwood's Ex-Wife Dina Ruiz Breaks Silence on His Death",
@@ -2767,6 +2985,41 @@
    "title_bn": "ক্লিন্ট ইস্টউডের প্রাক্তন স্ত্রী দিনা রুইজ তার মৃত্যুতে নীরবতা ভেঙেছেন"
   },
   {
+   "title": "Lindsay Clancy in Court for Contentious Showdown Between Attorneys as Judge Denies Request to Sequester Jury",
+   "url": "https://people.com/lindsay-clancy-court-hearing-motions-judge-denies-request-sequester-jury-12428785",
+   "source": "people.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT.JTmpZn_Jdi3lutbACuiMBw&pid=News",
+   "published": "2026-12-30T09:02:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "usmagazine.com",
+    "yahoo.com"
+   ],
+   "trend_score": 3000,
+   "mw": [],
+   "title_bn": "বিচারক হিসাবে আইনজীবীদের মধ্যে বিতর্কিত শোডাউনের জন্য আদালতে লিন্ডসে ক্ল্যান্সি জুরি ছিনিয়ে নেওয়ার অনুরোধ অস্বীকার করেছেন"
+  },
+  {
+   "title": "Kate Middleton and Prince William Share Their 2026 Highlights in Heartfelt Video: ‘Incredible Year’",
+   "url": "https://people.com/kate-middleton-and-prince-william-look-back-on-incredible-year-12430217",
+   "source": "people.com",
+   "category": "Awards",
+   "section_cat": "Awards",
+   "image": "http://www.bing.com/th?id=ONUT.6-gJFaLBtaaVgZzQC8gF9Q&pid=News",
+   "published": "2026-12-30T09:02:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "jang.com.pk"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "কেট মিডলটন এবং প্রিন্স উইলিয়াম হৃদয়গ্রাহী ভিডিওতে তাদের 2026 হাইলাইটগুলি ভাগ করেছেন: 'অবিশ্বাস্য বছর'"
+  },
+  {
    "title": "Kangana Ranaut, R Madhavan team up to recreate their chemistry in new thriller film",
    "url": "https://jang.com.pk/en/78451-kangana-ranaut-r-madhavan-team-up-to-recreate-their-chemistry-in-new-thriller-film-news",
    "source": "jang.com.pk",
@@ -2781,6 +3034,38 @@
     "Wedding"
    ],
    "title_bn": "কঙ্গনা রানাউত, আর মাধবন নতুন থ্রিলার ফিল্মে তাদের রসায়ন পুনরায় তৈরি করতে দলবদ্ধ হয়েছেন"
+  },
+  {
+   "title": "Meet Christie Brinkley’s 3 Kids, Alexa, Jack and Sailor",
+   "url": "https://people.com/meet-christie-brinkley-kids-12428333",
+   "source": "people.com",
+   "category": "Sports",
+   "section_cat": "Sports",
+   "image": "http://www.bing.com/th?id=ONUT.WRm5u39IxYv5nBVmOy2PPA&pid=News",
+   "published": "2026-12-30T08:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ক্রিস্টি ব্রিঙ্কলির 3 কিডস, আলেক্সা, জ্যাক এবং নাবিকের সাথে দেখা করুন"
+  },
+  {
+   "title": "Woman Was Overweight and ‘Devastated’ By Diabetes Diagnosis at 29. Six Years Later, She’s Posing on the Beach ‘Like I’m in Sports Illustrated’",
+   "url": "https://people.com/woman-devastated-diabetes-diagnosis-29-six-years-later-posing-on-beach-12427957",
+   "source": "people.com",
+   "category": "Sports",
+   "section_cat": "Sports",
+   "image": "http://www.bing.com/th?id=ONUT.fx3N8LkP6uq6TqSbU8RUyw&pid=News",
+   "published": "2026-12-30T08:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
+   ],
+   "title_bn": "29 বছর বয়সে ডায়াবেটিস নির্ণয়ের কারণে মহিলার ওজন বেশি ছিল এবং 'বিধ্বস্ত' হয়েছিল। ছয় বছর পরে, তিনি সৈকতে পোজ দিচ্ছেন 'যেমন আমি স্পোর্টস ইলাস্ট্রেটেড'"
   },
   {
    "title": "Zach Bryan's Wife Samantha Leonard Is Pregnant With Their 1st Baby",
@@ -2831,6 +3116,36 @@
    "title_bn": "গর্ভবতী \"DWTS\" প্রো উইটনি কারসন বলেছেন যে তিনি তার তৃতীয় ত্রৈমাসিকের সময় একটি ভাইরাসের সাথে লড়াই করছেন: এটি 'কিকিং মাই বাট'"
   },
   {
+   "title": "9 Celebrity Kids Who Made Their On-Screen Acting Debuts in 2026",
+   "url": "https://people.com/celebrity-kids-who-made-on-screen-acting-debuts-2026-12413640",
+   "source": "people.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.1jTQw_UtvAMMxoVr6iFjHA&pid=News",
+   "published": "2026-12-30T06:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "9 সেলিব্রিটি বাচ্চা যারা 2026 সালে তাদের অন-স্ক্রিন অভিনয়ে আত্মপ্রকাশ করেছিল"
+  },
+  {
+   "title": "9 Former Child Stars Who Turned 60 in 2026, from Janet Jackson to Jill Whelan",
+   "url": "https://people.com/child-stars-who-turned-60-in-2026-12427589",
+   "source": "people.com",
+   "category": "Movies",
+   "section_cat": "Movies",
+   "image": "http://www.bing.com/th?id=ONUT.NgduCd55JVerBReZIUbo9Q&pid=News",
+   "published": "2026-12-30T05:35:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "9 জন প্রাক্তন শিশু তারকা যারা 2026 সালে 60 বছর বয়সী, জ্যানেট জ্যাকসন থেকে জিল হুইলান পর্যন্ত"
+  },
+  {
    "title": "Former Atlanta Falcons Player Jonathan Massaquoi Dies at 38",
    "url": "https://people.com/former-atlanta-falcons-player-jonathan-massaquoi-dies-38-12429591",
    "source": "people.com",
@@ -2847,6 +3162,23 @@
    "title_bn": "প্রাক্তন আটলান্টা ফ্যালকন্স প্লেয়ার জোনাথন ম্যাসাকুই 38 বছর বয়সে মারা গেছেন"
   },
   {
+   "title": "Celebrity arrests, lawsuits, shootings top breaking news for 2026",
+   "url": "https://www.usatoday.com/story/news/local/2026/12/30/celebrity-arrests-court-cases-crashes-top-2026-breaking-news/93294303007/",
+   "source": "usatoday.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.aOfZn-41WRB2qqPuHHRp_Q&pid=News",
+   "published": "2026-12-30T05:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "সেলিব্রিটি গ্রেপ্তার, মামলা, গুলি 2026 এর জন্য শীর্ষ ব্রেকিং নিউজ"
+  },
+  {
    "title": "“Baywatch Alum ”and Model Traci Bingham Joins OnlyFans at 58, Teases ‘Yummy’ and ‘Super Spicy Content’",
    "url": "https://people.com/baywatch-actress-model-traci-bingham-joins-onlyfans-at-58-12429399",
    "source": "people.com",
@@ -2854,13 +3186,31 @@
    "image": "https://people.com/thmb/V2vOkOS-sOM2fahpJ0ftAazuu7s=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Traci-Bingham-baywatch-122926-01c068dc115241b79f46ba365fc01d56.jpg",
    "published": "2026-12-30T05:15:46+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "usmagazine.com"
+    "usmagazine.com",
+    "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "\"বেওয়াচ অ্যালুম\" এবং মডেল ট্র্যাসি বিংহাম 58 বছর বয়সে শুধুমাত্র ভক্তদের সাথে যোগ দিয়েছেন, 'সুস্বাদু' এবং 'সুপার স্পাইসি কন্টেন্ট' টিজ করছেন"
+  },
+  {
+   "title": "Clint Eastwood’s Life, Loves and Legacy: PEOPLE Honors ‘One of the Great Men in Hollywood’ After His Death at 96 (Exclusive)",
+   "url": "https://people.com/clint-eastwood-people-honors-one-of-the-great-men-in-hollywood-after-his-death-at-96-exclusive-12427344",
+   "source": "people.com",
+   "category": "Movies",
+   "section_cat": "Movies",
+   "image": "http://www.bing.com/th?id=ONUT.9t9LWSy7Hbc2TBYUIIG8BQ&pid=News",
+   "published": "2026-12-30T05:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ],
+   "title_bn": "ক্লিন্ট ইস্টউডের জীবন, প্রেম এবং উত্তরাধিকার: 96 বছর বয়সে তার মৃত্যুর পর পিপল 'হলিউডের একজন মহান পুরুষ'কে সম্মান জানায় (এক্সক্লুসিভ)"
   },
   {
    "title": "Candace Cameron Bure Makes Rare Comment About ‘History of Disordered Eating’",
@@ -2889,6 +3239,53 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "কাইলি জেনার এবং টিমোথি চালমেট অ্যাস্পেন ভ্রমণের সময় গোলাপী স্কিইং এনসেম্বলে সমন্বয় করে"
+  },
+  {
+   "title": "SZA Drops 'Low' Music Video Featuring Travis Scott, 4 Years After 'SOS' Album Was Released - Watch!",
+   "url": "https://www.justjared.com/2026/12/29/sza-drops-low-music-video-featuring-travis-scott-4-years-after-sos-album-was-released-watch/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/sza-low.jpg",
+   "published": "2026-12-30T03:18:38+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "SZA ড্রপস 'লো' মিউজিক ভিডিও ট্র্যাভিস স্কটের বৈশিষ্ট্যযুক্ত, 'SOS' অ্যালবাম প্রকাশের 4 বছর পর - দেখুন!"
+  },
+  {
+   "title": "Utah vs Miami football odds, TV channel, predictions for CFP Fiesta Bowl",
+   "url": "https://www.usatoday.com/story/sports/ncaaf/college-football-playoffs/2026/12/30/utah-vs-miami-football-cfp-odds-time-tv-channel-predictions/93365774007/",
+   "source": "usatoday.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT.QKYCTU9-UYQtqaQqCoyTYA&pid=News",
+   "published": "2026-12-30T03:04:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "উটাহ বনাম মিয়ামি ফুটবলের মতভেদ, টিভি চ্যানেল, সিএফপি ফিয়েস্তা বোলের ভবিষ্যদ্বাণী"
+  },
+  {
+   "title": "Memphis basketball vs ECU time, TV channel, score, live updates",
+   "url": "https://www.usatoday.com/story/sports/college/memphis-tigers/2026/12/30/memphis-basketball-vs-ecu-score-how-to-watch--live/93392560007/",
+   "source": "usatoday.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT.xg5lUF0D_EWMGOyIdG2J1A&pid=News",
+   "published": "2026-12-30T03:01:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "মেমফিস বাস্কেটবল বনাম ECU সময়, টিভি চ্যানেল, স্কোর, লাইভ আপডেট"
   },
   {
    "title": "Busta Rhymes, The Rock, and More React to 'Incredible' Clint Eastwood Story",
@@ -3055,7 +3452,24 @@
    "title_bn": "প্রভাবশালী হিপ-হপ গ্রুপ জঙ্গল ব্রাদার্সের ডিজে স্যামি বি 59 বছর বয়সে মারা গেছেন"
   },
   {
-   "title": "Mikey Day Reveals How Much Longer He Will Be on 'Saturday Night Live' | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Ashanti Reveals Surprisingly Short Amount of Time She Was Engaged to Nelly",
+   "url": "https://www.justjared.com/2026/12/29/ashanti-reveals-surprisingly-short-amount-of-time-she-was-engaged-to-nelly/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/ashanti-engagement.jpg",
+   "published": "2026-12-30T01:59:59+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "আশান্তি আশ্চর্যজনকভাবে স্বল্প সময়ের পরিমাণ প্রকাশ করেছে যে সে নেলির সাথে জড়িত ছিল"
+  },
+  {
+   "title": "Mikey Day Reveals How Much Longer He Will Be on 'Saturday Night Live'",
    "url": "https://www.justjared.com/2026/12/29/mikey-day-reveals-how-much-longer-he-will-be-on-saturday-night-live/",
    "source": "justjared.com",
    "category": "TV",
@@ -3067,7 +3481,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "মাইকি ডে প্রকাশ করে যে তিনি 'স্যাটারডে নাইট লাইভ'-এ কতক্ষণ থাকবেন | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "মাইকি ডে প্রকাশ করে যে তিনি 'স্যাটারডে নাইট লাইভ'-এ কতক্ষণ থাকবেন"
   },
   {
    "title": "Original Doctor Doom Actor Who Appears in ‘Avengers: Doomsday’ Urges Fans to Sign Petition Calling for the Release of 1994’s Shelved ‘Fantastic Four’ Movie",
@@ -3077,16 +3491,17 @@
    "image": "https://s.yimg.com/lo/mysterio/api/938299815d3e1a39a52153a378163b01a4b7ee3e8dbb77588002f0c6f9993b7d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2Fe2717f76c28219ed8a403c3df771e611.jpg_up.jpg",
    "published": "2026-12-30T00:35:17+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "people.com"
+    "people.com",
+    "usatoday.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "আসল ডাক্তার ডুম অভিনেতা যিনি 'অ্যাভেঞ্জার্স: ডুমসডে'-তে উপস্থিত হয়েছেন, অনুরাগীদের 1994-এর শেল্ভড 'ফ্যান্টাস্টিক ফোর' সিনেমার মুক্তির আহ্বান জানিয়ে পিটিশনে স্বাক্ষর করার জন্য অনুরোধ করেছেন"
   },
   {
-   "title": "Alan Ritchson Reacts to Rune King Thor Casting Rumors for 'Avengers: Secret Wars | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Alan Ritchson Reacts to Rune King Thor Casting Rumors for 'Avengers: Secret Wars",
    "url": "https://www.justjared.com/2026/12/29/alan-ritchson-reacts-to-rune-king-thor-casting-rumors-for-avengers-secret-wars/",
    "source": "justjared.com",
    "category": "Movies",
@@ -3098,7 +3513,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "অ্যালেন রিচসন 'অ্যাভেঞ্জারস: সিক্রেট ওয়ার্স'-এর জন্য রুন কিং থর কাস্টিং গুজবে প্রতিক্রিয়া জানিয়েছেন | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "অ্যালেন রিচসন 'অ্যাভেঞ্জারস: সিক্রেট ওয়ার্স'-এর জন্য রুন কিং থর কাস্টিং গুজবে প্রতিক্রিয়া জানিয়েছেন"
   },
   {
    "title": "Snooki's Diagnosis, Emilie Kiser Talks Couple's Therapy, More Top Us Stories",
@@ -3155,10 +3570,12 @@
    "category": "Movies",
    "image": "https://people.com/thmb/EsDQjanPZdH45hOipSOqm48xWko=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/chevy-chase-cnn-event-122926-d354080f18d34c33a3c3f91e680cd4a7.jpg",
    "published": "2026-12-29T23:21:49+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "ew.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "শেভি চেজ আসন্ন \"ন্যাশনাল ল্যাম্পুন\" ইভেন্ট থেকে বাদ পড়েছেন কারণ তিনি সাম্প্রতিক হার্টের সমস্যা থেকে সুস্থ হয়ে উঠেছেন"
   },
@@ -3298,7 +3715,7 @@
    "title_bn": "নিকোল 'স্নুকি' পলিজি ক্যান্সার যুদ্ধের পরে ডাইভার্টিকুলাইটিস নির্ণয়ের প্রকাশ করেছেন"
   },
   {
-   "title": "New 'Harry Potter' Star Lox Pratt Reveals What Tom Felton Told Him & Teases Draco Malfoy's Future | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "New 'Harry Potter' Star Lox Pratt Reveals What Tom Felton Told Him & Teases Draco Malfoy's Future",
    "url": "https://www.justjared.com/2026/12/29/harry-potter-lox-pratt-tom-felton-advice-draco-malfoy-rory-wilmot/",
    "source": "justjared.com",
    "category": "TV",
@@ -3310,7 +3727,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "নতুন 'হ্যারি পটার' তারকা লক্স প্র্যাট টম ফেলটন তাকে কী বলেছিলেন তা প্রকাশ করেছেন এবং ড্রাকো ম্যালফয়ের ভবিষ্যতকে টিজ করেছেন | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "নতুন 'হ্যারি পটার' তারকা লক্স প্র্যাট প্রকাশ করে যে টম ফেলটন তাকে কী বলেছিলেন এবং ড্রাকো ম্যালফয়ের ভবিষ্যতকে উত্যক্ত করেন"
   },
   {
    "title": "DWTS pro Rylee Arnold discloses dating plans after breakup with BYU star Walker Lyons",
@@ -3467,7 +3884,7 @@
    "title_bn": "কাইলি জেনার ক্রিসমাস ইভ পার্টিতে ওয়ারড্রোব ম্যালফাংশনের পরে পোশাকের পরিবর্তন প্রকাশ করেছেন"
   },
   {
-   "title": "'Avengers: Doomsday' Directors' Commentary Coming to Theaters: How to Listen for Free | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "'Avengers: Doomsday' Directors' Commentary Coming to Theaters: How to Listen for Free",
    "url": "https://www.justjared.com/2026/12/29/avengers-doomsday-directors-commentary-how-to-listen-free/",
    "source": "justjared.com",
    "category": "Movies",
@@ -3479,7 +3896,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "'অ্যাভেঞ্জার্স: ডুমসডে' পরিচালকদের ভাষ্য প্রেক্ষাগৃহে আসছে: কীভাবে বিনামূল্যে শুনবেন | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "'অ্যাভেঞ্জার্স: ডুমসডে' পরিচালকদের মন্তব্য প্রেক্ষাগৃহে আসছে: কীভাবে বিনামূল্যে শুনবেন"
   },
   {
    "title": "Mom of 4 Fatally Shot After Protective Order Against Estranged Husband Expired",
@@ -3498,7 +3915,7 @@
    "title_bn": "বিচ্ছিন্ন স্বামীর বিরুদ্ধে সুরক্ষা আদেশের মেয়াদ শেষ হওয়ার পরে 4 জনের মাকে গুলি করে হত্যা"
   },
   {
-   "title": "Nick Cannon's 'Raising the Cannons' Becomes Netflix's Biggest New Reality Show of 2026 | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Nick Cannon's 'Raising the Cannons' Becomes Netflix's Biggest New Reality Show of 2026",
    "url": "https://www.justjared.com/2026/12/29/nick-cannon-raising-the-cannons-netflix-viewership-record-season-2/",
    "source": "justjared.com",
    "category": "TV",
@@ -3512,7 +3929,7 @@
    "mw": [
     "Big move"
    ],
-   "title_bn": "নিক ক্যাননের 'রেইজিং দ্য কাননস' নেটফ্লিক্সের 2026 সালের সবচেয়ে বড় নতুন রিয়েলিটি শো হয়ে উঠেছে | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "নিক ক্যাননের 'রেজিং দ্য কাননস' 2026 সালের নেটফ্লিক্সের সবচেয়ে বড় নতুন রিয়েলিটি শো হয়ে উঠেছে"
   },
   {
    "title": "Nick Cannon owes $6.6 million in unpaid taxes, IRS tax lien reveals",
@@ -3608,7 +4025,7 @@
    "title_bn": "জর্জ হ্যারিসনের প্রাক্তন স্ত্রী প্যাটি বয়েড অ্যামি লু উডের পাশে পোজ দিয়েছেন, যিনি তাকে বিটলস বায়োপিক্সে অভিনয় করতে প্রস্তুত, স্তব্ধ ভক্তরা মনে করেন সাদৃশ্য"
   },
   {
-   "title": "Hulu Cancels 5 TV Shows in 2026, Renews 11 for 2027 & Beyond: Full Renewal Scorecard | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Hulu Cancels 5 TV Shows in 2026, Renews 11 for 2027 & Beyond: Full Renewal Scorecard",
    "url": "https://www.justjared.com/2026/12/29/hulu-canceled-renewed-tv-shows-2026-2027/",
    "source": "justjared.com",
    "category": "TV",
@@ -3620,7 +4037,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "হুলু 2026 সালে 5টি টিভি শো বাতিল করে, 2027 এবং তার পরেও 11টি পুনর্নবীকরণ করে: সম্পূর্ণ পুনর্নবীকরণ স্কোরকার্ড | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "হুলু 2026 সালে 5টি টিভি শো বাতিল করে, 2027 এবং তার পরেও 11টি পুনর্নবীকরণ করে: সম্পূর্ণ পুনর্নবীকরণ স্কোরকার্ড"
   },
   {
    "title": "Shania Twain Shares Sweet Photo with Husband Frédéric Thiébaud as She Reflects on ‘Particularly Special’ 2026",
@@ -3725,7 +4142,7 @@
    "title_bn": "লেখক জয়েস ক্যারল ওটস তাকে 'পুরোপুরি অস্বাভাবিক' বলে ডাকার পরে সেথ রোজেনের মা হাততালি দেন"
   },
   {
-   "title": "Hallmark Channel's Top 20 Movies of 2026, Including Non-Christmas Films, Based on Fan Reviews | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Hallmark Channel's Top 20 Movies of 2026, Including Non-Christmas Films, Based on Fan Reviews",
    "url": "https://www.justjared.com/2026/12/29/hallmark-channels-top-20-movies-of-2026-including-non-christmas-films-based-on-fan-reviews/",
    "source": "justjared.com",
    "category": "TV",
@@ -3737,7 +4154,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "হলমার্ক চ্যানেলের 2026 সালের সেরা 20টি মুভি, যার মধ্যে নন-ক্রিসমাস ফিল্ম, ফ্যান রিভিউর উপর ভিত্তি করে | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "হলমার্ক চ্যানেলের 2026 সালের সেরা 20টি মুভি, যার মধ্যে নন-ক্রিসমাস ফিল্ম রয়েছে, ফ্যান রিভিউগুলির উপর ভিত্তি করে"
   },
   {
    "title": "Julianne Moore Shares Rare Photos with Her Kids as She Recaps Her Family’s Christmas Celebrations",
@@ -3847,6 +4264,23 @@
    "title_bn": "ভবিষ্যত অভিযুক্ত প্রাক্তন ব্রিটনি মেলিকে 3 বার ধর্ষণ এবং মামলায় তাকে হত্যার হুমকি দিয়েছে"
   },
   {
+   "title": "Rick Ross' October Arrest Caught on Newly Released Police Bodycam Footage (Video)",
+   "url": "https://www.justjared.com/2026/12/29/rick-ross-arrest-bodycam-footage-december-2026/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/rick-ross-arrest-footage.jpg",
+   "published": "2026-12-29T19:12:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "সদ্য প্রকাশিত পুলিশ বডিক্যাম ফুটেজে ধরা পড়া রিক রসের অক্টোবরের গ্রেপ্তার (ভিডিও)"
+  },
+  {
    "title": "The 17 best films to watch on New Year's Eve",
    "url": "https://www.yahoo.com/entertainment/movies/article/the-17-best-films-to-watch-on-new-years-eve-191020744.html",
    "source": "yahoo.com",
@@ -3943,22 +4377,6 @@
    "title_bn": "জেসিকা বিয়েল জাস্টিন টিম্বারলেককে মদ্যপান বন্ধ করতে 'সত্যিই ঠেলে দিয়েছিলেন' কারণ তিনি 'সর্বদা কাজ করতে চেয়েছিলেন' বিয়ে: উত্স (এক্সক্লুসিভ)"
   },
   {
-   "title": "Mazzy Star Founding Member Suki Ewers Dies at 66: ‘We Have Lost a True Artist’",
-   "url": "https://people.com/mazzy-star-founding-member-suki-ewers-dead-age-66-12427561",
-   "source": "people.com",
-   "category": "Music",
-   "image": "https://people.com/thmb/vM0Wm-iMj7EffY6Fp4ZJ1UAmo7Q=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Suki-Ewers-Mazzy-Star-Coachella-Music-Festival-122926-6412f1157d124c67891589c856ca9cf0.jpg",
-   "published": "2026-12-29T18:55:09+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ],
-   "title_bn": "ম্যাজি স্টারের প্রতিষ্ঠাতা সদস্য সুকি ইওয়ারস 66 বছর বয়সে মারা যান: 'আমরা একজন সত্যিকারের শিল্পীকে হারিয়েছি'"
-  },
-  {
    "title": "WNBA Star Flau’jae Johnson Surprises Georgia High School Women’s Basketball Team with New Sneakers",
    "url": "https://people.com/wnba-star-flau-jae-johnson-surprises-georgia-high-school-womens-basketball-team-with-new-sneakers-12427798",
    "source": "people.com",
@@ -3989,7 +4407,7 @@
    "title_bn": "কোনান ও'ব্রায়েন তার লাইভ শো চলাকালীন তাদের মধ্যে একটি সেলিব্রিটি দ্বন্দ্ব তৈরি করার জন্য উইলেম ড্যাফোয়ের কাছে ক্ষমা চেয়েছেন"
   },
   {
-   "title": "'Harry Potter' Season 2 Already Has Two Cast Replacements After Season 1 | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "'Harry Potter' Season 2 Already Has Two Cast Replacements After Season 1",
    "url": "https://www.justjared.com/2026/12/29/harry-potter-season-2-cast-replacements/",
    "source": "justjared.com",
    "category": "TV",
@@ -4001,7 +4419,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "'হ্যারি পটার' সিজন 2 তে ইতিমধ্যেই সিজন 1 এর পরে দুটি কাস্ট প্রতিস্থাপন রয়েছে | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "'হ্যারি পটার' সিজন 2-এ ইতিমধ্যেই সিজন 1 এর পরে দুটি কাস্ট প্রতিস্থাপন করা হয়েছে"
   },
   {
    "title": "Celebrity Deaths of 2026: AFL Player Jarman Impey and More",
@@ -4020,7 +4438,7 @@
    "title_bn": "2026 সালের সেলিব্রিটি মৃত্যু: AFL প্লেয়ার জারমান ইম্পে এবং আরও অনেক কিছু"
   },
   {
-   "title": "'The Rookie' & 'The Rookie: North' Crossover Episodes Revealed, Including When Tim & Lucy Will Appear on Spinoff | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "'The Rookie' & 'The Rookie: North' Crossover Episodes Revealed, Including When Tim & Lucy Will Appear on Spinoff",
    "url": "https://www.justjared.com/2026/12/29/the-rookie-north-crossover-episodes-tim-lucy-2027/",
    "source": "justjared.com",
    "category": "TV",
@@ -4032,7 +4450,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "'দ্য রুকি' এবং 'দ্য রুকি: নর্থ' ক্রসওভার পর্বগুলি প্রকাশিত হয়েছে, যখন টিম এবং লুসি স্পিনঅফে উপস্থিত হবেন সহ | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "'দ্য রুকি' এবং 'দ্য রুকি: নর্থ' ক্রসওভার পর্বগুলি প্রকাশিত হয়েছে, যখন টিম এবং লুসি স্পিনঅফে উপস্থিত হবেন সহ"
   },
   {
    "title": "Detroit Lions Receive Brian Branch Injury Update After 'MNF' Hospitalization",
@@ -4085,23 +4503,19 @@
    "title_bn": "বেনিটো বোল, বিবারচেল্লা এবং একটি দীর্ঘ প্রতীক্ষিত নিক্স চ্যাম্পিয়নশিপ: 2026 সালের সবচেয়ে বড় পপ সংস্কৃতির মুহূর্ত"
   },
   {
-   "title": "John-Paul Miller Is Headed to Trial After Wife Mica's Suicide: What to Know",
-   "url": "https://www.usmagazine.com/crime-news/news/john-paul-miller-headed-to-trial-after-wife-micas-suicide/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/John-Paul-Miller-Is-Headed-to-Trial-in-Wife-Mica-Millers-Suicide-Death.jpg?crop=0px%2C70px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-29T18:24:44+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
-   "mw": [
-    "Death",
-    "Wedding"
-   ],
-   "title_bn": "জন-পল মিলার স্ত্রী মাইকার আত্মহত্যার পরে বিচারের দিকে যাচ্ছেন: কী জানতে হবে"
+   "title": "Patrick Duffy and Linda Purl share a sweet moment in the kitchen over Christmas leftovers",
+   "url": "https://ew.com/patrick-duffy-linda-purl-sweet-kitchen-moment-christmas-leftovers-12428848",
+   "source": "ew.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.rbCu5exeVGQ9u-Q3jshqkQ&pid=News",
+   "published": "2026-12-29T18:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "প্যাট্রিক ডাফি এবং লিন্ডা পার্ল ক্রিসমাসের অবশিষ্টাংশ নিয়ে রান্নাঘরে একটি মিষ্টি মুহূর্ত ভাগ করে নিচ্ছেন৷"
   },
   {
    "title": "Woman Killed by Officer While Traveling for Christmas With Family Was Unarmed",
@@ -4166,6 +4580,23 @@
     "Big move"
    ],
    "title_bn": "“RHONY” রিইউনিয়ন ট্রেলার: সাই দে সিলভা এরিন লিচির সাথে মুখোমুখি হচ্ছেন, ক্যারল রেডজিউইল বিস্ফোরক শেষ সিজন 16 (এক্সক্লুসিভ)"
+  },
+  {
+   "title": "Kanye West & His Companies Ordered to Pay Nearly $439,000 in 'Hurricane' Copyright Lawsuit",
+   "url": "https://www.justjared.com/2026/12/29/kanye-west-hurricane-copyright-lawsuit-final-judgment/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/kanye-west-lawsuit-update.jpg",
+   "published": "2026-12-29T17:57:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "ক্যানিয়ে ওয়েস্ট এবং তার কোম্পানিগুলিকে 'হারিকেন' কপিরাইট মামলায় প্রায় $439,000 প্রদানের আদেশ দেওয়া হয়েছে"
   },
   {
    "title": "Nicole ‘Snooki’ Polizzi Diagnosed With Diverticulitis After Cervical Cancer Battle: ‘The Pain’",
@@ -4280,6 +4711,21 @@
    "title_bn": "ক্যারি অ্যান ইনাবা এই পরিবর্তনটি দেখতে চান \"তারকার সাথে নাচতে\" পরবর্তী সিজনে (এক্সক্লুসিভ)"
   },
   {
+   "title": "Kentucky quarterback Kenny Minchey to enter transfer portal and miss Music City Bowl",
+   "url": "https://www.usatoday.com/story/sports/ncaaf/sec/2026/12/29/kenny-michey-transfer-portal-kentucky/93416535007/",
+   "source": "usatoday.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.6MNIpwss0QvBgnDiXfAhRg&pid=News",
+   "published": "2026-12-29T17:42:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "কেন্টাকি কোয়ার্টারব্যাক কেনি মিনচে ট্রান্সফার পোর্টালে প্রবেশ করবেন এবং মিউজিক সিটি বোল মিস করবেন"
+  },
+  {
    "title": "“Harry Potter’s ”Janet McTeer on Stepping into Maggie Smith’s Iconic Role of McGonagall: ‘Can’t Out-Maggie Maggie’ (Exclusive)",
    "url": "https://people.com/harry-potter-janet-mcteer-stepping-maggie-smith-iconic-role-mcgonagall-exclusive-12427125",
    "source": "people.com",
@@ -4306,6 +4752,25 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "ডিলান এফরন জ্যাক এফরন এবং তাদের ভাইবোনদের বড়দিন উদযাপনের সাথে বিরল পারিবারিক ছবি পোস্ট করেছেন"
+  },
+  {
+   "title": "Suki Ewers, Founding Member of 'Fade Into You' Band Mazzy Star, Passes Away at 66",
+   "url": "https://www.justjared.com/2026/12/29/suki-ewers-dead-mazzy-star-fade-into-you/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/suki-ewers-mazzy-star-rip.jpg",
+   "published": "2026-12-29T17:30:58+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ],
+   "title_bn": "সুকি ইওয়ারস, 'ফেড ইনটু ইউ' ব্যান্ড ম্যাজি স্টারের প্রতিষ্ঠাতা সদস্য, 66 বছর বয়সে চলে গেলেন"
   },
   {
    "title": "Mistr Founder Tristan Schukraft Reveals How He Manages 6 Boyfriends",
@@ -4710,6 +5175,23 @@
    "title_bn": "ক্রিস্টিনা হ্যাকের ছেলে হাডসনের সাথে ছেলে ট্রিস্তান স্লিপওভার উপভোগ করার সময় হেদার রাই এল মুসা মিশ্রিত পারিবারিক জীবনের আরাধ্য ঝলক শেয়ার করেছেন"
   },
   {
+   "title": "'Real Housewives of New York City' Season 16 Finale Airs Tonight: Everything We Know About the Reunion",
+   "url": "https://www.justjared.com/2026/12/29/real-housewives-of-new-york-city-season-16-reunion-air-dates-seating-chart/",
+   "source": "justjared.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/07/rhony-season-16.jpg",
+   "published": "2026-12-29T16:00:46+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ],
+   "title_bn": "'নিউ ইয়র্ক সিটির রিয়েল হাউসওয়াইভস' সিজন 16 ফিনালে আজ রাতে প্রচারিত: পুনর্মিলন সম্পর্কে আমরা যা জানি"
+  },
+  {
    "title": "Newly engaged Laura Hamilton doesn’t see divorce as the end of her family story",
    "url": "https://www.yahoo.com/entertainment/celebrity/articles/why-laura-hamilton-doesn-t-070000489.html",
    "source": "yahoo.com",
@@ -4739,6 +5221,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "'শেরিফ কান্ট্রি' বস মিকি এবং বুনের জন্য 'প্রচুর নাটক' টিজ করেন"
+  },
+  {
+   "title": "MTS Management Group and MTS Records Celebrate 27 Nominations at the 2026 Independent Music Network Awards",
+   "url": "https://www.usatoday.com/press-release/story/63589/mts-management-group-and-mts-records-celebrate-27-nominations-at-the-2026-independent-music-network-awards/",
+   "source": "usatoday.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.DhAuyUAjNJB-9obhVHaGZA&pid=News",
+   "published": "2026-12-29T16:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "এমটিএস ম্যানেজমেন্ট গ্রুপ এবং এমটিএস রেকর্ডস 2026 ইন্ডিপেন্ডেন্ট মিউজিক নেটওয়ার্ক অ্যাওয়ার্ডে 27টি মনোনয়ন উদযাপন করে"
   },
   {
    "title": "SPIN Cabin Will Bring Global Dance Community To Colorado Rockies",
@@ -4808,11 +5305,12 @@
    "image": "https://s.yimg.com/lo/mysterio/api/dc89f5a19ea662acfabff25500cccff6694648d1d92f3916d99751dd6d6204b0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fde148f16f36433a225bf319641a30f69.jpg",
    "published": "2026-12-29T15:54:30+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "people.com",
     "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "Death"
    ],
@@ -5032,6 +5530,66 @@
    "title_bn": "4টি \"ইয়েলোস্টোন\" তারকাদের স্মরণ করা যারা মারা গেছে"
   },
   {
+   "title": "'Blues: America’s Essential Music Form' coming to Springsteen Center",
+   "url": "https://www.usatoday.com/story/entertainment/music/2026/12/29/bruce-springsteen-center-blues-back-history-month/93412530007/",
+   "source": "usatoday.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.QUyagvrOpxsWQZilqyRaOg&pid=News",
+   "published": "2026-12-29T12:38:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "'ব্লুজ: আমেরিকার এসেনশিয়াল মিউজিক ফর্ম' স্প্রিংস্টিন সেন্টারে আসছে"
+  },
+  {
+   "title": "Matt Ponatoski starts for Kentucky in Music City Bowl",
+   "url": "https://www.usatoday.com/story/sports/college/othercolleges/2026/12/29/matt-ponatoski-to-start-for-kentucky-in-music-city-bowl-per-reports/93418728007/",
+   "source": "usatoday.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.EOJiNSPeqrQOCYVpSuii7A&pid=News",
+   "published": "2026-12-29T12:29:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ম্যাট পোনাটোস্কি মিউজিক সিটি বাউলে কেনটাকির হয়ে শুরু করেন"
+  },
+  {
+   "title": "Keith Urban reveals adorable nickname for 16-year-old daughter Faith in birthday tribute",
+   "url": "https://ew.com/keith-urban-reveals-adorable-nickname-for-daughter-faith-in-birthday-tribute-12428264",
+   "source": "ew.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.4OrxCgMuK4QlG66wic9X-A&pid=News",
+   "published": "2026-12-29T12:26:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "কিথ আরবান জন্মদিনের শ্রদ্ধায় 16 বছর বয়সী কন্যা বিশ্বাসের জন্য আরাধ্য ডাকনাম প্রকাশ করেছেন"
+  },
+  {
+   "title": "Sean ‘Diddy’ Combs’ will now be released even earlier from prison",
+   "url": "https://ew.com/sean-diddy-combs-prison-release-date-moved-up-two-more-weeks-12428063",
+   "source": "ew.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.SxRHLTfNsfpKTLrBheEckQ&pid=News",
+   "published": "2026-12-29T12:19:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "শন 'ডিডি' কম্বস' এখন কারাগার থেকে আরও আগে মুক্তি পাবে"
+  },
+  {
    "title": "HBO's 'Harry Potter' series is breaking records. But is it worth watching?",
    "url": "https://www.yahoo.com/entertainment/tv/article/hbos-harry-potter-series-is-breaking-records-but-is-it-worth-watching-115817153.html",
    "source": "yahoo.com",
@@ -5096,6 +5654,21 @@
    "title_bn": "'অ্যাভেঞ্জার্স: ডুমসডে' পোস্ট-ক্রেডিট দৃশ্য ব্যাখ্যা করা হয়েছে কারণ পরিচালক একটি 'সম্পূর্ণ অপ্রত্যাশিত' সিক্যুয়েলকে টিজ করছেন"
   },
   {
+   "title": "The rising movie stars we fell for in 2026, from Inde Navarrette to Adia",
+   "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/29/best-rising-movie-stars-2026/93296459007/",
+   "source": "usatoday.com",
+   "category": "Movies",
+   "section_cat": "Movies",
+   "image": "http://www.bing.com/th?id=ONUT.R5F_WgmUVCtMNZmjmXw6gA&pid=News",
+   "published": "2026-12-29T11:28:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "2026 সালে আমরা যে উদীয়মান চলচ্চিত্র তারকাদের জন্য পড়েছিলাম, ইন্দে নাভারেতে থেকে আদিয়া পর্যন্ত"
+  },
+  {
    "title": "What Have Nick Cannon and Brittany Bell Shared About Their Relationship?",
    "url": "https://www.usmagazine.com/celebrity-news/news/what-nick-cannon-brittany-bell-shared-about-their-romance/",
    "source": "usmagazine.com",
@@ -5112,6 +5685,36 @@
     "Split"
    ],
    "title_bn": "নিক ক্যানন এবং ব্রিটনি বেল তাদের সম্পর্ক সম্পর্কে কী ভাগ করেছেন?"
+  },
+  {
+   "title": "From Bo Bryan to Charlie Woods: 10 high school athletes with famous parents who shined in 2026",
+   "url": "https://www.usatoday.com/story/sports/high-school/2026/12/29/high-school-athletes-famous-celebrity-parents-2026/93164089007/",
+   "source": "usatoday.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.yo_zVLSSQOnHSxFV75JNew&pid=News",
+   "published": "2026-12-29T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "বো ব্রায়ান থেকে চার্লি উডস পর্যন্ত: বিখ্যাত পিতামাতার সাথে 10 জন উচ্চ বিদ্যালয়ের ক্রীড়াবিদ যারা 2026 সালে উজ্জ্বল হয়েছিলেন"
+  },
+  {
+   "title": "Craig Melvin Praises Wife Lindsay Czarniak as an ‘Amazing Mother’ to Their 2 Kids in Tearful Sit-Down Interview",
+   "url": "https://people.com/craig-melvin-praises-wife-lindsay-czarniak-amazing-mother-tearful-sit-down-interview-12427867",
+   "source": "people.com",
+   "category": "Sports",
+   "section_cat": "Sports",
+   "image": "http://www.bing.com/th?id=ONUT.KrLYPmLdSrTCvA0LTFp3KA&pid=News",
+   "published": "2026-12-29T10:24:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ক্রেগ মেলভিন অশ্রুসিক্ত সিট-ডাউন সাক্ষাত্কারে তাদের 2 বাচ্চাদের জন্য স্ত্রী লিন্ডসে জার্নিয়াককে একজন 'আশ্চর্যজনক মা' হিসাবে প্রশংসা করেছেন"
   },
   {
    "title": "Michael Beach Says He Spent 8 Hours in the ER After Waking Up with ‘Severe Heartburn’ and ‘Very Bad Pain’ in His Stomach",
@@ -5156,6 +5759,21 @@
     "Big move"
    ],
    "title_bn": "সেলিব্রিটিরা যারা 'তারকার সাথে নাচতে' যাবেন না"
+  },
+  {
+   "title": "From 'Cliff Booth' to 'Spider-Man,' 25 movies to stream right now",
+   "url": "https://www.usatoday.com/story/entertainment/movies/2026/12/29/new-movies-streaming-netflix-hulu-prime-hbo-max-disney-peacock/93404720007/",
+   "source": "usatoday.com",
+   "category": "Movies",
+   "section_cat": "Movies",
+   "image": "http://www.bing.com/th?id=ONUT.4KwdLLhjj9h8-c7maZ9vlw&pid=News",
+   "published": "2026-12-29T08:33:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "'ক্লিফ বুথ' থেকে 'স্পাইডার-ম্যান' পর্যন্ত 25টি সিনেমা এই মুহূর্তে স্ট্রিম করার জন্য"
   },
   {
    "title": "Taylor Swift marries and Ed Sheeran faces a backlash: 2026 in music",
@@ -5318,17 +5936,17 @@
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-29/78407_113257_eng.jpg",
    "published": "2026-12-29T11:50:52+05:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "punisher · covered by 3 sites",
    "also": [
     "justjared.com",
     "yahoo.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 3200,
    "mw": [],
    "title_bn": "কখন 'স্পাইডার-ম্যান: ব্র্যান্ড নিউ ডে' নেটফ্লিক্সে আসে? ভিতরে খুঁজে বের করুন"
   },
   {
-   "title": "Who Plays Young Man in 'Werwulf'? All About Vidal Arzoni & His Previous Credits | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Who Plays Young Man in 'Werwulf'? All About Vidal Arzoni & His Previous Credits",
    "url": "https://www.justjared.com/2026/12/29/who-plays-young-man-in-werwulf-all-about-vidal-arzoni-his-previous-credits/",
    "source": "justjared.com",
    "category": "Movies",
@@ -5340,7 +5958,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "'ওয়ারউল্ফ'-এ যুবক চরিত্রে কে? ভিদাল আরজোনি এবং তার আগের ক্রেডিট সম্পর্কে সমস্ত কিছু | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "'ওয়ারউল্ফ'-এ যুবক চরিত্রে কে? ভিদাল আরজোনি এবং তার আগের ক্রেডিট সম্পর্কে সমস্ত কিছু"
   },
   {
    "title": "Body Found ‘Believed to Be’ Australian Soccer Star Jarman Impey, Who Went Missing After Boating Accident: Police",
@@ -5404,12 +6022,14 @@
    "image": "https://s.yimg.com/lo/mysterio/api/5ffce957d5d836a5693c927cb6084a72143e0e336fa2bec69e5d8844260a9eae/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2Fe2e07ef939525ffb1f47aace8b65f502.jpg",
    "published": "2026-12-29T04:46:00+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 5 sites",
    "also": [
+    "ew.com",
     "people.com",
+    "usatoday.com",
     "usmagazine.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 5000,
    "mw": [
     "Death"
    ],
@@ -5430,6 +6050,21 @@
     "Sudden"
    ],
    "title_bn": "GTA 6 সমস্যা: অভিনেতা বুবি আইকে চরিত্রের জন্য রকস্টার গেমসের বিরুদ্ধে মামলা করেছেন"
+  },
+  {
+   "title": "Will LeBron join Hotel du Pont guest book? What we know | Exclusive",
+   "url": "https://www.usatoday.com/story/entertainment/2026/12/29/will-lebron-james-go-to-hotel-du-pont-in-wilmington-delaware-exclusive/93379078007/",
+   "source": "usatoday.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.Puu7GNLtz1gRwcv4FdQ1RQ&pid=News",
+   "published": "2026-12-29T04:30:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "LeBron হোটেল ডু পন্ট গেস্ট বুক যোগদান করবে? আমরা কি জানি | এক্সক্লুসিভ"
   },
   {
    "title": "Big Audio Dynamite and Dreadzone Drummer Greg Roberts Dies at 70",
@@ -5481,7 +6116,37 @@
    "title_bn": "কেটি টানস্টল ভিডিও মুছে ফেলার পরে মিড-ফ্লাইট 'কনসার্ট'কে ভয়ানকভাবে রক্ষা করেছে"
   },
   {
-   "title": "Brian Jordan Alvarez Drops Full Movie 'Gay Guy Straight Guy Situation' for Free Online - Watch Now! | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "TV star Leakes Crossword Clue",
+   "url": "https://www.usatoday.com/story/entertainment/puzzles/crosswords/2026/12/29/tv-star-leakes-crossword-clue/93407318007/",
+   "source": "usatoday.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT.3lwbhOtnyVN0dzB5Op7mzg&pid=News",
+   "published": "2026-12-29T02:34:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "টিভি তারকা ফাঁস ক্রসওয়ার্ড ক্লু"
+  },
+  {
+   "title": "Music genre prefix Crossword Clue",
+   "url": "https://www.usatoday.com/story/entertainment/puzzles/crosswords/2026/12/29/music-genre-prefix-crossword-clue/93407314007/",
+   "source": "usatoday.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.3lwbhOtnyVN0dzB5Op7mzg&pid=News",
+   "published": "2026-12-29T02:34:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "মিউজিক জেনার প্রিফিক্স ক্রসওয়ার্ড ক্লু"
+  },
+  {
+   "title": "Brian Jordan Alvarez Drops Full Movie 'Gay Guy Straight Guy Situation' for Free Online - Watch Now!",
    "url": "https://www.justjared.com/2026/12/28/brian-jordan-alvarez-drops-full-movie-gay-guy-straight-guy-situation-for-free-online-watch-now/",
    "source": "justjared.com",
    "category": "Movies",
@@ -5493,7 +6158,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "ব্রায়ান জর্ডান আলভারেজ ড্রপ সম্পূর্ণ মুভি 'গে গাই স্ট্রেইট গাই সিচুয়েশন' বিনামূল্যে অনলাইনে - এখনই দেখুন! | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "ব্রায়ান জর্ডান আলভারেজ ড্রপ সম্পূর্ণ মুভি 'গে গাই স্ট্রেইট গাই সিচুয়েশন' বিনামূল্যে অনলাইনে - এখনই দেখুন!"
   },
   {
    "title": "Gypsy Rose Blanchard’s Ex on If He's Worried After Their Livestreamed Fight",
@@ -5512,6 +6177,21 @@
    "title_bn": "জিপসি রোজ ব্লানচার্ডের প্রাক্তন যদি তাদের লাইভস্ট্রিম করা লড়াইয়ের পরে তিনি চিন্তিত হন"
   },
   {
+   "title": "After devastating Dover fire, Milk St. Studios gets Music Hall boost",
+   "url": "https://www.usatoday.com/story/news/local/2026/12/29/milk-st-studios-featured-at-the-music-hall-in-efforts-to-rebuild/93394971007/",
+   "source": "usatoday.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.XkL1xHS3Lrkc_diEdkUmGA&pid=News",
+   "published": "2026-12-29T02:05:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ডোভার অগ্নিকাণ্ডের পর, মিল্ক সেন্ট স্টুডিও মিউজিক হল বুস্ট পায়"
+  },
+  {
    "title": "Two Women Recreated ‘The Holiday’ in Real Life 20 Years After the Movie’s Release — and Found Their Own Happy Endings",
    "url": "https://people.com/women-trading-places-in-london-and-la-in-honor-of-the-holiday-12411315",
    "source": "people.com",
@@ -5526,7 +6206,7 @@
    "title_bn": "সিনেমা মুক্তির 20 বছর পরে দুই মহিলা রিয়েল লাইফে 'দ্য হলিডে' পুনরায় তৈরি করেছেন - এবং তাদের নিজস্ব সুখী সমাপ্তি খুঁজে পেয়েছেন"
   },
   {
-   "title": "Is Katie Cram a Real Person? 2026 Update on John Tuggle's Fiancee Amid 'Mr. Irrelevant' Release | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Is Katie Cram a Real Person? 2026 Update on John Tuggle's Fiancee Amid 'Mr. Irrelevant' Release",
    "url": "https://www.justjared.com/2026/12/28/is-katie-cram-a-real-person-2026-update-on-john-tuggles-fiancee-amid-mr-irrelevant-release/",
    "source": "justjared.com",
    "category": "Movies",
@@ -5538,7 +6218,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "কেটি ক্র্যাম কি সত্যিকারের মানুষ? জন টাগলের বাগদত্তা সম্পর্কে 2026 আপডেট 'মি. অপ্রাসঙ্গিক' রিলিজ | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "কেটি ক্র্যাম কি সত্যিকারের মানুষ? জন টাগলের বাগদত্তা সম্পর্কে 2026 আপডেট 'মি. অপ্রাসঙ্গিক' মুক্তি"
   },
   {
    "title": "Chrissy Teigen Shares Sweet 48th Birthday Tribute to Husband John Legend: ‘A Shining Example of a Man’",
@@ -5771,11 +6451,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/New-Details-on-Night-That-Nancy-Guthrie-Went-Missing-Kate-Gosselins-Family-Photo-and-More-Top-Stories-.jpg?crop=0px%2C0px%2C2000px%2C1131px&resize=1000%2C563&quality=55&strip=all",
    "published": "2026-12-28T23:41:39+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "people.com",
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "ন্যান্সি গুথরি মামলার বিশদ বিবরণ, বাচ্চাদের সাথে কেট গোসেলিনের ছুটি, শীর্ষ খবর"
   },
@@ -6132,19 +6813,20 @@
    "image": "https://people.com/thmb/KOGUEKCcss5p2dTTMM5VAB4nA3c=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/frankie-valli-bobby-valli-65c86191fb8245958ffdad4419177d41.jpg",
    "published": "2026-12-28T21:15:25+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 4 sites",
    "also": [
+    "justjared.com",
     "news.meaww.com",
     "usmagazine.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": [
     "Death"
    ],
    "title_bn": "ফ্র্যাঙ্কি ভালির ভাই ববি প্রয়াত গায়কের জন্য চূড়ান্ত অনুরোধ শেয়ার করেছেন কারণ তারা তাদের বিদায় জানিয়েছে"
   },
   {
-   "title": "When Does Hallmark Channel Stop Airing Christmas Movies? Here's When Regular Programming Returns in 2027 | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "When Does Hallmark Channel Stop Airing Christmas Movies? Here's When Regular Programming Returns in 2027",
    "url": "https://www.justjared.com/2026/12/28/when-does-hallmark-channel-stop-airing-christmas-movies-2027/",
    "source": "justjared.com",
    "category": "Movies",
@@ -6156,7 +6838,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "হলমার্ক চ্যানেল কখন ক্রিসমাস সিনেমা সম্প্রচার বন্ধ করে? 2027 সালে কখন নিয়মিত প্রোগ্রামিং ফিরে আসবে তা এখানে জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "হলমার্ক চ্যানেল কখন ক্রিসমাস সিনেমা সম্প্রচার বন্ধ করে? 2027 সালে কখন নিয়মিত প্রোগ্রামিং ফিরে আসবে তা এখানে"
   },
   {
    "title": "Khloe Kardashian Welcomes 2 New Kittens to the Family on Christmas 7 Months After Facing Backlash for Declawing Her Cats",
@@ -6203,7 +6885,7 @@
    "title_bn": "কারমেন ইলেক্ট্রা আইকনিক রেড সুইমস্যুট সম্পর্কে নতুন \"বেওয়াচ\" কাস্টের জন্য এই 2-শব্দের সতর্কতা জারি করেছে"
   },
   {
-   "title": "Kit Harington Calls Out James Bond Search as 'Shockingly White,' Reacts to Robert Pattinson Casting | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Kit Harington Calls Out James Bond Search as 'Shockingly White,' Reacts to Robert Pattinson Casting",
    "url": "https://www.justjared.com/2026/12/28/kit-harington-calls-out-james-bond-search-as-shockingly-white-reacts-to-robert-pattinson-casting/",
    "source": "justjared.com",
    "category": "Movies",
@@ -6217,7 +6899,7 @@
    "mw": [
     "Sudden"
    ],
-   "title_bn": "কিট হারিংটন জেমস বন্ড অনুসন্ধানকে 'শকিংলি হোয়াইট' বলে ডাকলেন, রবার্ট প্যাটিনসন কাস্টিংয়ের প্রতিক্রিয়া জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "কিট হ্যারিংটন জেমস বন্ড অনুসন্ধানকে 'শকিংলি হোয়াইট' বলে ডেকেছেন, রবার্ট প্যাটিনসন কাস্টিংয়ের প্রতিক্রিয়া জানিয়েছেন"
   },
   {
    "title": "California Woman Repeatedly Stabbed Man in Front of 2 Children in Christmas Eve Attack",
@@ -6244,11 +6926,12 @@
    "image": "https://people.com/thmb/OvgnUpIqfwv7EjEzJQYGu5J7Wx8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/EVE-BRENNER-Disney-XDs-Im-in-the-Band-122826-1-5875bc29cd52447c88dc384fa6894842.jpg",
    "published": "2026-12-28T20:30:39+00:00",
    "trending": true,
-   "trend_term": "hollywood legend dies · covered by 2 sites",
+   "trend_term": "hollywood legend dies · covered by 3 sites",
    "also": [
-    "jang.com.pk"
+    "jang.com.pk",
+    "usatoday.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "Death"
    ],
@@ -6281,6 +6964,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "রেবেকা ইয়ারস আলায়না রেভেনউডের \"দ্য কার্সড রিয়েলম সাগা\" পছন্দ করেন - এবং পরবর্তী বইটি আসছে! (এক্সক্লুসিভ)"
+  },
+  {
+   "title": "The 7 Songs That Spent the Most Weeks at No. 1 on the Billboard Hot 100, Ranked",
+   "url": "https://www.justjared.com/2026/12/28/longest-running-number-one-songs-billboard-hot-100-history-ranked/",
+   "source": "justjared.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/12/biggest-songs-ever-hot-100.jpg",
+   "published": "2026-12-28T20:12:34+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "7টি গান যা বিলবোর্ড হট 100-এ সবচেয়ে বেশি সপ্তাহ কাটিয়েছে।"
   },
   {
    "title": "Matthew McConaughey Shares Rare Photo with Son Livingston on His 14th Birthday, Says He ‘Can’t Wait to See Who You Become’",
@@ -6327,7 +7025,7 @@
    "title_bn": "ক্যাভালিয়ার্স স্টার জ্যারেট অ্যালেন গেমে ক্লাসিক কনভার্স চক টেলর অল-স্টার পরা রক্ষা করেছেন, এটি 1979 সাল থেকে প্রথম"
   },
   {
-   "title": "Sony Takes Down Viral AI-Generated 'Demon Slayer' Fan Movie Following Copyright Complaint | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "Sony Takes Down Viral AI-Generated 'Demon Slayer' Fan Movie Following Copyright Complaint",
    "url": "https://www.justjared.com/2026/12/28/demon-slayer-ai-generated-fan-movie-sony-copyright-takedown/",
    "source": "justjared.com",
    "category": "Movies",
@@ -6339,7 +7037,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "কপিরাইট অভিযোগের পর সোনি ভাইরাল এআই-জেনারেটেড 'ডেমন স্লেয়ার' ফ্যান মুভি নামিয়েছে | জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "সনি কপিরাইট অভিযোগের পরে ভাইরাল এআই-জেনারেটেড 'ডেমন স্লেয়ার' ফ্যান মুভিটি নামিয়েছে"
   },
   {
    "title": "ESPN Incorrectly Identifies Random Fan as Charlie Woods During Tiger Woods’ TGL Return",
@@ -6356,7 +7054,7 @@
    "title_bn": "টাইগার উডসের টিজিএল রিটার্নের সময় ইএসপিএন ভুলভাবে র্যান্ডম ফ্যানকে চার্লি উডস হিসাবে চিহ্নিত করে"
   },
   {
-   "title": "The 6 Movies That Made Over $1 Billion at the Box Office in 2026, Ranked From Lowest to Highest | Just Jared - Celebrity News, Entertainment News & Photos",
+   "title": "The 6 Movies That Made Over $1 Billion at the Box Office in 2026, Ranked From Lowest to Highest",
    "url": "https://www.justjared.com/2026/12/28/2026-billion-dollar-box-office-movies-ranked/",
    "source": "justjared.com",
    "category": "Movies",
@@ -6368,7 +7066,7 @@
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "6টি সিনেমা যা 2026 সালে বক্স অফিসে $1 বিলিয়ন আয় করেছে, সর্বনিম্ন থেকে সর্বোচ্চ পর্যন্ত জাস্ট জ্যারেড - সেলিব্রিটি সংবাদ, বিনোদন সংবাদ এবং ফটো"
+   "title_bn": "6টি মুভি যা 2026 সালে বক্স অফিসে $1 বিলিয়নেরও বেশি আয় করেছে, সর্বনিম্ন থেকে সর্বোচ্চ পর্যন্ত স্থান পেয়েছে"
   },
   {
    "title": "Poppy Says Being Grammy-Nominated with Amy Lee and Courtney LaPlante Is ‘Significant Moment’ for Women in Rock (Exclusive)",
