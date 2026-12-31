@@ -1,18 +1,53 @@
 {
- "generated_at": "2026-12-31T03:34:19.212106+00:00",
+ "generated_at": "2026-12-31T03:50:44.202814+00:00",
  "date_us": "2026-12-30",
  "per_site": {
   "usmagazine.com": 19,
-  "news.meaww.com": 3,
-  "profiles.yahoo.com": 12,
+  "news.meaww.com": 2,
+  "profiles.yahoo.com": 13,
   "yahoo.com": 20,
   "jang.com.pk": 8,
-  "people.com": 63,
-  "justjared.com": 22,
-  "usatoday.com": 21,
-  "ew.com": 12
+  "people.com": 52,
+  "justjared.com": 12,
+  "usatoday.com": 3,
+  "ew.com": 4,
+  "wealthofgeeks.com": 24,
+  "pagesix.com": 25,
+  "stylecaster.com": 11
  },
  "items": [
+  {
+   "title": "Fact Check: FAKE Video Shows Jane Fonda Saying She Is 'Truly Ashamed Of America' -- Post Labeled It AI-Generated",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/fact-check-fake-video-shows-033356490.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/34e5cae433a0d3f1f4fc070f84732536e6502729fe68c18014df717304eef217/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Flead_stories_560%2F842435dcf2b1caf16ba1aeeb52037d75.jpg",
+   "published": "2026-12-31T03:33:56+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ফ্যাক্ট চেক: জাল ভিডিও দেখায় জেন ফন্ডা বলছে যে সে 'আমেরিকার সত্যিকারের লজ্জিত' -- পোস্ট লেবেলযুক্ত এটি এআই-জেনারেটেড"
+  },
+  {
+   "title": "\"Gas Is $7 A Gallon Babes\": 15 Of The Biggest Celebrity Fails Of 2026",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/gas-7-gallon-babes-15-033101220.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/1607de678ab4c7e0ea7de544b4099458efec38315ebda8bb2d72b7fb3e229acd/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbuzzfeed_articles_778%2F02f73679df449b9a69223606e7805f92.jpg",
+   "published": "2026-12-31T03:31:01+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ],
+   "title_bn": "\"গ্যাস হল $7 একটি গ্যালন বেবস\": 2026 সালের সবচেয়ে বড় সেলিব্রিটির 15 জন ব্যর্থ"
+  },
   {
    "title": "New horror hit has scenes so grisly that moviegoers are fleeing screenings",
    "url": "https://www.yahoo.com/entertainment/movies/articles/horror-hit-scenes-grisly-moviegoers-155058140.html",
@@ -81,25 +116,27 @@
    "section_cat": null,
    "image": "https://s.yimg.com/lo/mysterio/api/5df7e9960341ad2c4e73c4963be1a9c152c2bb5435e3cd098605eedc2f12b160/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F885d77b2ba1b5b5aefa8c08bfedd9c23.jpg",
    "published": "2026-12-31T03:00:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "wealthofgeeks.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "নিক ক্যানন মারিয়া কেরির রিয়েলিটি শোকে ‘ফেক’ বলে অভিহিত করেছেন"
   },
   {
    "title": "Jax Taylor and Brittany Cartwright Are Officially Divorced After 7 Years of Marriage",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jax-taylor-brittany-cartwright-officially-023806570.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
+   "url": "https://people.com/jax-taylor-and-brittany-cartwright-officially-divorced-12432637",
+   "source": "people.com",
+   "category": "TV",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/fef0233bbb59d1266fd6871be0008bf8b39d6783b5d2302f9e52725177980925/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F771341a6beb7b9367914cb0f57c07dd2.jpg",
+   "image": "https://people.com/thmb/BPYdJp7hcGJzhvX51wpi-Zz0RSo=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Jax-Taylor-and-Brittany-Cartwright-123026-2ddf9581d5624813a8c013b8e2f1d3bc.jpg",
    "published": "2026-12-31T02:38:06+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "people.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -110,20 +147,37 @@
   },
   {
    "title": "Jax Taylor and Brittany Cartwright’s bitter divorce battle takes a surprising new turn",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jax-taylor-brittany-cartwright-bitter-023535704.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/jax-taylor-and-brittany-cartwrights-bitter-divorce-battle-takes-a-surprising-turn/",
+   "source": "pagesix.com",
+   "category": "TV",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/0ed9f8f58005d9292fdd508b56e7381a68675a8b0c91b72d8f38abcdd9a5dd08/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpage_six_articles_559%2Fb495c329b30e7046cdffdd20a30fc990.jpg",
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153354257.jpg?quality=75&strip=all&w=1200",
    "published": "2026-12-31T02:35:35+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Split"
    ],
    "title_bn": "জ্যাক্স টেলর এবং ব্রিটানি কার্টরাইটের তিক্ত বিবাহবিচ্ছেদের যুদ্ধ একটি আশ্চর্যজনক নতুন মোড় নেয়"
+  },
+  {
+   "title": "Alan Ritchson Posts AI Images Seemingly Pitching Himself as Marvel’s New Thor, Jokes Chris Hemsworth ‘Took It All for Granted’",
+   "url": "https://people.com/alan-ritchson-pitches-himself-as-thor-posts-chris-hemsworth-12432154",
+   "source": "people.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "https://people.com/thmb/-sGR6GnJoJSXusAkdN6BGithBBA=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Alan-Ritchson-Thor-Doomsday-123026-c7c3ff6807d24a17978535f1393f0f96.jpg",
+   "published": "2026-12-31T02:31:12+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "অ্যালান রিচসন এআই ইমেজগুলি পোস্ট করেছেন আপাতদৃষ্টিতে নিজেকে মার্ভেলের নতুন থর হিসাবে পিচ করছেন, জোকস ক্রিস হেমসওয়ার্থ 'এটি সমস্ত কিছু গ্রহণ করেছেন'"
   },
   {
    "title": "42 Movie Plot Holes That Are Impossible To Ignore Once You Notice Them",
@@ -148,10 +202,12 @@
    "section_cat": null,
    "image": "https://s.yimg.com/lo/mysterio/api/ec246d2a7820224c9c4f5c4c22cfe1922bdbdd1cf9e8b38dee16adbd7e1f0cc3/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fa9bf5fdbcd97f7cb26f4ab93d155e735.jpg",
    "published": "2026-12-31T02:30:10+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "wealthofgeeks.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "জেন্ডায়ার স্টাইলিস্ট ব্যক্তিগত জেট সমালোচকদেরকে 'পাগল থাকতে' বলেছে। তিনি কেবল ট্রেনে যেতে চাননি"
   },
@@ -190,18 +246,21 @@
    "title_bn": "\"আমি কল্পনা করতে পারি না যে এলিনা সুইটোলিনা কিসের মধ্য দিয়ে গেছে\" - অ্যান্ডি রডিক গ্যাল মনফিলস স্প্লিট সম্পর্কে ইউক্রেনের সাক্ষাত্কারে প্রতিক্রিয়া জানিয়েছেন"
   },
   {
-   "title": "A Fan Asked How Riley Green Is Pulling ‘Double Duty’ on New Year’s Eve. He’s on a Third Show, Too",
-   "url": "https://www.yahoo.com/entertainment/music/concerts/articles/fan-asked-riley-green-pulling-021544113.html",
-   "source": "yahoo.com",
-   "category": "Music",
-   "image": "https://s.yimg.com/lo/mysterio/api/5ecd5b6e0e1a00f0fc139654e89fca0e1431d7ffd1d8de1acf2f1d10a642844e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Fcc768670573d22876d5dff05f56586c5.jpg",
-   "published": "2026-12-31T02:15:44+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "title": "A Fan Asked How Riley Green Is Pulling ‘Double Duty’ on New Year’s Eve. He’s on a Third Show, Too - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/a-fan-asked-how-riley-green-is-pulling-double-duty-on-new-years-eve-hes-on-a-third-show-too/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/10/Untitled-design-2026-10-07T175623.451.jpg",
+   "published": "2026-12-30T21:15:44-05:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
-   "title_bn": "একজন ভক্ত জিজ্ঞাসা করেছিলেন যে রিলি গ্রিন কীভাবে নতুন বছরের প্রাক্কালে 'ডাবল ডিউটি' টানছে। তিনি একটি তৃতীয় শোতেও আছেন"
+   "title_bn": "একজন ভক্ত জিজ্ঞাসা করেছিলেন যে রিলি গ্রিন কীভাবে নতুন বছরের প্রাক্কালে 'ডাবল ডিউটি' টানছে। তিনি একটি তৃতীয় শোতে আছেন, খুব - গীক্সের সম্পদ"
   },
   {
    "title": "Susan Boyle: 'There's more to come - I want to sing the James Bond theme'",
@@ -262,19 +321,83 @@
    "title_bn": "জেনা বুশ হেগার স্লাইডিং-ডোর মুহূর্ত প্রকাশ করেছেন যা তাকে স্বামীর সাথে দেখা করতে পরিচালিত করেছিল: 'আমার 3টি বাচ্চা থাকবে না'"
   },
   {
-   "title": "Jill Duggar Dillard Bonds with Collin Gosselin over ‘Common Experiences’ as He Spends Time with Her Family During Holidays",
-   "url": "https://people.com/jill-duggar-dillard-bonds-collin-gosselin-over-common-experiences-spends-time-family-during-holidays-12431855",
-   "source": "people.com",
-   "category": "TV",
+   "title": "Alan Ritchson Mocks Thor’s Belly in ‘Avengers: Endgame.’ Chris Hemsworth Fought to Keep It - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/alan-ritchson-mocks-thors-belly-in-avengers-endgame-chris-hemsworth-fought-to-keep-it/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
    "section_cat": null,
-   "image": "https://people.com/thmb/mz00qxS-gl4a8h3i97iGiPaq5z4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Jill-Duggar-Dillard-and-Collin-Gosselin-123026-c245596603b849169340be55fcdcbbf8.jpg",
-   "published": "2026-12-31T01:28:04+00:00",
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/AMA01-2026-12-30T144152.736.jpg",
+   "published": "2026-12-30T21:00:21-05:00",
    "trending": false,
    "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": [],
-   "title_bn": "জিল ডুগার ডিলার্ড 'সাধারণ অভিজ্ঞতা' নিয়ে কলিন গসেলিনের সাথে বন্ধন করেছেন কারণ তিনি ছুটির সময় তার পরিবারের সাথে সময় কাটান"
+   "title_bn": "অ্যালেন রিচসন ‘অ্যাভেঞ্জার্স: এন্ডগেম’-এ Thor’s Belly উপহাস করেছেন"
+  },
+  {
+   "title": "‘Real Housewives of Orange County’ star Vicki Gunvalson announces engagement to Michael Smith",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/real-housewives-of-orange-county-star-vicki-gunvalson-announces-engagement-to-michael-smith/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153356061.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-31T02:00:13+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "'অরেঞ্জ কাউন্টির রিয়েল হাউসওয়াইভস' তারকা ভিকি গানভালসন মাইকেল স্মিথের সাথে বাগদানের ঘোষণা দিয়েছেন"
+  },
+  {
+   "title": "Donna Mills, 86, Defends Her Makeup 40 Years After an L.A. Times Critic Said She Looked Best Without It - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/donna-mills-86-defends-her-makeup-40-years-after-an-l-a-times-critic-said-she-looked-best-without-it/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/AMA01-2026-12-30T143843.199.jpg",
+   "published": "2026-12-30T20:45:56-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ডোনা মিলস, 86, 40 বছর পর একটি এলএ টাইমস সমালোচক তার মেকআপকে রক্ষা করেছেন বলেছেন যে তিনি এটি ছাড়াই সবচেয়ে ভালো লাগছিলেন - গীক্সের সম্পদ"
+  },
+  {
+   "title": "‘Southern Charm’ star Madison LeCroy’s husband placed on leave from firefighting job amid mysterious ‘investigation’",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/southern-charm-star-madison-lecroys-husband-placed-on-leave-from-firefighting-job-amid-mysterious-investigation/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153350683.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-31T01:31:31+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "'সাউদার্ন চার্ম' তারকা ম্যাডিসন লেক্রোয়ের স্বামী রহস্যময় 'তদন্তের' মধ্যে অগ্নিনির্বাপক চাকরি থেকে ছুটিতে রাখা হয়েছে"
+  },
+  {
+   "title": "Parade Says Mary Tyler Moore’s Famous Hat Is Still Missing. Fans Could See It for $15 in September - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/parade-says-mary-tyler-moores-famous-hat-is-still-missing-fans-could-see-it-for-15-in-september/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/AMA01-2026-12-30T140955.485.jpg",
+   "published": "2026-12-30T20:30:34-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "প্যারেড বলছে মেরি টাইলার মুরের বিখ্যাত টুপি এখনও অনুপস্থিত। ভক্তরা সেপ্টেম্বর মাসে এটি $15-এ দেখতে পারে - Wealth of Geeks"
   },
   {
    "title": "Chef Eric Ripert Calls Gordon Ramsay’s TV Persona ‘Shameful,’ Says Cooking Shows Promote Kitchen Abuse",
@@ -357,18 +480,21 @@
    "title_bn": "ইয়েলোস্টোন থেকে গভর্নর পেরি কেন এত পরিচিত দেখাচ্ছে"
   },
   {
-   "title": "Neymar Welcomes His Fifth Child and Places Baby Mariah in Her 3-Year-Old Sister’s Arms",
-   "url": "https://www.yahoo.com/entertainment/articles/neymar-welcomes-fifth-child-places-003047236.html",
-   "source": "yahoo.com",
+   "title": "Neymar Welcomes His Fifth Child and Places Baby Mariah in Her 3-Year-Old Sister’s Arms - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/neymar-welcomes-his-fifth-child-and-places-baby-mariah-in-her-3-year-old-sisters-arms/",
+   "source": "wealthofgeeks.com",
    "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/f392e0e94e0ea4843f9c15b675837b9ed59c9d5d1e5311bc6c373c0cdcdceac8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F1849e31604da24857f8c111c9ae0102e.jpg",
-   "published": "2026-12-31T00:30:47+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/MAJA-2026-12-30T220538.277.jpg",
+   "published": "2026-12-30T19:30:47-05:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
-   "title_bn": "নেইমার তার পঞ্চম সন্তানকে স্বাগত জানাচ্ছেন এবং শিশু মারিয়াকে তার 3-বছর বয়সী বোনের কোলে রেখেছেন"
+   "title_bn": "নেইমার তার পঞ্চম সন্তানকে স্বাগত জানিয়েছেন এবং শিশু মারিয়াকে তার 3-বছর বয়সী বোনের বাহুতে রেখেছেন - গীক্সের সম্পদ"
   },
   {
    "title": "By Stepping Away from Pixar, Director Daniel Chong Was Able to Return with a Fresh Perspective for ‘Hoppers’",
@@ -399,6 +525,21 @@
    "title_bn": "বছরের পর বছর ধরে ৭৫:৬ ব্লকবাস্টার কনসার্টে ‘টুডে’"
   },
   {
+   "title": "SZA Releases ‘Low’ Music Video With Travis Scott 1,407 Days After ‘Coming Soon’ Teaser - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/sza-releases-low-music-video-with-travis-scott-1407-days-after-coming-soon-teaser/",
+   "source": "wealthofgeeks.com",
+   "category": "Music",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/NMVI-2026-12-30T221404.247.jpg",
+   "published": "2026-12-30T19:00:22-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "SZA ট্র্যাভিস স্কটের সাথে 'লো' মিউজিক ভিডিও প্রকাশ করেছে 1,407 দিন পর 'শীঘ্রই আসছে' টিজার - ওয়েলথ অফ গীক্স"
+  },
+  {
    "title": "Reality TV Icon Reveals Horror of Reliving Her Lowest Moment",
    "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/reality-tv-icon-reveals-horror-000000741.html",
    "source": "yahoo.com",
@@ -411,6 +552,23 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "রিয়েলিটি টিভি আইকন তার সর্বনিম্ন মুহূর্তকে পুনরুজ্জীবিত করার ভয়াবহতা প্রকাশ করে"
+  },
+  {
+   "title": "Bruce Willis’ wife Emma shares rare photo with actor as she marks milestone anniversary amid his dementia battle",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/bruce-willis-wife-emma-shares-rare-photo-with-actor-as-she-marks-milestone-anniversary-amid-his-dementia-battle/",
+   "source": "pagesix.com",
+   "category": "Movies",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153339664.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T23:10:25+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness"
+   ],
+   "title_bn": "ব্রুস উইলিসের স্ত্রী এমা অভিনেতার সাথে বিরল ছবি শেয়ার করেছেন কারণ তিনি তার ডিমেনশিয়া যুদ্ধের মধ্যে মাইলফলক বার্ষিকী চিহ্নিত করেছেন"
   },
   {
    "title": "Marvel Pays Tribute to Scarlett Johansson Following “Avengers: Doomsday” Reference, Years After Disney Lawsuit",
@@ -431,6 +589,21 @@
    "title_bn": "মার্ভেল \"অ্যাভেঞ্জার্স: ডুমসডে\" রেফারেন্স অনুসরণ করে স্কারলেট জোহানসনকে শ্রদ্ধা জানায়, ডিজনি মামলার বছর পরে"
   },
   {
+   "title": "Kylie Jenner Goes Full ’80s in Silver Chainmail for Timothée Chalamet’s 31st Birthday - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/kylie-jenner-goes-full-80s-in-silver-chainmail-for-timothee-chalamets-31st-birthday/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/07/Nenaslovljeni-dizajn-50.jpg",
+   "published": "2026-12-30T17:45:37-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "কাইলি জেনার টিমোথি চ্যালামেটের 31তম জন্মদিনের জন্য সিলভার চেইনমেলে 80 এর দশকে পূর্ণ হয়েছে - গীক্সের সম্পদ"
+  },
+  {
    "title": "All 5 'Twilight' Movies Are Leaving Netflix: Here's Where to Stream Them in 2027",
    "url": "https://www.justjared.com/2026/12/30/twilight-movies-leaving-netflix-where-to-stream-2027/",
    "source": "justjared.com",
@@ -446,6 +619,38 @@
     "Big move"
    ],
    "title_bn": "সমস্ত 5টি 'টোয়াইলাইট' সিনেমা নেটফ্লিক্স ছেড়ে যাচ্ছে: 2027 সালে সেগুলি কোথায় স্ট্রিম করা হবে তা এখানে"
+  },
+  {
+   "title": "Axed ‘GMA’ anchor claims she was ‘humiliated and punished’ for bringing baby to work",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/axed-gma-anchor-claims-she-was-humiliated-and-punished-for-bringing-baby-to-work/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153336222.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T22:22:33+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "অ্যাক্সড 'জিএমএ' অ্যাঙ্কর দাবি করেছেন যে তিনি শিশুকে কাজে আনার জন্য 'অপমানিত এবং শাস্তি' পেয়েছেন"
+  },
+  {
+   "title": "William & Kate Send Harry & Meghan 1 Last Clear Message Before the New Year After Report Harry ‘Killed Off’ Any Chance of Reconciliation",
+   "url": "https://stylecaster.com/entertainment/celebrity-news/1234978207/william-kate-harry-meghan-message/",
+   "source": "stylecaster.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/12/william-kate-harry-meghan-message.jpg?w=650",
+   "published": "2026-12-30T22:18:01+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ],
+   "title_bn": "উইলিয়াম এবং কেট হ্যারি এবং মেগানকে 1 শেষ পরিষ্কার বার্তা পাঠান নতুন বছরের আগে রিপোর্ট করার পরে হ্যারিকে 'হত্যা করা হয়েছে' পুনর্মিলনের কোনও সম্ভাবনা"
   },
   {
    "title": "Kylie Jenner Steps Out in Latex Minidress and Matching Gloves for Aspen Date Night with Timothée Chalamet",
@@ -530,6 +735,71 @@
    "title_bn": "নিকো টরটোরেলা তার এবং স্ত্রী বেথানি সি মেয়ার্সের বেবি বয় এর প্রথম ছবি শেয়ার করেছেন: 'দিস ইজ লাইফ'"
   },
   {
+   "title": "Shanna Moakler Says She Wasn’t Invited to Daughter Alabama Barker’s 21st Birthday Dinner - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/shanna-moakler-says-she-wasnt-invited-to-daughter-alabama-barkers-21st-birthday-dinner/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/MKM1-34.jpg",
+   "published": "2026-12-30T16:45:38-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "শানা মোকলার বলেছেন যে তাকে কন্যা আলাবামা বার্কারের 21 তম জন্মদিনের নৈশভোজে আমন্ত্রণ জানানো হয়নি - গীকদের সম্পদ"
+  },
+  {
+   "title": "Jill Duggar and Collin Gosselin Meet for the 1st Time, Bond Over Their Reality TV Childhoods",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jill-duggar-collin-gosselin-meet-213913858.html",
+   "source": "profiles.yahoo.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/9d7550f523a631a6cc3d3e7ee985c28417044556fc59c1b2ad9946965a309426/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F0dcfd216bacec1705408e32fd85c6bca.jpg",
+   "published": "2026-12-30T21:39:13+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "জিল ডুগার এবং কলিন গোসেলিন তাদের রিয়েলিটি টিভি শৈশব সম্পর্কে প্রথমবারের মতো দেখা করেছেন"
+  },
+  {
+   "title": "Minnesota Wild WAGs Seemingly Confirm That Quinn Hughes and Kaia Gerber Are Dating",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/minnesota-wild-wags-seemingly-confirm-213849779.html",
+   "source": "profiles.yahoo.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/09dbcfa5b597ab3c99b54469717c265dba0ac65da166a5c99f824130b80e6b79/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fus_magazine_896%2F0773c691b1b7fa01e0affb0438ef75a7.jpg",
+   "published": "2026-12-30T21:38:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "মিনেসোটা ওয়াইল্ড WAGs আপাতদৃষ্টিতে নিশ্চিত করে যে কুইন হিউজ এবং কাইয়া গারবার ডেটিং করছেন"
+  },
+  {
+   "title": "Poison frontman Bret Michaels, 63, shares rare health update after canceling shows amid emergency surgery",
+   "url": "https://pagesix.com/2026/12/30/entertainment/poisons-bret-michaels-shares-health-update-after-canceling-shows/",
+   "source": "pagesix.com",
+   "category": "Music",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153335310-1.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T21:27:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Illness",
+    "Sudden"
+   ],
+   "title_bn": "পয়জন ফ্রন্টম্যান ব্রেট মাইকেলস, ​​63, জরুরী অস্ত্রোপচারের মধ্যে শো বাতিল করার পরে বিরল স্বাস্থ্য আপডেট শেয়ার করেছেন"
+  },
+  {
    "title": "Mike Sabath Details Working with RAYE and How Getting ‘Vulnerable’ Together Led to His First 5 Grammy Nods (Exclusive)",
    "url": "https://people.com/mike-sabath-working-with-raye-five-grammy-nominations-exclusive-12431543",
    "source": "people.com",
@@ -567,10 +837,12 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Clint-Eastwood-Death-Certificate-Reveals-Beloved-Stars-Cremation-and-Final-Resting-Place-GettyImages-2310590219.jpg",
    "published": "2026-12-30T21:23:17+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death"
    ],
@@ -584,10 +856,12 @@
    "section_cat": "TV",
    "image": "https://www.justjared.com/wp-content/uploads/2026/12/wife-swap-season-2.jpg",
    "published": "2026-12-30T21:20:56+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "pagesix.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "'স্ত্রী অদলবদল: দ্য রিয়েল হাউসওয়াইভস সংস্করণ' সিজন 2 কাস্ট এবং পর্ব প্রকাশের সময়সূচী প্রকাশ করা হয়েছে"
   },
@@ -623,6 +897,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "সিজন 14 প্রিমিয়ারের আগে 'হয়েন কল দ্য হার্ট' কাস্টের প্রেমের ভিতরে"
+  },
+  {
+   "title": "’90s icon Tiffani Thiessen finally addresses racy video that ‘broke the internet’",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/90s-icon-tiffani-thiessen-finally-addresses-racy-video-that-broke-the-internet/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153333333.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T21:18:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "90 এর দশকের আইকন টিফানি থিয়েসেন অবশেষে 'ইন্টারনেট ভেঙ্গেছে' এমন রেসি ভিডিও সম্বোধন করেছে"
   },
   {
    "title": "Lisa Rinna's Daughter Amelia Gray Hamlin Engaged to Nicolai Marciano",
@@ -846,6 +1135,21 @@
    "title_bn": "\"টেড\" স্টার কাইল মুনি সেথ ম্যাকফারলেনের সাথে কাজ করার থেকে শেখা সবচেয়ে বড় পাঠটি শেয়ার করেছেন (এক্সক্লুসিভ)"
   },
   {
+   "title": "Christie Brinkley reveals truth about failed love life as she mocks herself for multiple marriages",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/christie-brinkley-reveals-truth-about-failed-love-life-as-she-mocks-herself-for-multiple-marriages/",
+   "source": "pagesix.com",
+   "category": "Streaming",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153331094.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T20:22:05+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ক্রিস্টি ব্রিঙ্কলি ব্যর্থ প্রেমের জীবন সম্পর্কে সত্য প্রকাশ করেছেন কারণ তিনি একাধিক বিবাহের জন্য নিজেকে উপহাস করেছেন"
+  },
+  {
    "title": "EXO's Baekhyun, Chen & Xiumin Are Leaving the Group: What Happens Next",
    "url": "https://www.justjared.com/2026/12/30/exo-baekhyun-chen-xiumin-leaving-group-2027/",
    "source": "justjared.com",
@@ -878,6 +1182,21 @@
    "title_bn": "র্যাচেল ম্যাডো বলেছেন যে তিনি সিবিএস নিউজের 'মতাদর্শগত উৎখাতের চেষ্টা' করার পরে 'একই উপায়ে' \"60 মিনিট\" বিশ্বাস করেন না"
   },
   {
+   "title": "Meghan Markle’s As Ever Has a D+ From the Better Business Bureau. Its Website Gives Two Answers to the Same Shipping Question - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/meghan-markles-as-ever-has-a-d-from-the-better-business-bureau-its-website-gives-two-answers-to-the-same-shipping-question/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/09/Untitled-design-2026-09-01T144820.450.jpg",
+   "published": "2026-12-30T15:13:04-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "বেটার বিজনেস ব্যুরো থেকে মেঘান মার্কেলের বরাবরের মতো ডি+ আছে। এর ওয়েবসাইট একই শিপিং প্রশ্নের দুটি উত্তর দেয় - Geeks এর সম্পদ"
+  },
+  {
    "title": "Hallmark’s 2027 Movie and TV Lineup: New Lacey Chabert Film, 'WCTH' and More",
    "url": "https://www.usmagazine.com/entertainment/news/hallmarks-2027-movie-and-tv-lineup-a-complete-guide/",
    "source": "usmagazine.com",
@@ -908,6 +1227,23 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "কাউবয়স জর্জ পিকেন্স রিপোর্টে পিছিয়েছে যে অভিযোগে তাকে টিম হোটেলে মহিলাদের লুকিয়ে রাখার জন্য বেঞ্চ করা হয়েছিল"
+  },
+  {
+   "title": "Amy Robach's Response to Her Ex-Husband's Marriage to TJ Holmes' Ex-Wife Reportedly Revealed—'Marilee Needs to Know Her Place'",
+   "url": "https://stylecaster.com/entertainment/celebrity-news/1234978153/amy-robach-andrew-shue-marilee-fiebig-engagement/",
+   "source": "stylecaster.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/10/andrew-shue-marilee-fiebig-engaged-.jpg?w=650",
+   "published": "2026-12-30T19:59:55+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "টিজে হোমসের প্রাক্তন স্ত্রীর সাথে তার প্রাক্তন স্বামীর বিবাহের বিষয়ে অ্যামি রোবাচের প্রতিক্রিয়া জানা গেছে- 'মেরিলির তার জায়গা জানতে হবে'"
   },
   {
    "title": "Surprising New Details Emerge From the Day Coach Travis Turner Went Missing",
@@ -976,7 +1312,7 @@
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "yahoo.com"
+    "wealthofgeeks.com"
    ],
    "trend_score": 2000,
    "mw": [],
@@ -990,12 +1326,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2025/06/When-Calls-the-Heart-Stars-Erin-Krakow-and-Ben-Rosenbaum-s-Relationship-Timeline-Costars-to-Marriage-2014-When-Calls-the-Heart.jpg",
    "published": "2026-12-30T19:28:59+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [],
    "title_bn": "যখন হার্টের ইরিন ক্রাকো এবং স্বামী বেন রোজেনবামের সম্পর্ককে কল করে"
   },
@@ -1062,6 +1396,23 @@
    "title_bn": "দ্য গো-গো তাদের প্রথম মিউজিক ভিডিও সাফল্যে আশ্চর্যজনক ভূমিকার স্টিং শেয়ার করেছে"
   },
   {
+   "title": "Exclusive | Kevin James and Leah Remini’s surprising off-camera interactions with extras revealed after writer’s ‘nightmare’ experience",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/kevin-james-and-leah-reminis-surprising-off-camera-interactions-with-extras-revealed-after-writers-nightmare-experience/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153328804.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T19:24:04+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "এক্সক্লুসিভ | লেখকের 'দুঃস্বপ্ন' অভিজ্ঞতার পরে প্রকাশ করা অতিরিক্তের সাথে কেভিন জেমস এবং লেহ রেমিনির আশ্চর্যজনক অফ-ক্যামেরা মিথস্ক্রিয়া"
+  },
+  {
    "title": "Dad Killed by 21-Year-Old on Christmas After He Went to Give Relative a Ride",
    "url": "https://www.usmagazine.com/crime-news/news/california-father-shot-and-killed-on-christmas-man-charged/",
    "source": "usmagazine.com",
@@ -1126,23 +1477,6 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "হিলারি ডাফ তার 6 জনের পরিবারের আরাধ্য ছবি শেয়ার করেছেন যখন তারা একটি তুষারময় ছুটির ছুটি উপভোগ করছে"
-  },
-  {
-   "title": "Blues Brothers’ Inspiration and Canadian Blues Legend Donnie Walsh Dies at 79 as Dan Aykroyd Pays Tribute",
-   "url": "https://people.com/blues-brothers-inspiration-donnie-walsh-dead-age-79-dan-aykroyd-tribute-12430719",
-   "source": "people.com",
-   "category": "Movies",
-   "section_cat": null,
-   "image": "https://people.com/thmb/uJECmFuZDV0PgY_XL4H-svBjqIs=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/blues-brothers-donnie-walsh-6f9a2ffe5e114f56b0c19e031e3c1fe7.jpg",
-   "published": "2026-12-30T19:15:04+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Death"
-   ],
-   "title_bn": "ব্লুজ ব্রাদার্সের অনুপ্রেরণা এবং কানাডিয়ান ব্লুজ কিংবদন্তি ডনি ওয়ালশ 79 বছর বয়সে মারা যান যখন ড্যান আইক্রয়েড শ্রদ্ধা নিবেদন করেন"
   },
   {
    "title": "Amanda Seyfried Reveals the Secret Behind Her Chapped Lips as Elizabeth Holmes in “You Can See Everything”",
@@ -1252,16 +1586,19 @@
    "title_bn": "শ্যাকিল ও'নিল কন্যা মি'আরাহ কোর্টসাইডে উল্লাস করছেন কারণ তিনি ক্যারিয়ার-উচ্চ 27 পয়েন্ট তুলেছেন"
   },
   {
-   "title": "Younger Royal’s Parents Reportedly Apologize to Kate After the Princess Allegedly Put Her ‘Back in Her Place’ on Christmas—’She Wasn’t Being Unkind’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/younger-royal-parents-reportedly-apologize-190238885.html",
-   "source": "yahoo.com",
+   "title": "Younger Royal's Parents Reportedly Apologize to Kate After the Princess Allegedly Put Her 'Back in Her Place' on Christmas—'She Wasn't Being Unkind'",
+   "url": "https://stylecaster.com/entertainment/celebrity-news/1234978111/peter-philips-harriet-sperling-kate-christmas/",
+   "source": "stylecaster.com",
    "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/838a8091e28b0df2052beefc240cfb8e9ba625d861cfaca706709731d264eec8/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstylecaster_935%2Fddf4ce6f964b9ca9b78a7fb53eed9f5a.jpg",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/11/kate-middleton-remembrance.jpg?w=650",
    "published": "2026-12-30T19:02:38+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "ছোট রয়্যালের বাবা-মা কথিতভাবে ক্রিসমাসে রাজকুমারী তাকে 'তার জায়গায় ফিরে' রাখার পরে কথিতভাবে কেটের কাছে ক্ষমা চেয়েছিলেন - 'তিনি নির্দয় ছিলেন না'"
   },
@@ -1308,20 +1645,23 @@
    "title_bn": "2027 সালের জানুয়ারিতে হুলুতে সবকিছু নতুন"
   },
   {
-   "title": "The Real Reason Kate Didn’t Wear Her Engagement Ring on Christmas Finally Revealed",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/real-reason-kate-didn-t-185557592.html",
-   "source": "yahoo.com",
+   "title": "The Real Reason Kate Didn't Wear Her Engagement Ring on Christmas Finally Revealed",
+   "url": "https://stylecaster.com/entertainment/celebrity-news/1234978094/why-kate-not-wear-engagement-ring-christmas/",
+   "source": "stylecaster.com",
    "category": "Celebrity",
-   "image": "https://s.yimg.com/lo/mysterio/api/e8ce894a80befc9601c2a1b0c944be5cf69b48c44abc0a12ae9f7e99839da088/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fstylecaster_935%2F132ccbfecf40149154e3d0795bce8c62.jpg",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/12/george-kate-christmas_760f65.jpg?w=650",
    "published": "2026-12-30T18:55:57+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ],
-   "title_bn": "ক্রিসমাসে কেট তার বাগদানের আংটি পরেননি আসল কারণটি অবশেষে প্রকাশিত হয়েছে"
+   "title_bn": "আসল কারণ কেট ক্রিসমাসে তার বাগদানের আংটি পরেননি অবশেষে প্রকাশিত হয়েছে"
   },
   {
    "title": "‘They’re in a cult’: Joe Rogan doesn’t think California can be fixed",
@@ -1390,6 +1730,21 @@
    "title_bn": "ফুটবল তারকা, তার মা, শিশু পুত্র এবং ন্যানির মৃত্যুর পরে নৌকা চালক গ্রেপ্তার"
   },
   {
+   "title": "Metal Singer Questions James Hetfield’s ‘Moral Conscience.’ Metallica’s Foundation Gave $200,000 to Vegas Charities - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/metal-singer-questions-james-hetfields-moral-conscience-metallicas-foundation-gave-200000-to-vegas-charities/",
+   "source": "wealthofgeeks.com",
+   "category": "Music",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/AMA01-2026-12-30T140322.575.jpg",
+   "published": "2026-12-30T13:45:19-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "মেটাল গায়ক জেমস হেটফিল্ডের 'নৈতিক বিবেককে প্রশ্ন করে।' মেটালিকার ফাউন্ডেশন ভেগাস দাতব্য প্রতিষ্ঠানকে $200,000 দিয়েছে"
+  },
+  {
    "title": "Soccer Star Diógenes Vinicius Shared Intimate Look at Christmas with His Family in Final Post Before Death",
    "url": "https://people.com/soccer-star-diogenes-vinicius-shared-intimate-look-at-christmas-with-his-family-in-final-post-before-death-12430914",
    "source": "people.com",
@@ -1443,21 +1798,19 @@
    "title_bn": "লেব্রন জেমস স্ত্রী সাভানার সাথে বিবাহবিচ্ছেদের গুজবের ভোঁতা প্রতিক্রিয়া শেয়ার করেছেন"
   },
   {
-   "title": "Alan Ritchson Posts AI Images Seemingly Pitching Himself as Marvel’s New Thor, Jokes Chris Hemsworth ‘Took It All for Granted’",
-   "url": "https://people.com/alan-ritchson-pitches-himself-as-thor-posts-chris-hemsworth-12432154",
-   "source": "people.com",
+   "title": "William Shatner Apologizes for Calling Gordon Ramsay English, Then Jokes About the Dish Behind the Chef’s 5-0 Loss - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/william-shatner-apologizes-for-calling-gordon-ramsay-english-then-jokes-about-the-dish-behind-the-chefs-5-0-loss/",
+   "source": "wealthofgeeks.com",
    "category": "Celebrity",
-   "section_cat": "Celebrity",
-   "image": "http://www.bing.com/th?id=ONUT.JC02CD2_t5-okdQjE8561g&pid=News",
-   "published": "2026-12-30T18:30:00+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/AMA01-2026-12-30T135030.256.jpg",
+   "published": "2026-12-30T13:30:47-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [],
-   "title_bn": "অ্যালান রিচসন এআই ইমেজগুলি পোস্ট করেছেন আপাতদৃষ্টিতে নিজেকে মার্ভেলের নতুন থর হিসাবে পিচ করছেন, জোকস ক্রিস হেমসওয়ার্থ 'এটি সমস্ত কিছু গ্রহণ করেছেন'"
+   "title_bn": "উইলিয়াম শ্যাটনার গর্ডন রামসেকে ইংরেজি বলার জন্য ক্ষমাপ্রার্থী, তারপর শেফের 5-0 হারের পিছনে থালা সম্পর্কে রসিকতা করেছেন - গীকদের সম্পদ"
   },
   {
    "title": "Ron Howard Documents a ‘Close Encounter’ with a Predator During His New England Walkabout, Hints About Location Scouting",
@@ -1524,6 +1877,21 @@
     "Wedding"
    ],
    "title_bn": "জুলিয়া মাইকেলস কয়েক মাস জল্পনা-কল্পনার পর ট্যাটু আর্টিস্ট ম্যাট রুলকে বিয়ে নিশ্চিত করেছেন"
+  },
+  {
+   "title": "Actress Amy Hill exposes ‘horrible, nightmare’ experience filming ’90s sitcom, says producer joked about sleeping with her",
+   "url": "https://pagesix.com/2026/12/30/entertainment/actress-amy-hill-exposes-horrible-nightmare-experience-filming-90s-sitcom/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/amy-3.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T18:18:10+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "অভিনেত্রী অ্যামি হিল 'ভয়ংকর, দুঃস্বপ্নের' অভিজ্ঞতার কথা প্রকাশ করেছেন 90 এর দশকের সিটকম চিত্রগ্রহণের অভিজ্ঞতা, বলেছেন প্রযোজক তার সাথে ঘুমানোর বিষয়ে রসিকতা করেছেন"
   },
   {
    "title": "Man Charged With Murder 7 Years After Mom's Disappearance Was on 'Dateline'",
@@ -1636,12 +2004,13 @@
    "image": "http://www.bing.com/th?id=ONUT.JUaZpP51F9TyAJlL5xTFQw&pid=News",
    "published": "2026-12-30T17:49:00+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 4 sites",
    "also": [
     "ew.com",
+    "pagesix.com",
     "yahoo.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": [],
    "title_bn": "উডি অ্যালেন দাবি অস্বীকার করেছেন যে তার স্ত্রী সূন-ই প্রেভিন তার মেয়ে"
   },
@@ -1685,14 +2054,34 @@
    "section_cat": null,
    "image": "https://jang.com.pk/assets/uploads/english_news/2026-12-30/78485_104451_eng.jpg",
    "published": "2026-12-30T22:40:07+05:00",
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "pagesix.com",
+    "wealthofgeeks.com"
+   ],
+   "trend_score": 3000,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "অ্যাঞ্জেলিকা রস 'হ্যারি পটার' অনুরাগীদের লক্ষ্য রাখে কারণ সিরিজটি নতুন উচ্চতায় পৌঁছেছে"
+  },
+  {
+   "title": "Eric Dane’s widow Rebecca Gayheart marks teen daughter’s first birthday since actor’s death with touching tribute",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/eric-danes-widow-rebecca-gayheart-marks-teen-daughters-first-birthday-since-actors-death/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153324818.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T17:34:38+00:00",
    "trending": false,
    "trend_term": null,
    "also": [],
    "trend_score": 0,
    "mw": [
-    "Wedding"
+    "Death"
    ],
-   "title_bn": "অ্যাঞ্জেলিকা রস 'হ্যারি পটার' অনুরাগীদের লক্ষ্য রাখে কারণ সিরিজটি নতুন উচ্চতায় পৌঁছেছে"
+   "title_bn": "এরিক ডেনের বিধবা রেবেকা গেহার্ট অভিনেতার মৃত্যুর পর কিশোর কন্যার প্রথম জন্মদিনটিকে স্পর্শকাতর শ্রদ্ধার সাথে চিহ্নিত করেছেন"
   },
   {
    "title": "Lindsay Clancy Jurors Won't Be Sequestered During Retrial, Judge Rules",
@@ -1805,26 +2194,6 @@
    "title_bn": "প্রাক্তন 'ব্লু পিটার' তারকা ক্যাটি হিল প্রকাশ করেছেন কী তাকে তার বিচ্ছেদ ঘোষণা করতে বাধা দিয়েছে"
   },
   {
-   "title": "Bam Margera’s Wife Shares Update as ‘Jackass’ Alum Enters Rehab After DUI",
-   "url": "https://www.usmagazine.com/celebrity-news/news/bam-margera-enters-rehab-after-dui-arrest-wife-dannii-says/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Bam-and-Dannii-Marie-Margera-Rehab-Update-After-DUI.jpg?crop=0px%2C0px%2C1600px%2C905px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-30T17:10:51+00:00",
-   "trending": true,
-   "trend_term": "covered by 3 sites",
-   "also": [
-    "justjared.com",
-    "yahoo.com"
-   ],
-   "trend_score": 3000,
-   "mw": [
-    "Illness",
-    "Sudden"
-   ],
-   "title_bn": "বাম মার্গেরার স্ত্রী আপডেট শেয়ার করেছেন 'জ্যাকাস' অ্যালুম DUI-এর পরে পুনর্বাসনে প্রবেশ করেছে"
-  },
-  {
    "title": "“Days of Our Lives” Star Conner Floyd Files for Divorce 8 Months After Wedding as Estranged Wife Alleges Cheating",
    "url": "https://people.com/days-of-our-lives-star-conner-floyd-files-divorce-12428755",
    "source": "people.com",
@@ -1841,22 +2210,6 @@
     "Wedding"
    ],
    "title_bn": "\"আমাদের জীবনের দিনগুলি\" তারকা কনার ফ্লয়েড বিবাহবিচ্ছেদের 8 মাস পরে বিবাহবিচ্ছেদের জন্য ফাইল করেছেন কারণ বিচ্ছিন্ন স্ত্রী প্রতারণার অভিযোগ করেছেন"
-  },
-  {
-   "title": "Denise Richards Shares Why Dating Apps 'Scare' Her Amid Aaron Phypers Divorce",
-   "url": "https://www.usmagazine.com/celebrity-news/news/denise-richards-shares-why-dating-apps-scare-her-amid-divorce/",
-   "source": "usmagazine.com",
-   "category": "Celebrity",
-   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2305196926-denise-richards.jpg?crop=0px%2C125px%2C1355px%2C765px&resize=1000%2C563&quality=86&strip=all",
-   "published": "2026-12-30T17:00:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [
-    "Split"
-   ],
-   "title_bn": "ডেনিস রিচার্ডস শেয়ার করেছেন কেন ডেটিং অ্যাপস তাকে 'ভয় দেয়' অ্যারন ফিপারের বিবাহবিচ্ছেদের মধ্যে"
   },
   {
    "title": "Christie Brinkley Jokes About Her ‘Problem’ While Dating: ‘15 Minutes Later, I Marry Them’",
@@ -1960,10 +2313,12 @@
    "section_cat": null,
    "image": "https://people.com/thmb/Sy_Ov49m_3j4XKZBQTXfGwXnOU4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/craig-melvin-al-roker-phone-call-TODAY-123026-a390fa70696149e2850dfb5a02beed80.jpg",
    "published": "2026-12-30T16:33:55+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "pagesix.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "\"টুডে\" শো চলাকালীন ক্রেগ মেলভিনের ফোন বেজে ওঠে এবং মজার লাইভ টিভি দুর্ঘটনায় আল রোকারকে বাধা দেয়"
   },
@@ -2035,10 +2390,12 @@
    "section_cat": null,
    "image": "https://people.com/thmb/bcf3OxQ_eq51XxyA8YW-ed66px4=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/livvy-dunne-engagement-ring-123026-79151bd174344e218ffd08ccbddbaf12.jpg",
    "published": "2026-12-30T16:24:03+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "pagesix.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ],
@@ -2079,10 +2436,12 @@
    "category": "Celebrity",
    "image": "https://s.yimg.com/lo/mysterio/api/d96aa7ad33fe4a35b3d7d7c2f0b7ed20eada912ad58a5716755448fb18393be2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2Fb239edcd5cc3ca4c19013ef32fe6d8cf.jpg",
    "published": "2026-12-30T16:20:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "pagesix.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Illness"
    ],
@@ -2135,6 +2494,26 @@
     "Wedding"
    ],
    "title_bn": "রবার্ট ওয়াগনার, 96, তাদের 69 তম বিবাহ বার্ষিকীতে নাটালি উডকে আন্তরিক বার্তা শেয়ার করেছেন: 'প্রেমের চেয়েও বেশি'"
+  },
+  {
+   "title": "Denise Richards reveals horrifying moment that finally made her leave ‘abusive’ Aaron Phypers marriage",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/denise-richards-reveals-horrifying-moment-that-made-her-leave-aaron-phypers-marriage/",
+   "source": "pagesix.com",
+   "category": "Movies",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/richards-91.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T16:13:38+00:00",
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "usmagazine.com",
+    "wealthofgeeks.com"
+   ],
+   "trend_score": 3000,
+   "mw": [
+    "Wedding"
+   ],
+   "title_bn": "ডেনিস রিচার্ডস ভয়ঙ্কর মুহূর্ত প্রকাশ করেছেন যা অবশেষে তাকে 'অপমানজনক' অ্যারন ফিপার্স বিয়ে ছেড়ে দিয়েছে"
   },
   {
    "title": "Pixie Lott and Oliver Cheshire christen son Arthur",
@@ -2198,6 +2577,28 @@
    "title_bn": "রিটা ওরা, মারিয়া কেরি, লিসা রিনা এবং আরও অনেক কিছু!"
   },
   {
+   "title": "Bam Margera returns to rehab just days after latest DUI arrest",
+   "url": "https://pagesix.com/2026/12/30/celebrity-news/bam-margera-returns-to-rehab-just-days-after-latest-dui-arrest/",
+   "source": "pagesix.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/Untitled-2-copy-2026-12-30T104659.564.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T15:49:54+00:00",
+   "trending": true,
+   "trend_term": "covered by 4 sites",
+   "also": [
+    "justjared.com",
+    "usmagazine.com",
+    "yahoo.com"
+   ],
+   "trend_score": 4000,
+   "mw": [
+    "Illness",
+    "Sudden"
+   ],
+   "title_bn": "Bam Margera সর্বশেষ DUI গ্রেপ্তারের মাত্র কয়েক দিন পরে পুনর্বাসনে ফিরে আসে"
+  },
+  {
    "title": "Golden Globes Host Nikki Glaser Opens Up About Her ‘Risky’ Job and Joking About Taylor Swift and Tom Cruise (Exclusive)",
    "url": "https://people.com/golden-globes-host-nikki-glaser-on-her-risky-job-and-joking-about-beloved-taylor-swift-and-tom-cruise-exclusive-12427884",
    "source": "people.com",
@@ -2205,10 +2606,12 @@
    "section_cat": null,
    "image": "https://people.com/thmb/Z6-VKsenUiSD-lBY8fsnInQ8v1E=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/nikki-glaser-122926-b3d26e7769b64b51bc36ca9c998f2fe8.jpg",
    "published": "2026-12-30T15:40:13+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "গোল্ডেন গ্লোব হোস্ট নিকি গ্লেসার তার 'ঝুঁকিপূর্ণ' চাকরি সম্পর্কে এবং টেলর সুইফট এবং টম ক্রুজ (এক্সক্লুসিভ) সম্পর্কে রসিকতা সম্পর্কে খোলেন।"
   },
@@ -2334,6 +2737,21 @@
    "title_bn": "11টি সিনেমার গান, শূন্য অস্কার নডস। কেন টেলর সুইফটের ভাগ্য বদলে যেতে পারে।"
   },
   {
+   "title": "Quince End-of-Year Coupon Codes & Discounts for December 2026",
+   "url": "https://stylecaster.com/fashion/shopping-guides/1234949668/quince-coupon-codes-discounts-december-2026/",
+   "source": "stylecaster.com",
+   "category": "Fashion",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/08/quince-coupon-codes-discounts-8-2026.png?w=650",
+   "published": "2026-12-30T15:04:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "কুইন্স বছরের শেষের কুপন কোড এবং ডিসেম্বর 2026 এর জন্য ডিসকাউন্ট"
+  },
+  {
    "title": "R&B Royalty The Womack Sisters Went from ‘So Many Flops’ to 2 Grammy Nods: ‘We Wanted to Honor the Family’ Legacy (Exclusive)",
    "url": "https://people.com/womack-sisters-scored-2-grammy-nods-wanted-to-honor-family-exclusive-12427725",
    "source": "people.com",
@@ -2376,6 +2794,21 @@
     "Wedding"
    ],
    "title_bn": "লুক ব্রায়ান বলেছেন যে তিনি তার ভাগ্নীকে তার তুর্কস এবং কাইকোস ওয়েডিং এ আইলের নিচে হাঁটছিলেন"
+  },
+  {
+   "title": "Gwyneth Paltrow’s ‘Emma’ co-star slams ‘dismissive’ actress, claims she was punished for making small talk with her on set",
+   "url": "https://pagesix.com/2026/12/30/entertainment/gwyneth-paltrows-emma-co-star-slams-dismissive-actress-i-was-punished-for-small-talk/",
+   "source": "pagesix.com",
+   "category": "Movies",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153321410.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T14:55:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "গুইনেথ প্যালট্রোর 'এমা' সহ-অভিনেতা 'বরখাস্ত' অভিনেত্রীকে নিন্দা করেছেন, দাবি করেছেন যে সেটে তার সাথে ছোট কথা বলার জন্য তাকে শাস্তি দেওয়া হয়েছিল"
   },
   {
    "title": "Is your favorite TV show ending in 2027? These 23 are wrapping up.",
@@ -2460,6 +2893,25 @@
     "Split"
    ],
    "title_bn": "ববি আলথফের প্রাক্তন টাইলার হকিন্স নতুন \"মরমন স্ত্রী\" ক্লিপের প্রতিক্রিয়া জানিয়েছেন যেখানে তিনি বলেছেন যে তিনি এক বছরেরও বেশি সময় ধরে তাকে আর্থিকভাবে সমর্থন করেছিলেন"
+  },
+  {
+   "title": "‘Blues Brothers’ inspiration Donnie Walsh dead at 79",
+   "url": "https://pagesix.com/2026/12/30/entertainment/blues-brothers-inspiration-donnie-walsh-dead-at-79/",
+   "source": "pagesix.com",
+   "category": "Music",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153320359.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-30T14:05:45+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ],
+   "title_bn": "ব্লুজ ব্রাদার্সের অনুপ্রেরণা ডনি ওয়ালশ ৭৯ বছর বয়সে মারা গেছেন"
   },
   {
    "title": "Travis Kelce Reveals the ‘Awesome’ Present Taylor Swift’s Dad Got Him for Christmas",
@@ -2578,13 +3030,16 @@
    "image": "https://people.com/thmb/rgEX_CKqYWxTXMWvYCbMZcKUJn8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Travis-Kelce-Taylor-Swift-123026-9307de0354ed4c09b04b300633aa7979.jpg",
    "published": "2026-12-30T12:22:42+00:00",
    "trending": true,
-   "trend_term": "covered by 4 sites",
+   "trend_term": "covered by 7 sites",
    "also": [
     "news.meaww.com",
+    "pagesix.com",
+    "stylecaster.com",
     "usmagazine.com",
+    "wealthofgeeks.com",
     "yahoo.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 7000,
    "mw": [
     "Wedding"
    ],
@@ -2674,10 +3129,12 @@
    "category": "TV",
    "image": "https://people.com/thmb/qnVsShrOyCU6KWyifDqutwa3YIg=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Christie-Brinkley-Pebe-Sebert-and-Kesha-Margaret-Cho-122226-d986a991fc4647c1a04e47d6f2c27f2e.jpg",
    "published": "2026-12-30T11:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "stylecaster.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "\"দ্য লেটার ডেটার্স\" সিজন 2-এর স্টার-স্টাডেড কাস্টের সাথে দেখা করুন"
   },
@@ -2746,11 +3203,12 @@
    "image": "https://s.yimg.com/lo/mysterio/api/e28d5658e94f37bce204f0e7a02f9966f9939d8b7b3a7a507de5ff1d8ba2db4a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fcover_media_us_articles_275%2F4bbcff13eda20e68b4d7b16e0f7547d2.jpg_up.jpg",
    "published": "2026-12-30T11:22:50+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
-    "jang.com.pk"
+    "jang.com.pk",
+    "wealthofgeeks.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "রোন্ডা রুসি তৃতীয় সন্তানের প্রত্যাশা করছেন"
   },
@@ -2864,21 +3322,6 @@
    "title_bn": "অনিতা ব্রুকনার একটি জীবনী চাননি"
   },
   {
-   "title": "HBO's 'Harry Potter' recast Ginny Weasley after one season. Here's what we know.",
-   "url": "https://www.yahoo.com/entertainment/tv/article/hbos-harry-potter-recast-ginny-weasley-after-one-season-heres-what-we-know-103842287.html",
-   "source": "yahoo.com",
-   "category": "Streaming",
-   "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/566f45ad0eaaa0e7d381c3ed84fac38454bafb36ec28a3194057a6fe624defe0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Fgracie-cochrane-ginny-weasley-harry-potter-recast_7507.jpg",
-   "published": "2026-12-30T10:57:51+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "এইচবিও'র 'হ্যারি পটার' এক মরসুমের পরে জিনি উইজলিকে পুনঃস্থাপন করেছে। এখানে আমরা কি জানি."
-  },
-  {
    "title": "Selena Gomez to become godmother to Taylor Swift’s child amid pregnancy buzz?",
    "url": "https://jang.com.pk/en/78458-selena-gomez-to-become-godmother-to-taylor-swifts-child-amid-pregnancy-buzz-news",
    "source": "jang.com.pk",
@@ -2938,6 +3381,21 @@
    "title_bn": "'ইয়েলোস্টোন' অভিনেতা মার্লিন 'বুটস' সাউদারল্যান্ডের মৃত্যুর কারণ 80 বছর বয়সে মারা যাওয়ার পরে প্রকাশ করা হয়েছে"
   },
   {
+   "title": "Suspect Accused of Killing Oberlin Professor Dad, Stepmom Has Bizarre Outburst in Court",
+   "url": "https://people.com/suspect-shocking-outburst-hearing-killings-oberlin-professor-dad-stepmom-12430910",
+   "source": "people.com",
+   "category": "Music",
+   "section_cat": "Music",
+   "image": "http://www.bing.com/th?id=ONUT.1-zbOrdp5uYZjF6gyjXeZA&pid=News",
+   "published": "2026-12-30T10:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ওবারলিনের অধ্যাপক বাবাকে হত্যার অভিযুক্ত সন্দেহভাজন, সৎমা আদালতে উদ্ভট বিস্ফোরণ ঘটিয়েছে"
+  },
+  {
    "title": "Lil Wayne to kick off 2027 with major honor as Hollywood Walk of Fame star awaits",
    "url": "https://jang.com.pk/en/78456-lil-wayne-to-kick-off-2027-with-major-honor-as-hollywood-walk-of-fame-star-awaits-news",
    "source": "jang.com.pk",
@@ -2974,11 +3432,12 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-131585252-Clint-Eastwood-Ex-Wife-Dina-Ruiz-Breaks-Silence-on-His-Death.jpg?crop=0px%2C47px%2C1415px%2C799px&resize=1000%2C563&quality=86&strip=all",
    "published": "2026-12-30T09:06:14+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "wealthofgeeks.com",
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "Death"
    ],
@@ -3075,13 +3534,14 @@
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/Zach-Bryan-Wife-Samantha-Leonard-Is-Pregnant-With-Their-1st-Baby.jpg?crop=0px%2C139px%2C2000px%2C1131px&resize=1000%2C563&quality=40&strip=all",
    "published": "2026-12-30T08:00:35+00:00",
    "trending": true,
-   "trend_term": "covered by 4 sites",
+   "trend_term": "covered by 5 sites",
    "also": [
     "news.meaww.com",
     "people.com",
+    "wealthofgeeks.com",
     "yahoo.com"
    ],
-   "trend_score": 4000,
+   "trend_score": 5000,
    "mw": [],
    "title_bn": "জ্যাক ব্রায়ানের স্ত্রী সামান্থা লিওনার্ড তাদের 1ম বাচ্চা নিয়ে গর্ভবতী"
   },
@@ -3186,12 +3646,13 @@
    "image": "https://people.com/thmb/V2vOkOS-sOM2fahpJ0ftAazuu7s=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Traci-Bingham-baywatch-122926-01c068dc115241b79f46ba365fc01d56.jpg",
    "published": "2026-12-30T05:15:46+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 4 sites",
    "also": [
+    "pagesix.com",
     "usmagazine.com",
     "yahoo.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": [],
    "title_bn": "\"বেওয়াচ অ্যালুম\" এবং মডেল ট্র্যাসি বিংহাম 58 বছর বয়সে শুধুমাত্র ভক্তদের সাথে যোগ দিয়েছেন, 'সুস্বাদু' এবং 'সুপার স্পাইসি কন্টেন্ট' টিজ করছেন"
   },
@@ -3326,10 +3787,12 @@
    "category": "Fashion",
    "image": "https://s.yimg.com/lo/mysterio/api/e956b6ffd0c82bcbafe807f55119a588ebe2834f56cf78404fdc4056a7da789f/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F21cf0e5dfd7a8dd3f86fbf9d5c00d0db.jpg",
    "published": "2026-12-30T03:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "wealthofgeeks.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "ল রোচ শেয়ার করেছেন কেন তিনি প্রায় এক দশকে জেন্ডায়াকে চালান করেননি"
   },
@@ -3553,11 +4016,12 @@
    "image": "https://people.com/thmb/B6JS0ZB1Z5VbguSvlRlAwosRhbg=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Nelly-Ashanti-Black-and-White-Ball-122926-8b2d4970b4eb456ab5977f51cd1f0174.jpg",
    "published": "2026-12-29T23:26:27+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "wealthofgeeks.com",
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "Wedding"
    ],
@@ -3915,6 +4379,21 @@
    "title_bn": "বিচ্ছিন্ন স্বামীর বিরুদ্ধে সুরক্ষা আদেশের মেয়াদ শেষ হওয়ার পরে 4 জনের মাকে গুলি করে হত্যা"
   },
   {
+   "title": "Beatrice's True Feelings on 'Unhappy' Eugenie's UK Move Finally Revealed: 'Emotional Wounds Can Run Deep'",
+   "url": "https://stylecaster.com/entertainment/celebrity-news/1234978031/beatrice-eugenie-uk-move/",
+   "source": "stylecaster.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/12/beatrice-eugenie-uk-move.jpg?w=650",
+   "published": "2026-12-29T21:37:24+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "'অসুখী' ইউজেনির যুক্তরাজ্যের পদক্ষেপে বিট্রিসের সত্যিকারের অনুভূতি অবশেষে প্রকাশিত হয়েছে: 'আবেগজনিত ক্ষত গভীরভাবে চলতে পারে'"
+  },
+  {
    "title": "Nick Cannon's 'Raising the Cannons' Becomes Netflix's Biggest New Reality Show of 2026",
    "url": "https://www.justjared.com/2026/12/29/nick-cannon-raising-the-cannons-netflix-viewership-record-season-2/",
    "source": "justjared.com",
@@ -4187,6 +4666,21 @@
    "title_bn": "জো বারো ক্রিসমাসের জন্য তার আক্রমণাত্মক লাইনম্যান জিওডস দেওয়ার জন্য তার অস্বাভাবিক সিদ্ধান্তের ব্যাখ্যা করেছেন"
   },
   {
+   "title": "Exclusive | Inside boxing superstar Anthony Joshua’s flirty exchange with sports broadcaster Emily Austin",
+   "url": "https://pagesix.com/2026/12/29/celebrity-news/inside-boxing-superstar-anthony-joshuas-flirty-exchange-with-sports-broadcaster-emily-austin/",
+   "source": "pagesix.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2026/12/153264545.jpg?quality=75&strip=all&w=1200",
+   "published": "2026-12-29T19:27:17+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "এক্সক্লুসিভ | স্পোর্টস ব্রডকাস্টার এমিলি অস্টিনের সাথে বক্সিং সুপারস্টার অ্যান্থনি জোশুয়ার ফ্লার্টি বিনিময়"
+  },
+  {
    "title": "Charisma Carpenter ‘Hated’ This Iconic “Buffy the Vampire Slayer Line”: ‘Creepy’ and ‘So Predatory’",
    "url": "https://people.com/charisma-carpenter-hated-buffy-line-cordelia-chase-12425174",
    "source": "people.com",
@@ -4312,6 +4806,21 @@
    "title_bn": "জুলিয়ান কুইওনেসের স্ত্রী তার মৃত্যুর আগে হৃদয়বিদারক চূড়ান্ত পোস্টে তাদের পরিবারের সাথে ক্রিসমাসের প্রতিফলন করেছিলেন"
   },
   {
+   "title": "The Truth About Alleged Moment Kate 'Scolded' Younger Royal Finally Revealed",
+   "url": "https://stylecaster.com/entertainment/celebrity-news/1234977973/kate-georgina-sperling-christmas/",
+   "source": "stylecaster.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/12/Kate-middleton-christmas.jpg?w=650",
+   "published": "2026-12-29T19:03:58+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "কথিত মুহূর্ত সম্পর্কে সত্য কেট 'ধর্ষণ' তরুণ রাজকীয় অবশেষে প্রকাশ করেছে"
+  },
+  {
    "title": "“Days of Our Lives” and “Seinfeld” Actor Barry Cutler Dies at 79",
    "url": "https://people.com/barry-cutler-the-parrot-man-on-days-of-our-lives-dies-at-79-12427799",
    "source": "people.com",
@@ -4398,11 +4907,12 @@
    "image": "https://people.com/thmb/v3S8AnJ-Umuhb2I60Zk_yNIO1mI=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Conan-OBrien-Willem-Dafoe-a19081d7da1b48238c2def82c79d5eba.jpg",
    "published": "2026-12-29T18:51:14+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "wealthofgeeks.com",
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "কোনান ও'ব্রায়েন তার লাইভ শো চলাকালীন তাদের মধ্যে একটি সেলিব্রিটি দ্বন্দ্ব তৈরি করার জন্য উইলেম ড্যাফোয়ের কাছে ক্ষমা চেয়েছেন"
   },
@@ -4414,10 +4924,12 @@
    "section_cat": "TV",
    "image": "https://www.justjared.com/wp-content/uploads/2026/12/harry-potter-replacements.jpg",
    "published": "2026-12-29T18:48:10+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "'হ্যারি পটার' সিজন 2-এ ইতিমধ্যেই সিজন 1 এর পরে দুটি কাস্ট প্রতিস্থাপন করা হয়েছে"
   },
@@ -5305,12 +5817,13 @@
    "image": "https://s.yimg.com/lo/mysterio/api/dc89f5a19ea662acfabff25500cccff6694648d1d92f3916d99751dd6d6204b0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_independent_635%2Fde148f16f36433a225bf319641a30f69.jpg",
    "published": "2026-12-29T15:54:30+00:00",
    "trending": true,
-   "trend_term": "covered by 3 sites",
+   "trend_term": "covered by 4 sites",
    "also": [
+    "pagesix.com",
     "people.com",
     "usmagazine.com"
    ],
-   "trend_score": 3000,
+   "trend_score": 4000,
    "mw": [
     "Death"
    ],
@@ -5582,10 +6095,12 @@
    "section_cat": "Music",
    "image": "http://www.bing.com/th?id=ONUT.SxRHLTfNsfpKTLrBheEckQ&pid=News",
    "published": "2026-12-29T12:19:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "wealthofgeeks.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "শন 'ডিডি' কম্বস' এখন কারাগার থেকে আরও আগে মুক্তি পাবে"
   },
@@ -5941,7 +6456,7 @@
     "justjared.com",
     "yahoo.com"
    ],
-   "trend_score": 3200,
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "কখন 'স্পাইডার-ম্যান: ব্র্যান্ড নিউ ডে' নেটফ্লিক্সে আসে? ভিতরে খুঁজে বের করুন"
   },
@@ -6702,6 +7217,21 @@
    "title_bn": "'দ্য ওয়্যার' কাস্ট তাদের সিজন 4 রিইউনিয়ন ফটোশুটের জন্য পুলিশকে কল করার পরে কথা বলে: 'আমাদের উপর বিড়ম্বনা হারিয়ে যায় না'"
   },
   {
+   "title": "Bath & Body Works Coupon Codes & Discounts for December 2026",
+   "url": "https://stylecaster.com/beauty/skin-care/1234949722/bath-body-works-coupon-codes-discounts-december-2026/",
+   "source": "stylecaster.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://stylecaster.com/wp-content/uploads/2026/08/bath-and-body-works-coupon-codes-discounts-8-2026.png?w=650",
+   "published": "2026-12-28T21:50:47+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ডিসেম্বর 2026-এর জন্য বাথ এবং বডি ওয়ার্ক কুপন কোড এবং ডিসকাউন্ট"
+  },
+  {
    "title": "“Designing Women ”Cast Remember Late Costar Dixie Carter: ‘She Was Like a Teenager’",
    "url": "https://people.com/dixie-carter-death-anniversary-tributes-from-designing-women-costars-12424582",
    "source": "people.com",
@@ -6736,10 +7266,12 @@
    "category": "Celebrity",
    "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/3-ife-of-49ers-Star-Fred-Warner-Shades-Travis-Kelce-Over-Nick-Bosa-Middle-Finger-Incident.jpg",
    "published": "2026-12-28T21:23:06+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "stylecaster.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "49ers' ফ্রেড ওয়ার্নারের স্ত্রী নিক বোসা মিডল ফিঙ্গার ধরে ট্র্যাভিস কেলসকে শেড করেছেন"
   },
