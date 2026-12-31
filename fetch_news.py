@@ -95,6 +95,46 @@ MOST_WORK = [
 def most_work(text):
     return [name for name, pat in MOST_WORK if re.search(pat, text, re.I)]
 
+# ---------- Category links (e.g. https://people.com/sports/) ----------
+SECTION_CATS = {"celebrity": "Celebrity", "celebrities": "Celebrity", "celebrities-creators": "Celebrity", "movies": "Movies", "movie": "Movies", "music": "Music", "tv": "TV",
+                "television": "TV", "streaming": "Streaming", "awards": "Awards", "awards-events": "Awards",
+                "fashion": "Fashion", "style": "Fashion", "sports": "Sports", "sport": "Sports"}
+
+# how a news article address looks on each site
+SECTION_PATTERNS = {
+    "justjared.com": r"^https://(www\.)?justjared\.com/\d{4}/\d{2}/\d{2}/[^/?#]+/?$",
+    "usatoday.com": r"^https://(www\.)?usatoday\.com/story/(entertainment|life)/[^?#]*\d{6,}/?$",
+    "ew.com": r"^https://ew\.com/[a-z0-9-]+-\d{7,9}/?$",
+}
+
+def site_host(u):
+    return urlparse(u).netloc.replace("www.", "")
+
+def is_section(u):
+    """True for a category link that needs its own scan (not a home page or a built-in listing)."""
+    path, host = urlparse(u).path.strip("/"), site_host(u)
+    if not path or (host == "people.com" and path == "entertainment"):
+        return False
+    return u.rstrip("/") not in {x.rstrip("/") for x in SCRAPE.get(host, {}).get("lists", [])}
+
+def section_entries(url, known):
+    host = site_host(url)
+    cfg = SCRAPE.get(host) or FALLBACK_SCRAPE.get(host)
+    # other sites: links on the same site whose last part looks like a headline
+    pattern = SECTION_PATTERNS.get(host) or (cfg["pattern"] if cfg else None) or (r"^https?://(www\.)?" + re.escape(host)
+                                          + r"/([^?#]*/)?[^/?#]*(-[^/?#-]+){3,}[^/?#]*/?$")
+    links = [u for u in listing_links({"lists": [url], "pattern": pattern}) if norm_url(u) not in known]
+    print("  ", url, "new links:", len(links))
+    cat = next((SECTION_CATS[p] for p in reversed(urlparse(url).path.lower().split("/")) if p in SECTION_CATS), None)
+    out = []
+    for u in links:
+        info = article_info(u)
+        if info:
+            info["section"], info["cat"] = True, cat
+            out.append(info)
+        time.sleep(0.3)
+    return out
+
 def get(url):
     try:
         r = requests.get(url, headers=UA, timeout=20)
@@ -419,17 +459,29 @@ def main():
     except Exception:
         old_items = []
     old_bn = {o.get("title"): o["title_bn"] for o in old_items if o.get("title_bn")}
+    old_cats = {norm_url(o.get("url")): o["section_cat"] for o in old_items if o.get("section_cat")}
     old_images = {norm_url(o.get("url")): o["image"] for o in old_items if o.get("image")}
+    hosts = {}
     for site in sites:
         if isinstance(site, dict):
             site = site["url"]
-        host = urlparse(site).netloc.replace("www.", "")
-        if host in SCRAPE:
+        hosts.setdefault(site_host(site), []).append(site)
+    known = {norm_url(o.get("url")) for o in old_items}
+    for host, links in hosts.items():
+        main_links = [u for u in links if not is_section(u)]
+        used, entries = "category links", []
+        if main_links and host in SCRAPE:
             used, entries = scrape_entries(SCRAPE[host])
-        else:
-            used, entries = rss_entries(site, host)
+        elif main_links:
+            used, entries = rss_entries(main_links[0], host)
             if host in FALLBACK_SCRAPE and not any(x["when"] and in_window(x["when"], now) for x in entries):
                 used, entries = scrape_entries(FALLBACK_SCRAPE[host])
+        # category links go first, so their category wins over the guessed one
+        extra = []
+        for u in links:
+            if is_section(u):
+                extra += section_entries(u, known)
+        entries = extra + entries
         kept = dated = 0
         for e in entries:
             when = e["when"]
@@ -442,7 +494,11 @@ def main():
             url = e["url"]
             if not url or norm_url(url) in seen_urls or not e["title"]:
                 continue
-            if not is_entertainment(host, e["title"], e["tags"], url):
+            if e.get("section"):
+                # you chose this category yourself; only off-topic words are blocked (never for Sports)
+                if e["cat"] != "Sports" and BLOCK.search(f"{e['title']} {e['tags']}"):
+                    continue
+            elif not is_entertainment(host, e["title"], e["tags"], url):
                 continue
             seen_urls.add(norm_url(url))
             # People: if the feed has no thumbnail, reuse the saved one or read the article's og:image.
@@ -452,7 +508,8 @@ def main():
                     e["image"] = (article_info(url) or {}).get("image")
                     time.sleep(0.3)
             items.append({"title": e["title"], "url": url, "source": host,
-                          "category": classify(f"{e['title']} {e['tags']} {url}"),
+                          "category": e.get("cat") or old_cats.get(norm_url(url)) or classify(f"{e['title']} {e['tags']} {url}"),
+                          "section_cat": e.get("cat") or old_cats.get(norm_url(url)),
                           "image": e["image"], "published": when.isoformat(),
                           "trending": False, "trend_term": None, "_s": e["summary"]})
             kept += 1

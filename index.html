@@ -115,7 +115,7 @@ main>h2{position:sticky;top:var(--hh,84px);z-index:4;background:var(--bg);margin
 <div class="panel" id="addpanel" hidden><div class="pbox">
   <div class="ph2"><h2>Add new website</h2><button class="btn" id="addclose">Close</button></div>
   <label class="fld" for="addurl">Website address</label>
-  <input id="addurl" placeholder="https://example.com" autocomplete="off">
+  <textarea id="addurl" rows="6" style="width:100%;box-sizing:border-box" placeholder="One link per line, e.g. https://people.com/movies/" autocomplete="off"></textarea>
   <p class="hint">Works best with sites that have an RSS feed (found automatically).</p>
   <details id="ghbox"><summary>Auto-add settings (GitHub)</summary>
     <label class="fld" for="ghrepo">Repository (owner/name)</label><input id="ghrepo" placeholder="yourname/your-repo" autocomplete="off">
@@ -236,7 +236,7 @@ function render(){
   var f=$("filters");f.textContent="";
   f.appendChild(dropdown());
   var sp=document.createElement("span");sp.className="sep";sp.textContent="|";f.appendChild(sp);
-  ["Celebrity","Music","Movies","TV","Streaming","Awards","Fashion"].forEach(function(c){
+  ["Celebrity","Music","Movies","TV","Streaming","Awards","Fashion","Sports"].forEach(function(c){
     f.appendChild(chip(c,"cat",c===cat,function(){cat=(cat===c?"All":c);render()}))});
   var sp2=document.createElement("span");sp2.className="sep";sp2.textContent="|";f.appendChild(sp2);
   MWCATS.forEach(function(c){
@@ -327,7 +327,9 @@ function normSite(u){u=u.trim();if(!u)return null;if(!/^https?:\/\//i.test(u))u=
 function b64e(s){return btoa(unescape(encodeURIComponent(s)))}
 function b64d(s){return decodeURIComponent(escape(atob(s.replace(/\n/g,""))))}
 function hostOf(u){return new URL(u).hostname.replace(/^www\./,"")}
-function exists(list,u){return list.some(function(x){return hostOf(typeof x==="string"?x:x.url)===hostOf(u)})}
+function linkKey(u){var p=new URL(u);return (p.hostname.replace(/^www\./,"")+p.pathname.replace(/\/+$/,"")).toLowerCase()}
+function exists(list,u){return list.some(function(x){return linkKey(typeof x==="string"?x:x.url)===linkKey(u)})}
+function fresh_(list,urls){return urls.filter(function(u){if(exists(list,u))return false;list.push(u);return true})}
 async function gh(repo,path,token,method,body){
   var o={method:method||"GET",headers:{"Authorization":"Bearer "+token,"Accept":"application/vnd.github+json"}};
   if(body){o.body=JSON.stringify(body);o.headers["Content-Type"]="application/json"}
@@ -337,33 +339,30 @@ async function gh(repo,path,token,method,body){
   if(!r.ok){var hint=r.status===401?"Token is invalid or expired.":(r.status===403||r.status===404)?"Repository not found, or the token lacks permission (needs Contents and Actions: read & write).":(r.status===409||r.status===422)?"The file changed, please try again.":"";
     throw new Error("GitHub error "+r.status+". "+hint)}
   return j}
-async function ghAdd(url,repo,token){
+async function ghAdd(urls,repo,token){
   var info=await gh(repo,"",token);
   var f=await gh(repo,"/contents/sites.json?ref="+encodeURIComponent(info.default_branch),token);
   var list=JSON.parse(b64d(f.content));
-  if(exists(list,url))return msg("This website is already in the list.",false);
-  list.push(url);
-  await gh(repo,"/contents/sites.json",token,"PUT",{message:"Add site "+hostOf(url),content:b64e(JSON.stringify(list,null,2)+"\n"),sha:f.sha,branch:info.default_branch});
+  var added=fresh_(list,urls);if(!added.length)return msg("These links are already in the list.",false);
+  await gh(repo,"/contents/sites.json",token,"PUT",{message:"Add "+added.length+" link(s)",content:b64e(JSON.stringify(list,null,2)+"\n"),sha:f.sha,branch:info.default_branch});
   var ran=true;try{await gh(repo,"/actions/workflows/hourly.yml/dispatches",token,"POST",{ref:info.default_branch})}catch(e){ran=false}
-  var P=pendSites();P.push(hostOf(url));try{localStorage.setItem("pendsites",JSON.stringify(P))}catch(e){}
-  msg("✓ "+hostOf(url)+" added to sites.json."+(ran?" Update started. Its stories should appear in 1–3 minutes, then press Refresh.":" Now run the hourly-news workflow from the Actions tab to fetch its stories."),true);
+  var P=pendSites();added.forEach(function(u){P.push(hostOf(u))});try{localStorage.setItem("pendsites",JSON.stringify(P))}catch(e){}
+  msg("✓ "+added.length+" link(s) added to sites.json."+(ran?" Update started. Its stories should appear in 1–3 minutes, then press Refresh.":" Now run the hourly-news workflow from the Actions tab to fetch its stories."),true);
   $("addurl").value="";if(DATA)render()}
-async function manualAdd(url){
+async function manualAdd(urls){
   var r=await fetch("sites.json?t="+Date.now());if(!r.ok)throw new Error("Could not load sites.json from this site.");
   var list=await r.json();
-  if(exists(list,url))return msg("This website is already in the list.",false);
-  list.push(url);
+  if(!fresh_(list,urls).length)return msg("These links are already in the list.",false);
   $("addjson").value=JSON.stringify(list,null,2)+"\n";$("addjson").hidden=false;$("addcopy").hidden=false;
   msg("No GitHub token is set. Copy the text below, open sites.json in your repository, replace its content and commit. Then run the hourly-news workflow.")}
 async function addGo(){
-  var url=normSite($("addurl").value);
-  if(!url)return msg("Enter a valid website address, for example https://example.com",false);
+  var urls=$("addurl").value.split(/[\s,]+/).filter(Boolean).map(normSite);
+  if(!urls.length||urls.indexOf(null)>=0)return msg("Enter a valid website address, for example https://example.com",false);
   var repo=$("ghrepo").value.trim(),token=$("ghtoken").value.trim();
   try{localStorage.setItem("ghcfg",JSON.stringify({repo:repo,token:token}))}catch(e){}
   $("addjson").hidden=true;$("addcopy").hidden=true;msg("Working…");
-  try{if(repo&&token)await ghAdd(url,repo,token);else await manualAdd(url)}catch(e){msg(e.message||String(e),false)}}
+  try{if(repo&&token)await ghAdd(urls,repo,token);else await manualAdd(urls)}catch(e){msg(e.message||String(e),false)}}
 $("addgo").onclick=addGo;
-$("addurl").onkeydown=function(e){if(e.key==="Enter")addGo()};
 $("addclose").onclick=function(){$("addpanel").hidden=true};
 $("addpanel").onclick=function(e){if(e.target===this)this.hidden=true};
 $("addcopy").onclick=function(){var t=$("addjson");t.select();try{navigator.clipboard.writeText(t.value)}catch(e){document.execCommand("copy")}};
