@@ -341,34 +341,71 @@ def is_entertainment(host, title, tags, url):
     return bool(STRONG.search(text)) or "/entertainment/" in url
 
 # ---------- Bangla titles ----------
-def to_bangla(text):
-    """Free Google Translate endpoint (no API key). Returns None if it fails."""
-    try:
-        r = requests.get("https://translate.googleapis.com/translate_a/single", headers=UA, timeout=15,
-                         params={"client": "gtx", "sl": "auto", "tl": "bn", "dt": "t", "q": text})
-        r.raise_for_status()
-        out = "".join(part[0] for part in r.json()[0] if part[0]).strip()
-        return out or None
-    except Exception as e:
-        print("   translate fail:", str(e)[:80])
-        return None
+# Free translators, tried in order. If one is blocked or out of quota, the next one is used.
+def _gtx(text):
+    r = requests.get("https://translate.googleapis.com/translate_a/single", headers=UA, timeout=15,
+                     params={"client": "gtx", "sl": "auto", "tl": "bn", "dt": "t", "q": text})
+    r.raise_for_status()
+    return "".join(part[0] for part in r.json()[0] if part[0])
+
+def _chrome(text):
+    r = requests.get("https://clients5.google.com/translate_a/t", headers=UA, timeout=15,
+                     params={"client": "dict-chrome-ex", "sl": "auto", "tl": "bn", "q": text})
+    r.raise_for_status()
+    first = r.json()[0]
+    return first[0] if isinstance(first, list) else first
+
+def _mobile(text):
+    r = requests.get("https://translate.google.com/m", headers=UA, timeout=15,
+                     params={"sl": "auto", "tl": "bn", "q": text})
+    r.raise_for_status()
+    box = BeautifulSoup(r.text, "html.parser").find(class_="result-container")
+    return box.get_text() if box else ""
+
+def _mymemory(text):
+    r = requests.get("https://api.mymemory.translated.net/get", timeout=15,
+                     params={"q": text[:480], "langpair": "en|bn"})
+    r.raise_for_status()
+    d = r.json()
+    if str(d.get("responseStatus")) != "200":
+        raise ValueError(str(d.get("responseDetails"))[:80])
+    return htmllib.unescape(d["responseData"]["translatedText"])
+
+ENGINES = [_gtx, _chrome, _mobile, _mymemory]
+MAX_FAILS = 5      # an engine that fails this many times in a row is skipped for the rest of the run
+
+def to_bangla(text, fails):
+    """Returns the Bangla title, or None if every engine failed."""
+    for engine in ENGINES:
+        name = engine.__name__
+        if fails.get(name, 0) >= MAX_FAILS:
+            continue
+        try:
+            out = (engine(text) or "").strip()
+            if re.search(r"[\u0980-\u09FF]", out):    # accept only if it really contains Bangla
+                fails[name] = 0
+                return out
+            raise ValueError("no Bangla text in the answer")
+        except Exception as e:
+            fails[name] = fails.get(name, 0) + 1
+            print("   translate fail:", name, str(e)[:80])
+    return None
 
 def add_bangla(items):
-    """Adds it['title_bn']. Saved translations are reused. The English title is kept for filters."""
-    fails = done = 0
-    for it in items:
-        if it.get("title_bn"):
-            continue
-        bn = to_bangla(it["title"])
+    """Adds it['title_bn'], newest stories first. Saved translations are reused."""
+    fails, done = {}, 0
+    todo = [i for i in items if not i.get("title_bn")]
+    todo.sort(key=lambda i: parse_dt(i.get("published", "")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),
+              reverse=True)
+    for it in todo:
+        if all(fails.get(e.__name__, 0) >= MAX_FAILS for e in ENGINES):
+            break
+        bn = to_bangla(it["title"], fails)
         if bn:
             it["title_bn"] = bn
-            done, fails = done + 1, 0
-        else:
-            fails += 1
-            if fails >= 5:      # service is blocking us: try again on the next run
-                break
-        time.sleep(0.2)
-    print("titles translated:", done)
+            done += 1
+        time.sleep(0.5)
+    print("titles translated:", done, "| still in English:", len(todo) - done)
 
 def main():
     sites = json.load(open("sites.json"))
