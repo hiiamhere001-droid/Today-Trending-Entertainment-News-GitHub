@@ -4,7 +4,8 @@ the script reads the listing page, opens each article and reads its publish time
 Install: pip install feedparser requests beautifulsoup4
 """
 import json, re, time, calendar, html as htmllib, datetime as dt
-from urllib.parse import urljoin, urlparse
+from urllib.parse import urljoin, urlparse, parse_qs
+from email.utils import parsedate_to_datetime
 from zoneinfo import ZoneInfo
 import feedparser, requests
 import xml.etree.ElementTree as ET
@@ -117,13 +118,71 @@ def is_section(u):
         return False
     return u.rstrip("/") not in {x.rstrip("/") for x in SCRAPE.get(host, {}).get("lists", [])}
 
+def find_image(soup, url):
+    """Thumbnail for pages without og:image: image_src link, JSON-LD, then the first article picture."""
+    l = soup.find("link", rel="image_src")
+    if l and l.get("href"):
+        return urljoin(url, l["href"])
+    for sc in soup.find_all("script", type="application/ld+json"):
+        m = re.search(r'"(?:image|thumbnailUrl)"\s*:\s*(?:\[\s*)?(?:\{[^{}]*?"url"\s*:\s*)?"(http[^"]+)"', sc.string or "")
+        if m:
+            return m.group(1).replace("\\/", "/")
+    for i in soup.select("article img, .entry img, .post img, main img, img"):
+        src = i.get("data-src") or i.get("data-lazy-src") or i.get("src") or ""
+        if re.search(r"/(uploads|photos?)/.*\.(jpe?g|png|webp)", src, re.I) and not re.search("logo|avatar|icon", src, re.I):
+            return urljoin(url, src)
+    return None
+
+def clean_title(t):
+    """Drop the site name some pages put after the headline."""
+    return re.split(r"\s+\|\s+(?=Just Jared|Celebrity News)", t or "")[0].strip()
+
+def news_search(url):
+    """For sites that refuse our requests: read the same section from public news search feeds."""
+    p = urlparse(url)
+    host, topic = site_host(url), p.path.strip("/").split("/")[-1].replace("-", " ")
+    feeds = [("https://www.bing.com/news/search", {"q": f"site:{host} {topic}", "format": "rss", "mkt": "en-US"}),
+             ("https://news.google.com/rss/search",
+              {"q": f"site:{host}{p.path.rstrip('/') if host == 'usatoday.com' else ' ' + topic} when:3d",
+               "hl": "en-US", "gl": "US", "ceid": "US:en"})]
+    for feed, params in feeds:
+        try:
+            r = requests.get(feed, params=params, headers=UA, timeout=20)
+            r.raise_for_status()
+            root = ET.fromstring(r.content)
+        except Exception as e:
+            print("   search fail:", feed, str(e)[:80])
+            continue
+        out = []
+        for item in root.iter("item"):
+            d = {c.tag.split("}")[-1].lower(): (c.text or "").strip() for c in item}
+            link = d.get("link", "")
+            if "bing.com" in link:
+                link = parse_qs(urlparse(link).query).get("url", [""])[0]
+            if "news.google.com" not in link and site_host(link) != host:
+                continue
+            try:
+                when = parsedate_to_datetime(d.get("pubdate", ""))
+            except Exception:
+                continue
+            title = d.get("title", "")
+            if "news.google.com" in link:
+                title = title.rsplit(" - ", 1)[0]
+            out.append({"title": title, "url": link, "when": when, "image": d.get("image"),
+                        "tags": "", "summary": ""})
+        if out:
+            print("   from news search:", len(out))
+            return out
+    return []
+
 def section_entries(url, known):
     host = site_host(url)
     cfg = SCRAPE.get(host) or FALLBACK_SCRAPE.get(host)
     # other sites: links on the same site whose last part looks like a headline
     pattern = SECTION_PATTERNS.get(host) or (cfg["pattern"] if cfg else None) or (r"^https?://(www\.)?" + re.escape(host)
                                           + r"/([^?#]*/)?[^/?#]*(-[^/?#-]+){3,}[^/?#]*/?$")
-    links = [u for u in listing_links({"lists": [url], "pattern": pattern}) if norm_url(u) not in known]
+    found = listing_links({"lists": [url], "pattern": pattern})
+    links = [u for u in found if norm_url(u) not in known]
     print("  ", url, "new links:", len(links))
     cat = next((SECTION_CATS[p] for p in reversed(urlparse(url).path.lower().split("/")) if p in SECTION_CATS), None)
     out = []
@@ -133,6 +192,8 @@ def section_entries(url, known):
             info["section"], info["cat"] = True, cat
             out.append(info)
         time.sleep(0.3)
+    if not any(x["when"] for x in out) and (not found or links):
+        out = [dict(x, section=True, cat=cat) for x in news_search(url) if norm_url(x["url"]) not in known]
     return out
 
 def get(url):
@@ -232,8 +293,8 @@ def article_info(url):
         t = soup.find("time", attrs={"datetime": True})
         raw = t["datetime"] if t else None
     title = meta("og:title", "twitter:title") or (soup.title.string if soup.title else "")
-    return {"title": (title or "").strip(), "url": url, "when": parse_dt(raw) if raw else None,
-            "image": meta("og:image", "twitter:image"),
+    return {"title": clean_title(title), "url": url, "when": parse_dt(raw) if raw else None,
+            "image": meta("og:image", "twitter:image", "twitter:image:src") or find_image(soup, url),
             "tags": meta("article:tag", "keywords") or "",
             "summary": (meta("og:description", "description") or "")[:300]}
 
@@ -551,6 +612,17 @@ def main():
         if "mw" not in it:            # computed once, then remembered in news.json
             it["mw"] = most_work(f"{it['title']} {it.get('_s', '')}")
         it.pop("_s", None)
+    # repair stories saved earlier: site name in the title, missing thumbnail
+    repaired = 0
+    for it in items:
+        t = clean_title(it["title"])
+        if t != it["title"]:
+            it["title"] = t
+            it.pop("title_bn", None)
+        if not it.get("image") and "news.google.com" not in it["url"] and repaired < 60:
+            it["image"] = (article_info(it["url"]) or {}).get("image")
+            repaired += 1
+            time.sleep(0.3)
     for it in items:
         if it["title"] in old_bn:
             it["title_bn"] = old_bn[it["title"]]
