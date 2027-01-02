@@ -1,37 +1,307 @@
 {
- "generated_at": "2027-01-02T01:53:59.128214+00:00",
- "date_us": "2027-01-01",
+ "generated_at": "2027-01-02T08:56:59.394222+00:00",
+ "date_us": "2027-01-02",
  "per_site": {
-  "usmagazine.com": 17,
-  "news.meaww.com": 2,
-  "profiles.yahoo.com": 11,
-  "yahoo.com": 20,
+  "usmagazine.com": 18,
+  "news.meaww.com": 3,
+  "profiles.yahoo.com": 8,
+  "yahoo.com": 22,
   "jang.com.pk": 7,
-  "people.com": 50,
+  "people.com": 52,
   "justjared.com": 9,
-  "usatoday.com": 1,
-  "ew.com": 3,
-  "wealthofgeeks.com": 15,
-  "pagesix.com": 9,
+  "usatoday.com": 0,
+  "ew.com": 2,
+  "wealthofgeeks.com": 11,
+  "pagesix.com": 8,
   "stylecaster.com": 3
  },
  "items": [
   {
-   "title": "Alicia Keys Makes Surprise New Year’s Announcement With Husband Swizz Beatz",
-   "url": "https://www.yahoo.com/entertainment/music/new-albums/articles/alicia-keys-makes-surprise-announcement-014535318.html",
-   "source": "yahoo.com",
-   "category": "Music",
+   "title": "Jessica Biel makes shocking request to Justin Timberlake amid Britney Spears drama",
+   "url": "https://jang.com.pk/en/78618-jessica-biel-makes-shocking-request-to-justin-timberlake-amid-britney-spears-drama-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/2355597cc746b89ef29cadcd61e792dc3701dc3d3595046455ebecf8770fbe30/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F0aa2a0b9afe4c11854fc4c679d493f20.jpg",
-   "published": "2027-01-02T01:45:35+00:00",
+   "image": "https://jang.com.pk/assets/uploads/english_news/2027-01-02/78618_012817_eng.jpg",
+   "published": "2027-01-02T13:30:12+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Sudden"
+   ],
+   "title_bn": "জেসিকা বিয়েল ব্রিটনি স্পিয়ার্স নাটকের মধ্যে জাস্টিন টিম্বারলেকের কাছে মর্মান্তিক অনুরোধ করেছেন"
+  },
+  {
+   "title": "Prince Harry And Meghan Markle Could Own Homes In Three Countries As Sussexes Hold On To Their California Mansion And Eye A Permanent British Residence In 2027",
+   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-markle-could-081500640.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/a97d3e31cd358499def4b2df86fc3629919a76b599573174ead0061d5476ffc4/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F79848333bb049936b2628e281066a1d6.jpg",
+   "published": "2027-01-02T08:15:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "প্রিন্স হ্যারি এবং মেঘান মার্কেল তিনটি দেশে বাড়ির মালিক হতে পারে কারণ সাসেক্সরা তাদের ক্যালিফোর্নিয়া প্রাসাদ ধরে রেখেছে এবং 2027 সালে একটি স্থায়ী ব্রিটিশ বাসভবন দেখতে পাবে"
+  },
+  {
+   "title": "‘Spider-Man,’ ‘The Odyssey’ and ‘Avengers: Doomsday’ Drive 2026 U.K., Ireland Box Office to $1.78 Billion, Fourth-Best Year on Record",
+   "url": "https://www.yahoo.com/entertainment/movies/box-office-results/articles/spider-man-odyssey-avengers-doomsday-080808940.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/8b3c983c6c0972a1dbceea4b8d0517ff9afb5046dc9d34fad6cfd0156ace6b51/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F73490985a4f4d9a0a98769b4c4bb82ff.jpg_up.jpg",
+   "published": "2027-01-02T08:08:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "'স্পাইডার-ম্যান,' 'দ্য ওডিসি' এবং 'অ্যাভেঞ্জার্স: ডুমসডে' ড্রাইভ 2026 ইউকে, আয়ারল্যান্ড বক্স অফিসে $1.78 বিলিয়ন, রেকর্ডে চতুর্থ-সেরা বছর"
+  },
+  {
+   "title": "Traitors series 5 reviews: 'A delightfully chaotic start' but is novelty 'wearing off'?",
+   "url": "https://www.yahoo.com/entertainment/tv/reviews/articles/traitors-series-5-reviews-delightfully-052733970.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/2afcefaa447c37c214854d8bb7ecd3ab151101db722fdf2130cb2f6a8a4b3d94/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F64f68d93b7ec1b82597074ef63dcf9ba.png_up.jpg",
+   "published": "2027-01-02T08:06:15+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "বিশ্বাসঘাতক সিরিজ 5 পর্যালোচনা: 'একটি আনন্দদায়ক বিশৃঙ্খল শুরু' কিন্তু অভিনবত্ব কি 'পরে'?"
+  },
+  {
+   "title": "Famous birthdays for Jan. 2: Tia Carrere, Ruth Gemmell",
+   "url": "https://www.yahoo.com/entertainment/celebrity/articles/famous-birthdays-jan-2-tia-080006166.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/87706ef3d6c32755077017b7f5fa0e8d0eea0d6b8eb4dfcb652b12d40c6fc65e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Funited_press_international_articles_356%2Fb7f9286a666a64118e29b9ec9b9860e6.jpg_up.jpg",
+   "published": "2027-01-02T08:00:06+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "2 জানুয়ারির জন্য বিখ্যাত জন্মদিন: Tia Carrere, Ruth Gemmell"
+  },
+  {
+   "title": "Zara Tindall suffers first heartbreak of 2027 after exciting Royal Family Christmas",
+   "url": "https://jang.com.pk/en/78588-zara-tindall-suffers-first-heartbreak-of-2027-after-exciting-royal-family-christmas-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://jang.com.pk/assets/uploads/english_news/2027-01-01/78588_124956_eng.jpg",
+   "published": "2027-01-02T12:48:09+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ],
+   "title_bn": "জারা টিন্ডল 2027 সালের রোমাঞ্চকর রয়্যাল ফ্যামিলি ক্রিসমাসের পরে প্রথম হার্টব্রেক ভোগ করে"
+  },
+  {
+   "title": "Season Three Adds a New Romantic Twist to 'Nobody Wants This'",
+   "url": "https://www.yahoo.com/entertainment/tv/articles/season-three-adds-romantic-twist-072800239.html",
+   "source": "yahoo.com",
+   "category": "TV",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/5afe60c2bab6e62748c670e908099eebdcf2f2b2d693c074792083df8f880b9d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffcce_216%2Fc3502ac55d5f156e725d44b703cb6b4d.jpg",
+   "published": "2027-01-02T07:28:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "সিজন থ্রি 'কেউ এটি চায় না'-তে একটি নতুন রোমান্টিক টুইস্ট যোগ করেছে"
+  },
+  {
+   "title": "A New Villain Rises in 'Avengers: Doomsday'",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/villain-rises-avengers-doomsday-072800739.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/44103442419fddded652856e483b55fbe267fa4bda6a6c1347c46caf9ca55c45/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffcce_216%2F4674be3eef075523edbb75e5f6399838.jpg",
+   "published": "2027-01-02T07:28:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ],
+   "title_bn": "'অ্যাভেঞ্জার্স: ডুমসডে'-তে নতুন ভিলেনের উত্থান"
+  },
+  {
+   "title": "The 'Angry Birds Movie 3' Takes Flight With a New Family Adventure",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/angry-birds-movie-3-takes-072700149.html",
+   "source": "yahoo.com",
+   "category": "Movies",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/5e944d1bca21c8549ef8ccb9cb0f8f02c33e9a041b1b953726bae2a5ed3e9952/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ffcce_216%2F4c2fa3cc5678e18867c12d3a0d50f162.jpg",
+   "published": "2027-01-02T07:27:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "'অ্যাংরি বার্ডস মুভি 3' একটি নতুন ফ্যামিলি অ্যাডভেঞ্চার নিয়ে ফ্লাইট নেয়"
+  },
+  {
+   "title": "Jessica Alba’s ex Cash Warren lands lifetime benefit from her career in divorce twist",
+   "url": "https://jang.com.pk/en/78615-jessica-albas-ex-cash-warren-lands-lifetime-benefit-from-her-career-in-divorce-twist-news",
+   "source": "jang.com.pk",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://jang.com.pk/assets/uploads/english_news/2027-01-02/78615_120816_eng.jpg",
+   "published": "2027-01-02T12:23:55+05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split",
+    "Wedding"
+   ],
+   "title_bn": "জেসিকা আলবার প্রাক্তন ক্যাশ ওয়ারেন বিবাহবিচ্ছেদের মোড় নিয়ে তার কর্মজীবন থেকে আজীবন লাভবান হন"
+  },
+  {
+   "title": "From Gavin and Stacey to Jeeves - and a panto dream",
+   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/gavin-stacey-jeeves-panto-dream-062927886.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/f102f9bc5bff2300dd772d57ba7965f755dabd662b56b518ece96786824b5a15/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fbbc_us_articles_995%2F1997f2617400227474983e2f05c3969f.jpg",
+   "published": "2027-01-02T06:29:27+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "গ্যাভিন এবং স্টেসি থেকে জিভস - এবং একটি প্যান্টো স্বপ্ন"
+  },
+  {
+   "title": "Jen Affleck reflects on 'hard' year amid divorce from Zac Affleck after welcoming 4th child",
+   "url": "https://news.meaww.com/jen-affleck-reflects-on-hard-year-amid-divorce-from-zac-affleck-after-welcoming-4th-child",
+   "source": "news.meaww.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://media.pubninja.com/articles/brand-5/covers/1798868735104_2887fcdd420b.jpg",
+   "published": "2027-01-02T06:15:07+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split"
+   ],
+   "title_bn": "জেন অ্যাফ্লেক ৪র্থ সন্তানকে স্বাগত জানানোর পরে জ্যাক অ্যাফ্লেক থেকে বিবাহবিচ্ছেদের মধ্যে 'কঠিন' বছরের প্রতিফলন করেছেন"
+  },
+  {
+   "title": "Russ Winstanley, godfather of Northern Soul whose DJ sets at the Wigan Casino became the stuff of legend",
+   "url": "https://www.yahoo.com/entertainment/celebrity/deaths-obituaries/articles/russ-winstanley-godfather-northern-soul-060000945.html",
+   "source": "yahoo.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/ac4411b85a0354f44c59f670221dcc6323ae5493f83c294944a27f29973d122a/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fthe_telegraph_258%2F3453ea2f5678ceb54f97073091e38ff1.jpg",
+   "published": "2027-01-02T06:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Death"
+   ],
+   "title_bn": "রাস উইনস্টানলি, নর্দার্ন সোলের গডফাদার যার ডিজে উইগান ক্যাসিনোতে সেট করা কিংবদন্তির জিনিস হয়ে ওঠে"
+  },
+  {
+   "title": "Saudi crown prince made last-minute appeal to Trump to stop new Iran strikes, but failed: Report",
+   "url": "https://news.meaww.com/saudi-crown-prince-made-last-minute-appeal-to-trump-to-stop-new-iran-strikes-but-failed-report",
+   "source": "news.meaww.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://media.pubninja.com/articles/brand-6/covers/1798862661458_0cf4ed592365.jpg",
+   "published": "2027-01-02T04:37:03+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "সৌদি ক্রাউন প্রিন্স নতুন ইরান হামলা বন্ধ করার জন্য ট্রাম্পের কাছে শেষ মুহূর্তের আবেদন করেছিলেন, কিন্তু ব্যর্থ হয়েছে: রিপোর্ট"
+  },
+  {
+   "title": "Peacock Cancels 5 TV Shows in 2026, Renews 8 Series for 2027 & Beyond",
+   "url": "https://www.justjared.com/2027/01/01/peacock-cancels-5-tv-shows-in-2026-renews-8-series-for-2027-beyond/",
+   "source": "justjared.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "https://www.justjared.com/wp-content/uploads/2026/08/peacock-raises-prices-1200x675.jpg",
+   "published": "2027-01-02T03:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "ময়ূর 2026 সালে 5টি টিভি শো বাতিল করেছে, 2027 এবং তার পরেও 8টি সিরিজ পুনর্নবীকরণ করেছে"
+  },
+  {
+   "title": "Kelly Ripa Rules Out Broadway Debut Despite Husband and Son’s Recent Stage Turns (Exclusive)",
+   "url": "https://people.com/kelly-ripa-shares-why-she-wont-perform-on-broadway-exclusive-12438422",
+   "source": "people.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://people.com/thmb/8Yw4aXvWhRF1B3_gTGegGr50uX8=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Kelly-Ripa-Mark-Consuelos-Joaquin-071625-48431230d92c45a39812263ab41d28b1.jpg",
+   "published": "2027-01-02T02:45:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Big move"
+   ],
+   "title_bn": "কেলি রিপা স্বামী এবং পুত্রের সাম্প্রতিক মঞ্চে পরিণত হওয়া সত্ত্বেও ব্রডওয়ে আত্মপ্রকাশ বাতিল করেছে (এক্সক্লুসিভ)"
+  },
+  {
+   "title": "Rick Springfield, 77, Reveals What Keeps Him Going and When He’ll Stop Performing - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/rick-springfield-77-reveals-what-keeps-him-going-and-when-hell-stop-performing/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2027/01/VGM-34.jpg",
+   "published": "2027-01-01T21:15:52-05:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "রিক স্প্রিংফিল্ড, 77, প্রকাশ করেন কী তাকে চলতে রাখে এবং কখন তিনি পারফর্ম করা বন্ধ করবেন - গীক্সের সম্পদ"
+  },
+  {
+   "title": "Alicia Keys Makes Surprise New Year’s Announcement With Husband Swizz Beatz - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/alicia-keys-makes-surprise-new-years-announcement-with-husband-swizz-beatz/",
+   "source": "wealthofgeeks.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2026/12/VGM-40.jpg",
+   "published": "2027-01-01T20:45:35-05:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "wealthofgeeks.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [],
-   "title_bn": "অ্যালিসিয়া কীস স্বামী সুইজ বিটজের সাথে নতুন বছরের বিস্ময়কর ঘোষণা করেছে"
+   "title_bn": "অ্যালিসিয়া কীস স্বামী সুইজ বিটজ - গীকদের সম্পদের সাথে নতুন বছরের বিস্ময়কর ঘোষণা করেছে"
   },
   {
    "title": "'Ant-Man' actress Evangeline Lilly announces split from longtime partner after 16 years",
@@ -51,34 +321,34 @@
    "title_bn": "'অ্যান্ট-ম্যান' অভিনেত্রী ইভাঞ্জেলিন লিলি 16 বছর পর দীর্ঘদিনের সঙ্গী থেকে বিচ্ছেদের ঘোষণা দিয়েছেন"
   },
   {
-   "title": "Piers Morgan Got a New Hip in 2026. For 2027, He Promises the ‘Same Old Me’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/piers-morgan-got-hip-2026-013005027.html",
-   "source": "yahoo.com",
+   "title": "Piers Morgan Got a New Hip in 2026. For 2027, He Promises the ‘Same Old Me’ - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/piers-morgan-got-a-new-hip-in-2026-for-2027-he-promises-the-same-old-me/",
+   "source": "wealthofgeeks.com",
    "category": "Celebrity",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/d199a20de160f01d856f1a3599a5d0ff51af3ee2b1ab2181d6ed253fd1bdf702/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F3fe542e6ce55a6e3647728f59b7bee52.jpg",
-   "published": "2027-01-02T01:30:05+00:00",
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2027/01/MM1-69.jpg",
+   "published": "2027-01-01T20:30:05-05:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "wealthofgeeks.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [],
-   "title_bn": "পিয়ার্স মরগান 2026 সালে একটি নতুন নিতম্ব পেয়েছে। 2027-এর জন্য, তিনি 'সেম ওল্ড মি'-এর প্রতিশ্রুতি দিয়েছেন"
+   "title_bn": "পিয়ার্স মরগান 2026 সালে একটি নতুন নিতম্ব পেয়েছে। 2027-এর জন্য, তিনি 'সেম ওল্ড মি' - গীকদের সম্পদের প্রতিশ্রুতি দিয়েছেন"
   },
   {
    "title": "NASCAR Driver Ross Chastain Reveals How He and Fiancée Jordyn Mallory Navigate a Long-Distance Relationship (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/nascar-driver-ross-chastain-reveals-013000177.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
+   "url": "https://people.com/how-nascar-ross-chastain-and-jordyn-mallory-make-long-distance-work-exclusive-12427301",
+   "source": "people.com",
+   "category": "Music",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/5711214de8bfecd4b93c47b6be2ceff6d985790f062b5c0b62fa75d493696cd0/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F7ba095fc5f3b2075cc62ea2eed1a8332.jpg",
+   "image": "https://people.com/thmb/ZpQjzoOOOxIfSPFWYJQZ3aKON44=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Ross-Chastain-Jordyn-Mallory-Betty-Jane-France-Humanitarian-Award-Banquet-122926-43a59c8faa184f94be9f90770bf31bea.jpg",
    "published": "2027-01-02T01:30:00+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "people.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -87,21 +357,23 @@
    "title_bn": "NASCAR ড্রাইভার রস চ্যাস্টেইন প্রকাশ করেছেন কিভাবে তিনি এবং বাগদত্তা জর্ডিন ম্যালোরি একটি দীর্ঘ-দূরত্বের সম্পর্ক নেভিগেট করেন (এক্সক্লুসিভ)"
   },
   {
-   "title": "Jen Affleck Hit ‘Rock Bottom’ During Past Year Amid Split From Ex Zac",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/jen-affleck-hit-rock-bottom-013000300.html",
-   "source": "yahoo.com",
+   "title": "Jen Affleck Says She ‘Hit Rock Bottom' in 2026 Amid Zac Affleck Divorce",
+   "url": "https://www.usmagazine.com/entertainment/news/jen-affleck-hit-rock-bottom-in-2026-amid-zac-affleck-divorce/",
+   "source": "usmagazine.com",
    "category": "Celebrity",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/c57c4e0f0a25ac1a76c563ebac77f3984678a1c7c66fc4de2daa83ff270e46ea/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Ftheblast_73%2F9fb91dbf42a0849f36511160830784d7.jpg",
-   "published": "2027-01-02T01:30:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2247290270Jen-Affleck-Says-She-Hit-Rock-Bottom-in-2026-Amid-Zac-Affleck-Divorce.jpg?crop=39px%2C123px%2C1161px%2C657px&resize=1000%2C563&quality=40&strip=all",
+   "published": "2027-01-02T01:27:26+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Split"
    ],
-   "title_bn": "জেন অ্যাফ্লেক প্রাক্তন জ্যাকের কাছ থেকে বিচ্ছেদের মধ্যে গত বছরে 'রক বটম' হিট"
+   "title_bn": "জেন অ্যাফ্লেক বলেছেন জ্যাক অ্যাফ্লেক ডিভোর্সের মধ্যে 2026 সালে তিনি 'হিট রক বটম'"
   },
   {
    "title": "Globe-nominated Kate O'Flynn is trying 'to take it all in' after banner year",
@@ -119,36 +391,21 @@
    "title_bn": "গ্লোব-মনোনীত কেট ও'ফ্লিন ব্যানার ইয়ারের পরে 'এটি সমস্ত কিছু নেওয়ার' চেষ্টা করছেন"
   },
   {
-   "title": "‘X Factor’ Host Reportedly Buys Crew Members Wine That Costs More Than He Once Made in a Month",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/x-factor-host-reportedly-buys-011521066.html",
-   "source": "yahoo.com",
+   "title": "‘X Factor’ Host Reportedly Buys Crew Members Wine That Costs More Than He Once Made in a Month - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/x-factor-host-reportedly-buys-crew-members-wine-that-costs-more-than-he-once-made-in-a-month/",
+   "source": "wealthofgeeks.com",
    "category": "Celebrity",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/a83f86c8d12f026acf6c8cddc324e67538d7851ca8222a17d1e1eb7b5b8c74a2/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2Faf95fb1f511fbc71ea7e994f68ad4fcb.jpg",
-   "published": "2027-01-02T01:15:21+00:00",
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2027/01/MM1-67.jpg",
+   "published": "2027-01-01T20:15:21-05:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "wealthofgeeks.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [],
-   "title_bn": "'এক্স ফ্যাক্টর' হোস্ট কথিতভাবে ক্রু মেম্বারদের ওয়াইন কেনেন যা এক মাসে একবার তৈরি করা তার চেয়ে বেশি খরচ করে"
-  },
-  {
-   "title": "YouTuber Ryan Trahan Announces 2027 Is His ‘Final Year Making Videos.’ Here’s Why",
-   "url": "https://www.yahoo.com/entertainment/celebrity/articles/youtuber-ryan-trahan-announces-2027-011015991.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
-   "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/974e892ecef59c8ba775a594097b6fd1d28e900749c9ccb1a49d8bbc43a6819d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F69c4d90c4fa2213e19357f78840d6d18.jpg",
-   "published": "2027-01-02T01:10:15+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
-   "mw": [],
-   "title_bn": "ইউটিউবার রায়ান ত্রহান ঘোষণা করেছেন যে 2027 হল তার 'ভিডিও তৈরির শেষ বছর'।"
+   "title_bn": "'এক্স ফ্যাক্টর' হোস্ট কথিতভাবে ক্রু মেম্বারদের ওয়াইন কেনেন যা এক মাসে একবার তৈরি করা থেকে বেশি খরচ করে - গীক্সের সম্পদ"
   },
   {
    "title": "10 royal events to watch in 2027, from Windsor wedding plans to Queen Camilla’s 80th",
@@ -170,34 +427,34 @@
    "title_bn": "2027 সালে দেখার জন্য 10টি রাজকীয় ইভেন্ট, উইন্ডসরের বিবাহের পরিকল্পনা থেকে রানী ক্যামিলার 80 তম পর্যন্ত"
   },
   {
-   "title": "Ricky Gervais Reposts Fan’s Complaint About Royal Honors After Joking He’d Accept One ‘to Annoy People’",
-   "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/ricky-gervais-reposts-fan-complaint-010046384.html",
-   "source": "yahoo.com",
+   "title": "Ricky Gervais Reposts Fan’s Complaint About Royal Honors After Joking He’d Accept One ‘to Annoy People’ - Wealth of Geeks",
+   "url": "https://wealthofgeeks.com/ricky-gervais-reposts-fans-complaint-about-royal-honors-after-joking-hed-accept-one-to-annoy-people/",
+   "source": "wealthofgeeks.com",
    "category": "Celebrity",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/9856f0b8a30c52edbea2b996338f2e1ad26d069910ae76f12e7a5d17afb5865e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fwealth_of_geeks_188%2F592fc4ba625ebecf20f2239a8ca1f39d.jpg",
-   "published": "2027-01-02T01:00:46+00:00",
+   "image": "https://wealthofgeeks.com/wp-content/uploads/2027/01/MM1-66.jpg",
+   "published": "2027-01-01T20:00:46-05:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "wealthofgeeks.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [],
-   "title_bn": "রিকি গারভাইস রয়্যাল অনার সম্পর্কে অনুরাগীর অভিযোগ পুনরায় পোস্ট করেছেন মজা করার পরে তিনি \"মানুষকে বিরক্ত করার জন্য\" একজনকে গ্রহণ করবেন"
+   "title_bn": "রিকি গারভাইস রয়্যাল অনার সম্পর্কে অনুরাগীর অভিযোগ পুনরুদ্ধার করার পরে তিনি 'মানুষকে বিরক্ত করার জন্য' একজনকে গ্রহণ করবেন - গীক্সের সম্পদ"
   },
   {
    "title": "Demi Engemann Reveals How ‘Incredible Friend’ Whitney Leavitt Has Supported Her Through OCD Journey (Exclusive)",
-   "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/demi-engemann-reveals-incredible-friend-010000414.html",
-   "source": "yahoo.com",
-   "category": "Celebrity",
+   "url": "https://people.com/demi-engemann-praises-whitney-leavitt-support-amid-ocd-journey-exclusive-12431686",
+   "source": "people.com",
+   "category": "TV",
    "section_cat": null,
-   "image": "https://s.yimg.com/lo/mysterio/api/671b6d45328b290d96c3ce2a48219f3a08ddd532af6e9dfd9deb9d9a38da3714/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2F5574bede1444a502a6b2d1c336f0b702.jpg",
+   "image": "https://people.com/thmb/LUWD9Ky44J_7zp5dCUMklLYJuGE=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/demi-engemann-whitney-leavitt-secret-lives-123036-203a8240c9b44568a5b898fe0527b991.jpg",
    "published": "2027-01-02T01:00:00+00:00",
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "people.com"
+    "yahoo.com"
    ],
    "trend_score": 2000,
    "mw": [],
@@ -570,6 +827,23 @@
    "title_bn": "ল্যান্স বাস বলেছেন এই *NSYNC অ্যাওয়ার্ড শো লুক তার সবচেয়ে বড় ফ্যাশন অনুশোচনাগুলির মধ্যে একটি (এক্সক্লুসিভ)"
   },
   {
+   "title": "Lions' Jack Campbell Shares 'Positive' Update 2 Months After Injury",
+   "url": "https://www.usmagazine.com/sports/news/lions-jack-campbell-shares-major-update-after-injury/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2282105084.jpg?crop=0px%2C86px%2C1333px%2C753px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2027-01-01T22:39:49+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Accident"
+   ],
+   "title_bn": "লায়ন্সের জ্যাক ক্যাম্পবেল ইনজুরির 2 মাস পর 'ইতিবাচক' আপডেট শেয়ার করেছেন"
+  },
+  {
    "title": "Julia Stiles Revives Her ‘10 Things’ Dance 27 Years Later. Paula Abdul Almost Choreographed the Original - Wealth of Geeks",
    "url": "https://wealthofgeeks.com/julia-stiles-revives-her-10-things-dance-27-years-later-paula-abdul-almost-choreographed-the-original/",
    "source": "wealthofgeeks.com",
@@ -649,6 +923,26 @@
    "title_bn": "রেক্স লিন বলেছেন যে তিনি এবং বাগদত্তা রেবা ম্যাকএন্টিয়ার 'পরবর্তী বসন্তে' বিয়ে করার আশা করছেন"
   },
   {
+   "title": "Kendra Scott Announces Social Media 'Pause' Amid Zac Brown Divorce",
+   "url": "https://www.usmagazine.com/celebrity-news/news/kendra-scott-takes-social-media-pause-amid-zac-brown-divorce/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2217204979.jpg?crop=0px%2C102px%2C1403px%2C793px&resize=1000%2C563&quality=55&strip=all",
+   "published": "2027-01-01T22:00:39+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Split",
+    "Big move"
+   ],
+   "title_bn": "জ্যাক ব্রাউন বিবাহবিচ্ছেদের মধ্যে কেন্দ্রীয় স্কট সোশ্যাল মিডিয়া 'পজ' ঘোষণা করেছে"
+  },
+  {
    "title": "Zendaya’s 2026 Movies Grossed $4.83 Billion. Two Supporting Roles Accounted for 90% of It - Wealth of Geeks",
    "url": "https://wealthofgeeks.com/zendayas-2026-movies-grossed-4-83-billion-two-supporting-roles-accounted-for-90-of-it/",
    "source": "wealthofgeeks.com",
@@ -709,6 +1003,21 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "স্টেফানি মার্চ \"আইন ও শৃঙ্খলা: SVU\"-এ তার ফিরে আসার প্রথম চেহারা শেয়ার করেছেন"
+  },
+  {
+   "title": "Yes, that was McLovin playing in Hilary Duff’s band on NYE",
+   "url": "https://www.yahoo.com/entertainment/music/articles/yes-mclovin-playing-hilary-duff-215053201.html",
+   "source": "yahoo.com",
+   "category": "Music",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/5793f5ed3808d10c8f1678e102b46633fe7af7fd8d72f27e8bdc331bbe570e5e/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fusa_today_entertainment_893%2F51a141956ddea546965a1302a39f5293.jpg",
+   "published": "2027-01-01T21:50:53+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "হ্যাঁ, এটি ছিল ম্যাকলোভিন NYE-তে হিলারি ডাফের ব্যান্ডে বাজাচ্ছিলেন"
   },
   {
    "title": "Stephen Hanna Says Son Maverick Has ‘Kept Me Going’ 1 Year After Husband Bret Shuford’s Death (Exclusive)",
@@ -871,6 +1180,24 @@
    "title_bn": "\"ডেক্সটার: পুনরুত্থান\" সিজন 2 সমাপ্তি ব্যাখ্যা করা হয়েছে: ডেক্সটারের আসল পরিচয় কি প্রকাশিত হয়েছে?"
   },
   {
+   "title": "Celebrity Splits of 2026: Zac Brown and More Stars Who Broke Up",
+   "url": "https://www.usmagazine.com/celebrity-news/pictures/celebrity-splits-of-2026-bill-hader-and-ali-wong-more-breakups/",
+   "source": "usmagazine.com",
+   "category": "Celebrity",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2026/12/GettyImages-2217205430-zac-brown-kendra-scott.jpg?crop=0px%2C109px%2C1333px%2C753px&resize=1000%2C563&quality=55&strip=all",
+   "published": "2027-01-01T20:55:08+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [
+    "Split",
+    "Wedding"
+   ],
+   "title_bn": "2026 এর সেলিব্রিটি স্প্লিটস: জ্যাক ব্রাউন এবং আরও তারকা যারা ব্রোক আপ৷"
+  },
+  {
    "title": "Mariah Carey Matches Twins Monroe and Moroccan in Festive Accessories While Ringing in the New Year",
    "url": "https://people.com/mariah-carey-twins-monroe-moroccan-festive-accessories-new-years-eve-12437635",
    "source": "people.com",
@@ -884,6 +1211,23 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "মারিয়া কেরি নতুন বছরে বাজানোর সময় উত্সব আনুষাঙ্গিকগুলিতে যমজ মনরো এবং মরক্কোর সাথে মিলিত হয়"
+  },
+  {
+   "title": "'Love Island USA' Alum Leah Kateb Reveals Cosmetic Work She's Had Done",
+   "url": "https://www.usmagazine.com/stylish/news/love-island-alum-leah-kateb-shares-cosmetic-work-shes-had/",
+   "source": "usmagazine.com",
+   "category": "Fashion",
+   "section_cat": null,
+   "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/Leah-Kateb-GettyImages-2273786703.jpg?crop=0px%2C94px%2C1420px%2C803px&resize=1000%2C563&quality=86&strip=all",
+   "published": "2027-01-01T20:46:13+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "'লাভ আইল্যান্ড ইউএসএ' অ্যালুম লিয়া কাতেব প্রসাধনী কাজ প্রকাশ করেছেন যা তিনি করেছেন"
   },
   {
    "title": "Gavin Adcock Breaks Up Crowd Fight from Stage While Performing at Grand Opening of His New Nashville Bar",
@@ -1000,10 +1344,12 @@
    "section_cat": null,
    "image": "https://people.com/thmb/voa6O0zT9XWv8nQPoSZOltbLaLk=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/arthur-sales-01-010127-12cb73b17423457e9ad0cb8c50bd231c.jpg",
    "published": "2027-01-01T20:22:54+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "usmagazine.com"
+   ],
+   "trend_score": 2000,
    "mw": [
     "Death",
     "Accident"
@@ -1034,11 +1380,12 @@
    "image": "https://pagesix.com/wp-content/uploads/sites/3/2027/01/trouble-copy.jpg?quality=75&strip=all&w=1200",
    "published": "2027-01-01T20:15:02+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 3 sites",
    "also": [
+    "usmagazine.com",
     "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 3000,
    "mw": [
     "Sudden"
    ],
@@ -1146,10 +1493,13 @@
    "section_cat": null,
    "image": "https://pagesix.com/wp-content/uploads/sites/3/2027/01/153462525.jpg?quality=75&strip=all&w=1200",
    "published": "2027-01-01T19:45:07+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 3 sites",
+   "also": [
+    "usmagazine.com",
+    "yahoo.com"
+   ],
+   "trend_score": 3000,
    "mw": [],
    "title_bn": "টেলর সুইফটের প্রাক্তন জো অ্যালউইন অবশেষে সহ-অভিনেতা মেরি বেথ ব্যারোনের সাথে রোম্যান্সের বিষয়টি নিশ্চিত করেছেন কারণ দম্পতি নববর্ষের আগের দিন চুম্বন শেয়ার করেছেন"
   },
@@ -1228,11 +1578,13 @@
    "image": "https://pagesix.com/wp-content/uploads/sites/3/2027/01/brooke-valentine.jpg?quality=75&strip=all&w=1200",
    "published": "2027-01-01T19:16:24+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 4 sites",
    "also": [
-    "people.com"
+    "people.com",
+    "usmagazine.com",
+    "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 4000,
    "mw": [
     "Illness"
    ],
@@ -1280,27 +1632,27 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/Josh-and-Shannon-Hart-GettyImages-1745531648.jpg?crop=0px%2C92px%2C2000px%2C1131px&resize=1000%2C563&quality=86&strip=all",
    "published": "2027-01-01T19:01:47+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [],
    "title_bn": "জোশ হার্টের স্ত্রী কেরিয়ারের সাথে নিক্স ডব্লিউএজি'র 'আরো জন্য প্রচেষ্টা'র প্রশংসা করেছেন"
   },
   {
    "title": "Robert Downey Jr. Says “Avengers: Doomsday” Helped Him Emerge from ‘a Bit of a 7-Year Depression’",
-   "url": "https://people.com/robert-downey-jr-says-avengers-doomsday-helped-him-out-of-a-bit-of-a-7-year-depression-12424512",
-   "source": "people.com",
+   "url": "https://www.yahoo.com/entertainment/movies/articles/robert-downey-jr-says-avengers-190000261.html",
+   "source": "yahoo.com",
    "category": "Movies",
    "section_cat": null,
-   "image": "https://people.com/thmb/HX-fSi1FfZKnbeiXUAVFtPhSn1Q=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Robert-Downey-Jr-8f36755365c74f75a07f61fb8cb5a17f.jpg",
+   "image": "https://s.yimg.com/lo/mysterio/api/ae810f84edd044b246137abc08556a0112d5ab7603a15a66c5ba945b1bd964fa/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fpeople_218%2Fb9c2304288db23f2dbf193af3c07b8f9.jpg",
    "published": "2027-01-01T19:00:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "রবার্ট ডাউনি জুনিয়র বলেছেন \"অ্যাভেঞ্জার্স: ডুমসডে\" তাকে 'একটু 7 বছরের বিষণ্নতা' থেকে বেরিয়ে আসতে সাহায্য করেছে"
   },
@@ -1313,11 +1665,13 @@
    "image": "https://pagesix.com/wp-content/uploads/sites/3/2027/01/153456802.jpg?quality=75&strip=all&w=1200",
    "published": "2027-01-01T18:56:07+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "covered by 4 sites",
    "also": [
-    "people.com"
+    "people.com",
+    "usmagazine.com",
+    "yahoo.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 4000,
    "mw": [
     "Split",
     "Wedding",
@@ -1333,12 +1687,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2288234967.jpg?crop=0px%2C0px%2C2829px%2C1600px&resize=1000%2C563&quality=86&strip=all",
    "published": "2027-01-01T18:49:06+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [],
    "title_bn": "কেন জো সালদানা 2027 সালে সোশ্যাল মিডিয়া থেকে একটি 'ছোট বিরতি' নিচ্ছেন"
   },
@@ -1367,12 +1719,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2025/11/Leslie-Caudill-Turner-Wife-of-Missing-Virginia-High-School-Coach-Travis-Turner-Addresses-Husband-Mysterious-Disappearance-3.jpg?crop=219px%2C118px%2C1047px%2C591px&resize=1000%2C563&quality=40&strip=all",
    "published": "2027-01-01T18:43:18+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [],
    "title_bn": "ট্র্যাভিস টার্নারের পরিবার কি তাকে অদৃশ্য হতে সাহায্য করেছিল? মার্কিন মার্শাল কী প্রকাশ করেছেন"
   },
@@ -1424,6 +1774,21 @@
    "title_bn": "টেক্সাস বোল অল-আউট ঝগড়াতে পরিণত হওয়ার সাথে সাথে মিসৌরি প্লেয়ারের মাথায় নির্মমভাবে লাথি মেরে 8 জনকে বের করে দেওয়া হয়"
   },
   {
+   "title": "Eric Stonestreet Reveals the Secret to Staying Close with the ‘Modern Family’ Kids (Exclusive)",
+   "url": "https://people.com/eric-stonestreet-reveals-the-secret-to-staying-close-with-the-modern-family-kids-exclusive-12431175",
+   "source": "people.com",
+   "category": "TV",
+   "section_cat": "TV",
+   "image": "http://www.bing.com/th?id=ONUT.qZqkZouXmY571DNhNRI4BA&pid=News",
+   "published": "2027-01-01T18:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "এরিক স্টোনস্ট্রিট 'মডার্ন ফ্যামিলি' বাচ্চাদের সাথে ঘনিষ্ঠ থাকার গোপন রহস্য প্রকাশ করেছে (এক্সক্লুসিভ)"
+  },
+  {
    "title": "Cynthia Nixon Was 17 When Christine Baranski Played Her Mom. 42 Years Later, Their Friendship Comes with Fewer Filters",
    "url": "https://people.com/cynthia-nixon-talks-decades-long-bond-with-gilded-age-costar-christine-baranski-exclusive-12432620",
    "source": "people.com",
@@ -1446,12 +1811,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/GettyImages-2309845829.jpg",
    "published": "2027-01-01T17:49:17+00:00",
-   "trending": true,
-   "trend_term": "times square · covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 202000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Big move"
    ],
@@ -1480,12 +1843,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/Witney-Carson-Celebrates-Wedding-Anniversary.jpg?crop=0px%2C460px%2C1170px%2C661px&resize=1000%2C563&quality=40&strip=all",
    "published": "2027-01-01T17:48:17+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [
     "Wedding"
    ],
@@ -1547,7 +1908,7 @@
    "trending": true,
    "trend_term": "covered by 2 sites",
    "also": [
-    "yahoo.com"
+    "usmagazine.com"
    ],
    "trend_score": 2000,
    "mw": [
@@ -1593,12 +1954,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2027/01/Hailey-Bieber-2.jpeg",
    "published": "2027-01-01T17:17:25+00:00",
-   "trending": true,
-   "trend_term": "covered by 2 sites",
-   "also": [
-    "yahoo.com"
-   ],
-   "trend_score": 2000,
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
    "mw": [],
    "title_bn": "সবে সেখানে বিকিনিতে তুষারময় ছবির শ্যুট সহ 2026 বন্ধ করে হেইলি বিবার"
   },
@@ -1646,6 +2005,23 @@
    "trend_score": 0,
    "mw": [],
    "title_bn": "লাইনি উইলসন নতুন গান 'রাইড অল নাইট' টিভিতে লাইভ ডেবিউ করেছেন যখন তিনি আসন্ন অ্যালবাম \"গোল্ডেন ওয়েস্ট\" প্রকাশের প্রস্তুতি নিচ্ছেন"
+  },
+  {
+   "title": "YouTuber Ryan Trahan Announces 2027 Is His ‘Final Year Making Videos.’ Here’s Why",
+   "url": "https://people.com/ryan-trahan-announces-he-will-stop-posting-youtube-2027-12438820",
+   "source": "people.com",
+   "category": "Celebrity",
+   "section_cat": "Celebrity",
+   "image": "http://www.bing.com/th?id=ONUT.A0z2vwDJmBDrP1CE39WHEQ&pid=News",
+   "published": "2027-01-01T17:10:00+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
+   "mw": [],
+   "title_bn": "ইউটিউবার রায়ান ত্রহান ঘোষণা করেছেন যে 2027 হল তার 'ভিডিও তৈরির শেষ বছর'।"
   },
   {
    "title": "‘H3’ podcaster Ethan Klein takes extreme measures to silence mistress Tamara Joseph after months-long affair was exposed",
@@ -1829,6 +2205,25 @@
    "trend_score": 2000,
    "mw": [],
    "title_bn": "2020 সালে, কনি চুং বলেছিলেন যে তার এবং ডেভিড লেটারম্যানের মধ্যে 'একটি জিনিস' ছিল এবং তার 'অন্ধকার' প্রকৃতি অফ-এয়ারে অস্থির ছিল"
+  },
+  {
+   "title": "‘La Bamba’ singer and Los Lobos founder Louie Pérez dead at 73: ‘His spirit will live on forever’",
+   "url": "https://pagesix.com/2027/01/01/entertainment/la-bamba-singer-louie-perez-dead-at-73/",
+   "source": "pagesix.com",
+   "category": "Music",
+   "section_cat": null,
+   "image": "https://pagesix.com/wp-content/uploads/sites/3/2027/01/perez-08.jpg?quality=75&strip=all&w=1200",
+   "published": "2027-01-01T15:49:07+00:00",
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "people.com"
+   ],
+   "trend_score": 2000,
+   "mw": [
+    "Death"
+   ],
+   "title_bn": "'লা বাম্বা' গায়ক এবং লস লোবোসের প্রতিষ্ঠাতা লুই পেরেজ 73 বছর বয়সে মারা গেছেন: 'তার আত্মা চিরকাল বেঁচে থাকবে'"
   },
   {
    "title": "Vince Gill Says the One Regret of His 52-Year Career Is That ‘My Kids Get Shortchanged’",
@@ -2331,7 +2726,7 @@
    "trending": true,
    "trend_term": "digger streaming",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": [],
    "title_bn": "আমি বুঝতে পারি কেন ডিগার সমালোচকদের বিভক্ত করে, কিন্তু এখানে কেন আপনাকে এটি দেখতে হবে"
   },
@@ -2447,6 +2842,21 @@
    "title_bn": "মেলানিয়া ট্রাম্প এরিক এবং ডোনাল্ড ট্রাম্প জুনিয়রের সিকুইন-পরিহিত স্ত্রীদের পাশাপাশি মার-এ-লাগো এনওয়াইই পার্টিতে ব্ল্যাক-টাই নিয়ম উপেক্ষা করেছেন"
   },
   {
+   "title": "New movies to watch this weekend: See 'Pendulum' in theaters, rent or buy 'The Hunger Games: Sunrise on the Reaping,' stream 'Spider-Man: Brand New Day' on Netflix",
+   "url": "https://www.yahoo.com/entertainment/movies/article/new-movies-to-watch-this-weekend-see-pendulum-in-theaters-rent-or-buy-the-hunger-games-sunrise-on-the-reaping-stream-spider-man-brand-new-day-on-netflix-110000650.html",
+   "source": "yahoo.com",
+   "category": "Streaming",
+   "section_cat": null,
+   "image": "https://s.yimg.com/lo/mysterio/api/e5f0adae5d45d2f70a007627c11099a9e54f42ddb18e2305cdb41f4c564e7a5d/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2Fuser-uploaded%2Flead-badge-top-left-1-1_3052.png",
+   "published": "2027-01-01T11:00:00+00:00",
+   "trending": false,
+   "trend_term": null,
+   "also": [],
+   "trend_score": 0,
+   "mw": [],
+   "title_bn": "এই সপ্তাহান্তে দেখার জন্য নতুন সিনেমা: থিয়েটারে 'পেন্ডুলাম' দেখুন, ভাড়া নিন বা কিনুন 'দ্য হাঙ্গার গেমস: সানরাইজ অন দ্য রিপিং', নেটফ্লিক্সে 'স্পাইডার-ম্যান: ব্র্যান্ড নিউ ডে' স্ট্রিম করুন"
+  },
+  {
    "title": "Chappell Roan reveals she’s ‘pretty damn close’ to completing her second album",
    "url": "https://jang.com.pk/en/78581-chappell-roan-reveals-shes-pretty-damn-close-to-completing-her-second-album-news",
    "source": "jang.com.pk",
@@ -2537,33 +2947,14 @@
    "image": "http://www.bing.com/th?id=ONUT.YZJ5MIcTsY3Ju3AwfyBwBw&pid=News",
    "published": "2027-01-01T10:00:00+00:00",
    "trending": true,
-   "trend_term": "andys · covered by 2 sites",
+   "trend_term": "andys · covered by 3 sites",
    "also": [
-    "usmagazine.com"
-   ],
-   "trend_score": 2000,
-   "mw": [],
-   "title_bn": "ডেভ চ্যাপেল নতুন বছরের প্রাক্কালে লাইভে অ্যান্ডি কোহেনকে 'স্ত্রী' বলার জন্য সমকামী রসিকতার জন্য প্রতিক্রিয়ার মুখোমুখি হয়েছেন"
-  },
-  {
-   "title": "Los Lobos Co-Founder Louie Perez Dies at 73: ‘His Music Will Live on Forever’",
-   "url": "https://people.com/los-lobos-co-founder-louie-perez-dies-at-73-12436917",
-   "source": "people.com",
-   "category": "Music",
-   "section_cat": "Music",
-   "image": null,
-   "published": "2027-01-01T09:56:00+00:00",
-   "trending": true,
-   "trend_term": "covered by 3 sites",
-   "also": [
-    "pagesix.com",
+    "news.meaww.com",
     "usmagazine.com"
    ],
    "trend_score": 3000,
-   "mw": [
-    "Death"
-   ],
-   "title_bn": "লস লোবোসের সহ-প্রতিষ্ঠাতা লুই পেরেজ 73 বছর বয়সে মারা যান: 'তার সঙ্গীত চিরকাল বেঁচে থাকবে'"
+   "mw": [],
+   "title_bn": "ডেভ চ্যাপেল নতুন বছরের প্রাক্কালে লাইভে অ্যান্ডি কোহেনকে 'স্ত্রী' বলার জন্য সমকামী রসিকতার জন্য প্রতিক্রিয়ার মুখোমুখি হয়েছেন"
   },
   {
    "title": "9 stars who were cut from major movies — and what they had to say about it",
@@ -3092,7 +3483,7 @@
    "trending": true,
    "trend_term": "times square",
    "also": [],
-   "trend_score": 200000,
+   "trend_score": 0,
    "mw": [],
    "title_bn": "দেখুন: সিএনএন-এর অ্যান্ডারসন কুপার টাইমস স্কোয়ার থেকে ওয়াইল্ড অন এয়ার মোমেন্টে একটি থুতু নেয়"
   },
@@ -3387,10 +3778,12 @@
    "section_cat": "Music",
    "image": "http://www.bing.com/th?id=ONUT.RAyHsGZDNHC0JAkxHDQYEg&pid=News",
    "published": "2027-01-01T02:09:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "wealthofgeeks.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "নিক জোনাস স্ত্রী প্রিয়াঙ্কা চোপড়ার সাথে কন্যা মালতি মেরি, 4, এবং পিডিএর মিষ্টি ঝলক সহ নববর্ষের ফটো ডাম্প শেয়ার করেছেন"
   },
@@ -3661,7 +4054,7 @@
    "trending": true,
    "trend_term": "christie brinkley",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [
     "Wedding"
    ],
@@ -4146,7 +4539,7 @@
    "trending": true,
    "trend_term": "times square",
    "also": [],
-   "trend_score": 200000,
+   "trend_score": 0,
    "mw": [],
    "title_bn": "2027 সালের নববর্ষের প্রাক্কালে বল ড্রপ কোথায় দেখতে হবে, তা সহ এটি কীভাবে বিনামূল্যে স্ট্রিম করা যায়"
   },
@@ -4364,7 +4757,7 @@
    "trending": true,
    "trend_term": "the rookie season 9",
    "also": [],
-   "trend_score": 2000,
+   "trend_score": 0,
    "mw": [],
    "title_bn": "'দ্য রুকি' সিজন 9 কাস্ট পরিবর্তন: কে বের হচ্ছে এবং কে ফিরছে"
   },
@@ -4770,7 +5163,7 @@
    "trending": true,
    "trend_term": "christie brinkley",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [],
    "title_bn": "ক্রিস্টি ব্রিঙ্কলি প্রকাশ করেছেন কেন তিনি হ্যাম্পটনে ডেট করার জন্য পুরুষদের খুঁজে পেতে সংগ্রাম করেন"
   },
@@ -4929,10 +5322,12 @@
    "section_cat": "TV",
    "image": "https://www.justjared.com/wp-content/uploads/2026/06/harry-potter-cast-eg.jpg",
    "published": "2026-12-31T19:01:24+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "'হ্যারি পটার' পর্ব 3 রানটাইম HBO দ্বারা প্রকাশিত হয়েছে এবং কিছু ভক্ত হতাশ হতে পারে"
   },
@@ -5075,11 +5470,11 @@
    "image": "https://s.yimg.com/lo/mysterio/api/a9ee68f6980dfcd77fbfe9b3bfc93293148e18fcff3c3be44a8eb4f2af2d690b/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fd29szjachogqwa.cloudfront.net%2Fimages%2F2026-12%2Fc91d1eaf-eb1c-4b91-bd8a-a4ae8fbeaa82",
    "published": "2026-12-31T18:41:58+00:00",
    "trending": true,
-   "trend_term": "times square · covered by 2 sites",
+   "trend_term": "covered by 2 sites",
    "also": [
     "stylecaster.com"
    ],
-   "trend_score": 202000,
+   "trend_score": 2000,
    "mw": [
     "Wedding"
    ],
@@ -5619,10 +6014,10 @@
    "section_cat": null,
    "image": "https://www.usmagazine.com/wp-content/uploads/2024/11/GettyImages-2219722951.jpg?w=1000&h=563&crop=1&quality=86&strip=all",
    "published": "2026-12-31T16:16:13+00:00",
-   "trending": false,
-   "trend_term": null,
+   "trending": true,
+   "trend_term": "joseph baena",
    "also": [],
-   "trend_score": 0,
+   "trend_score": 500,
    "mw": [],
    "title_bn": "আর্নল্ড শোয়ার্জনেগারের পরিবারের সদস্য: একটি ব্যাপক গাইড"
   },
@@ -5778,7 +6173,7 @@
    "trending": true,
    "trend_term": "digger streaming",
    "also": [],
-   "trend_score": 200,
+   "trend_score": 0,
    "mw": [],
    "title_bn": "অস্কারে কীভাবে 'ডিগার' রিবাউন্ড করতে পারে তা এখানে"
   },
@@ -6118,7 +6513,7 @@
     "wealthofgeeks.com",
     "yahoo.com"
    ],
-   "trend_score": 208000,
+   "trend_score": 8000,
    "mw": [],
    "title_bn": "2027 \"নতুন বছরের রকিন' ইভ\" উদযাপনে কে পারফর্ম করছে?"
   },
@@ -6197,7 +6592,7 @@
    "also": [
     "yahoo.com"
    ],
-   "trend_score": 2500,
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "সুপারমডেল ক্রিস্টি ব্রিঙ্কলি 72 বছর বয়সে তার স্বাস্থ্য এবং ফিটনেস রুটিন শেয়ার করেছেন৷"
   },
@@ -6269,10 +6664,12 @@
    "section_cat": null,
    "image": "https://people.com/thmb/Dcuy97QrYZxgOP4zzNXSdXBIks0=/filters:no_upscale():max_bytes(150000):strip_icc():format(jpeg)/Dick-Clarks-New-Years-Rockin-Eve-123025-13-d5394894b08e4a298a0ca64584c86048.jpg",
    "published": "2026-12-31T13:15:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "বছরের পর বছর ধরে \"ডিক ক্লার্কের নতুন বছরের রকিন' ইভ\" এর 18টি ভিনটেজ ছবি"
   },
@@ -6891,11 +7288,11 @@
    "image": "http://www.bing.com/th?id=ONUT.kjqaCw72APqU1YA3k2boHw&pid=News",
    "published": "2026-12-31T06:56:00+00:00",
    "trending": true,
-   "trend_term": "covered by 2 sites",
+   "trend_term": "joseph baena · covered by 2 sites",
    "also": [
     "usmagazine.com"
    ],
-   "trend_score": 2000,
+   "trend_score": 2500,
    "mw": [],
    "title_bn": "আর্নল্ড শোয়ার্জনেগার এবং মারিয়া শ্রীভারের মেয়ে প্রাক্তন দম্পতির ক্রিসমাস উদযাপনের ভিতরের চেহারা শেয়ার করেছেন"
   },
@@ -7210,10 +7607,12 @@
    "section_cat": "Celebrity",
    "image": "http://www.bing.com/th?id=ONUT.RKfNSAD7hgZUS1DxNhst2A&pid=News",
    "published": "2026-12-31T03:06:00+00:00",
-   "trending": false,
-   "trend_term": null,
-   "also": [],
-   "trend_score": 0,
+   "trending": true,
+   "trend_term": "covered by 2 sites",
+   "also": [
+    "yahoo.com"
+   ],
+   "trend_score": 2000,
    "mw": [],
    "title_bn": "মার-এ-লাগোতে ট্রাম্পের নববর্ষের প্রাক্কালে সেলিব্রেটি ড্র। ফটো দেখুন"
   },
@@ -8657,7 +9056,7 @@
    "trending": true,
    "trend_term": "christie brinkley",
    "also": [],
-   "trend_score": 500,
+   "trend_score": 0,
    "mw": [],
    "title_bn": "ক্রিস্টি ব্রিঙ্কলি ব্যর্থ প্রেমের জীবন সম্পর্কে সত্য প্রকাশ করেছেন কারণ তিনি একাধিক বিবাহের জন্য নিজেকে উপহাস করেছেন"
   },
