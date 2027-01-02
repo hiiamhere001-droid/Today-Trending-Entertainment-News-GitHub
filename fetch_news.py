@@ -493,21 +493,60 @@ def to_bangla(text, fails):
             print("   translate fail:", name, str(e)[:80])
     return None
 
+def translate_batch(titles):
+    """Many titles in ONE request (one per line). Returns a list (None where it failed)."""
+    try:
+        r = requests.post("https://translate.googleapis.com/translate_a/single", headers=UA, timeout=30,
+                          params={"client": "gtx", "sl": "auto", "tl": "bn", "dt": "t"},
+                          data={"q": "\n".join(titles)})
+        r.raise_for_status()
+        lines = "".join(part[0] for part in r.json()[0] if part[0]).strip().split("\n")
+        if len(lines) != len(titles):
+            raise ValueError("line count does not match")
+        return [x.strip() if re.search(r"[\u0980-\u09FF]", x) else None for x in lines]
+    except Exception as e:
+        print("   batch translate fail:", str(e)[:80])
+        return [None] * len(titles)
+
+def chunks(items, limit=1500):
+    part, size = [], 0
+    for it in items:
+        n = len(it["title"]) + 1
+        if part and size + n > limit:
+            yield part
+            part, size = [], 0
+        part.append(it)
+        size += n
+    if part:
+        yield part
+
 def add_bangla(items):
     """Adds it['title_bn'], newest stories first. Saved translations are reused."""
-    fails, done = {}, 0
     todo = [i for i in items if not i.get("title_bn")]
     todo.sort(key=lambda i: parse_dt(i.get("published", "")) or dt.datetime.min.replace(tzinfo=dt.timezone.utc),
               reverse=True)
-    for it in todo:
-        if all(fails.get(e.__name__, 0) >= MAX_FAILS for e in ENGINES):
+    left = todo
+    for attempt in range(3):              # 3 rounds, waiting longer before each retry
+        if not left:
             break
-        bn = to_bangla(it["title"], fails)
-        if bn:
-            it["title_bn"] = bn
-            done += 1
-        time.sleep(0.5)
-    print("titles translated:", done, "| still in English:", len(todo) - done)
+        if attempt:
+            time.sleep(30 * attempt)
+        for part in chunks(left):
+            for it, bn in zip(part, translate_batch([" ".join(i["title"].split()) for i in part])):
+                if bn:
+                    it["title_bn"] = bn
+            time.sleep(1)
+        left = [i for i in left if not i.get("title_bn")]
+        fails = {}                        # one by one, with the other engines, for whatever is left
+        for it in left:
+            if all(fails.get(e.__name__, 0) >= MAX_FAILS for e in ENGINES):
+                break
+            bn = to_bangla(it["title"], fails)
+            if bn:
+                it["title_bn"] = bn
+            time.sleep(0.5)
+        left = [i for i in left if not i.get("title_bn")]
+    print("titles translated:", len(todo) - len(left), "| still in English:", len(left))
 
 def main():
     sites = json.load(open("sites.json"))
